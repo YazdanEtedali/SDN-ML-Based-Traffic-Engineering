@@ -1,0 +1,181 @@
+{
+ "checks": [
+  {
+   "check": "rotation occurred repeatedly during collection (every 15 s, 4 files)",
+   "status": "PASS",
+   "detail": "21 rotations, 21 compressions"
+  },
+  {
+   "check": "collector killed right after a rotation; restart recovered pending work",
+   "status": "PASS",
+   "detail": "at kill: {'rotated': 12, 'compressed': 11, 'plain_segments': ['ryu_stats.000004.jsonl'], 'tmp_files': []}; recover events after restart: []"
+  },
+  {
+   "check": "final state: every completed segment compressed, no plain or .tmp leftovers",
+   "status": "PASS",
+   "detail": "plain/missing {'normalized/telemetry.jsonl': [], 'normalized/ground_truth.jsonl': [], 'raw/ryu_stats.jsonl': [], 'raw/ryu_events.jsonl': []} tmp []"
+  },
+  {
+   "check": "every compression verified (sha256 + line count)",
+   "status": "PASS",
+   "detail": "21/21 verified"
+  },
+  {
+   "check": "decompressed segments are byte-identical to the original plain bytes",
+   "status": "PASS",
+   "detail": "0 mismatches"
+  },
+  {
+   "check": "record accounting: logged counts == stored lines for every segment; reader == segments + active",
+   "status": "PASS",
+   "detail": {
+    "telemetry.jsonl": {
+     "segments": 7,
+     "stored_in_segments": 5934,
+     "active": 212,
+     "reader_total": 6146,
+     "count_mismatches": [],
+     "segments_without_rotation_log": []
+    },
+    "ground_truth.jsonl": {
+     "segments": 7,
+     "stored_in_segments": 7746,
+     "active": 282,
+     "reader_total": 8028,
+     "count_mismatches": [],
+     "segments_without_rotation_log": []
+    },
+    "ryu_stats.jsonl": {
+     "segments": 7,
+     "stored_in_segments": 1889,
+     "active": 47,
+     "reader_total": 1936,
+     "count_mismatches": [],
+     "segments_without_rotation_log": []
+    },
+    "ryu_events.jsonl": {
+     "segments": 0,
+     "stored_in_segments": 0,
+     "active": 22,
+     "reader_total": 22,
+     "count_mismatches": [],
+     "segments_without_rotation_log": []
+    }
+   }
+  },
+  {
+   "check": "storage after hard kill is at-least-once (informational): repeated ids are present only as exact re-processing",
+   "status": "PASS",
+   "detail": {
+    "normalized/telemetry.jsonl": {
+     "records": 6146,
+     "stored_duplicates": 7,
+     "records_without_id": 1029
+    },
+    "normalized/ground_truth.jsonl": {
+     "records": 8028,
+     "stored_duplicates": 0,
+     "records_without_id": 1568
+    },
+    "raw/ryu_stats.jsonl": {
+     "records": 1936,
+     "stored_duplicates": 16,
+     "records_without_id": 0
+    },
+    "raw/ryu_events.jsonl": {
+     "records": 22,
+     "stored_duplicates": 0,
+     "records_without_id": 0
+    }
+   }
+  },
+  {
+   "check": "Ryu stats seqs: no duplicates, no gaps across rotation, kill and restart",
+   "status": "PASS",
+   "detail": "1920 records, seq 1..1920, duplicates 0, gaps [], ordered True"
+  },
+  {
+   "check": "Ryu event seqs: no duplicates",
+   "status": "PASS",
+   "detail": "22 events"
+  },
+  {
+   "check": "read path exactly-once: no repeated record ids after de-duplication",
+   "status": "PASS",
+   "detail": "5110 records with ids"
+  },
+  {
+   "check": "normalized probe windows: no duplicates, no holes across kill/restart",
+   "status": "PASS",
+   "detail": "336 windows, duplicates 0, holes {'M': [], 'I': [], 'L': []}"
+  },
+  {
+   "check": "numeric precision preserved (full float repr round-trips)",
+   "status": "PASS",
+   "detail": "checked 2000 records"
+  },
+  {
+   "check": "collection non-blocking: cycle time during rotation/compression stays far below the 1 s interval",
+   "status": "PASS",
+   "detail": "cycle ms median 16.6 p95 26.8 max 59.9; within 2 s of a rotation: max 34.3 (n=33)"
+  },
+  {
+   "check": "overhead measured",
+   "status": "PASS",
+   "detail": "collector CPU% median 1.0 max 6.1; compression CPU 0.41 s over 115 s run (0.36% of one core); compressed 12.86 MB -> 0.777 MB (ratio 16.5)"
+  },
+  {
+   "check": "cleanup",
+   "status": "PASS",
+   "detail": "(none)"
+  }
+ ],
+ "marks": {
+  "start": 1794840765.5884557,
+  "killed": 1794840827.6545756,
+  "restarted": 1794840830.6602838,
+  "stopped": 1794840880.7459698
+ },
+ "killed_state": {
+  "rotated": 12,
+  "compressed": 11,
+  "plain_segments": [
+   "ryu_stats.000004.jsonl"
+  ],
+  "tmp_files": []
+ },
+ "accounting": {
+  "telemetry.jsonl": {
+   "segments": 7,
+   "stored_in_segments": 5934,
+   "active": 212,
+   "reader_total": 6146,
+   "count_mismatches": [],
+   "segments_without_rotation_log": []
+  },
+  "ground_truth.jsonl": {
+   "segments": 7,
+   "stored_in_segments": 7746,
+   "active": 282,
+   "reader_total": 8028,
+   "count_mismatches": [],
+   "segments_without_rotation_log": []
+  },
+  "ryu_stats.jsonl": {
+   "segments": 7,
+   "stored_in_segments": 1889,
+   "active": 47,
+   "reader_total": 1936,
+   "count_mismatches": [],
+   "segments_without_rotation_log": []
+  },
+  "ryu_events.jsonl": {
+   "segments": 0,
+   "stored_in_segments": 0,
+   "active": 22,
+   "reader_total": 22,
+   "count_mismatches": [],
+   "segments_without_rotation_log": []
+  }
+ }
+}

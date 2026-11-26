@@ -1,0 +1,287 @@
+{
+ "checks": [
+  {
+   "test": "R0",
+   "check": "fresh controller: no desired policy, persistence file absent",
+   "status": "PASS",
+   "detail": "absent"
+  },
+  {
+   "test": "R0",
+   "check": "base rules reconciled on first connect (9 edge / 5 transit / 7 Internet transit)",
+   "status": "PASS",
+   "detail": {
+    "sA": 9,
+    "sB": 9,
+    "uMa": 5,
+    "uMb": 5,
+    "uIa": 7,
+    "uIb": 7,
+    "uLa": 5,
+    "uLb": 5
+   }
+  },
+  {
+   "test": "R0",
+   "check": "policy voip->M applied (barriers + read-back)",
+   "status": "PASS",
+   "detail": "http 200 barriers_ok True applied True"
+  },
+  {
+   "test": "R0",
+   "check": "policy bulk->I applied (barriers + read-back)",
+   "status": "PASS",
+   "detail": "http 200 barriers_ok True applied True"
+  },
+  {
+   "test": "R0",
+   "check": "desired == applied on both edges; persisted",
+   "status": "PASS",
+   "detail": "{'sA': {'voip': 'M', 'bulk': 'I'}, 'sB': {'voip': 'M', 'bulk': 'I'}} / file {'desired': {'voip': 'M', 'bulk': 'I'}, 'gen': {'voip': 0, 'bulk': 0}, 't': 1794840700.8974557}"
+  },
+  {
+   "test": "R0",
+   "check": "make-before-break unchanged: loss-free moves M->L->M under ping",
+   "status": "PASS",
+   "detail": "ping {'tx': 60, 'rx': 60, 'rtt_median': 21.5}; durations 513/543 ms"
+  },
+  {
+   "test": "R3",
+   "check": "re-applying the installed policy is a verified no-op",
+   "status": "PASS",
+   "detail": "changed=False applied=True installed=0 removed=0 over 1 re-apply + 3 full reconciles"
+  },
+  {
+   "test": "R3",
+   "check": "no duplicate rules; class rule count unchanged (4 per edge)",
+   "status": "PASS",
+   "detail": "sA 4 sB 4 class rules"
+  },
+  {
+   "test": "R3",
+   "check": "no rule (class or unrelated) reinstalled by repeated reconcile",
+   "status": "PASS",
+   "detail": "0 touched []"
+  },
+  {
+   "test": "R1",
+   "check": "policy change refused while an edge switch is disconnected (desired unchanged)",
+   "status": "PASS",
+   "detail": "http 400 switches not connected: ['sB']"
+  },
+  {
+   "test": "R1",
+   "check": "applied state of sB forgotten while disconnected; policy_consistent false",
+   "status": "PASS",
+   "detail": "applied {'sA': {'voip': 'M', 'bulk': 'I'}} consistent False"
+  },
+  {
+   "test": "R1",
+   "check": "forwarding continued during the outage (VoIP and Bulk)",
+   "status": "PASS",
+   "detail": "voip {'tx': 140, 'rx': 140, 'rtt_median': 21.0} bulk {'tx': 140, 'rx': 140, 'rtt_median': 40.8}"
+  },
+  {
+   "test": "R1",
+   "check": "reconcile on reconnect: verified, nothing installed or removed",
+   "status": "PASS",
+   "detail": {
+    "seq": 65,
+    "t": 1794840710.999465,
+    "type": "reconcile_result",
+    "t_start": 1794840710.9950278,
+    "desired": {
+     "voip": "M",
+     "bulk": "I"
+    },
+    "ok": true,
+    "installed": 0,
+    "removed": 0,
+    "rules_before": 13,
+    "rules_after": 13,
+    "installed_kinds": [],
+    "barrier_ms": [
+     0.466,
+     0.0
+    ],
+    "t_end": 1794840710.999453,
+    "duration_ms": 4.425,
+    "switch": "sB"
+   }
+  },
+  {
+   "test": "R1",
+   "check": "applied state restored == latest desired",
+   "status": "PASS",
+   "detail": {
+    "sA": {
+     "voip": "M",
+     "bulk": "I"
+    },
+    "sB": {
+     "voip": "M",
+     "bulk": "I"
+    }
+   }
+  },
+  {
+   "test": "R1/R6",
+   "check": "all rules (incl. unrelated base/probe/transit) kept, none reinstalled",
+   "status": "PASS",
+   "detail": "0 touched []"
+  },
+  {
+   "test": "R2",
+   "check": "latest desired policy set (voip -> I)",
+   "status": "PASS",
+   "detail": true
+  },
+  {
+   "test": "R2",
+   "check": "sB flow table empty after controller removal (precondition)",
+   "status": "PASS",
+   "detail": "0 rules"
+  },
+  {
+   "test": "R2",
+   "check": "missing rules restored (9 base + 4 class), verified",
+   "status": "PASS",
+   "detail": {
+    "seq": 75,
+    "t": 1794840716.2383213,
+    "type": "reconcile_result",
+    "t_start": 1794840716.2317297,
+    "desired": {
+     "voip": "I",
+     "bulk": "I"
+    },
+    "ok": true,
+    "installed": 13,
+    "removed": 0,
+    "rules_before": 0,
+    "rules_after": 13,
+    "installed_kinds": [
+     "egress",
+     "ingress",
+     "noise",
+     "probe",
+     "table_miss"
+    ],
+    "barrier_ms": [
+     0.477,
+     0.0
+    ],
+    "t_end": 1794840716.2383099,
+    "duration_ms": 6.58,
+    "switch": "sB"
+   }
+  },
+  {
+   "test": "R2",
+   "check": "restored class rules match the LATEST desired policy (both classes on I)",
+   "status": "PASS",
+   "detail": "underlay codes [2] applied {'sA': {'voip': 'I', 'bulk': 'I'}, 'sB': {'voip': 'I', 'bulk': 'I'}}"
+  },
+  {
+   "test": "R2",
+   "check": "VoIP forwarding restored via Internet-like (RTT ~40 ms)",
+   "status": "PASS",
+   "detail": {
+    "tx": 20,
+    "rx": 20,
+    "rtt_median": 40.8
+   }
+  },
+  {
+   "test": "R2/R6",
+   "check": "other switches untouched",
+   "status": "PASS",
+   "detail": "0 touched"
+  },
+  {
+   "test": "R4",
+   "check": "policy restored on fresh switches without a new request",
+   "status": "PASS",
+   "detail": "applied {'sA': {'voip': 'I', 'bulk': 'I'}, 'sB': {'voip': 'I', 'bulk': 'I'}}, class rules sA 4 sB 4"
+  },
+  {
+   "test": "R4",
+   "check": "forwarding works on the restored policy (VoIP and Bulk via I)",
+   "status": "PASS",
+   "detail": "voip {'tx': 20, 'rx': 20, 'rtt_median': 41.0} bulk {'tx': 20, 'rx': 20, 'rtt_median': 40.7}"
+  },
+  {
+   "test": "R5",
+   "check": "restarted controller reloaded desired policy from file",
+   "status": "PASS",
+   "detail": "loaded {'voip': 'I', 'bulk': 'I'}"
+  },
+  {
+   "test": "R5",
+   "check": "all 8 switches reconciled; nothing installed or removed",
+   "status": "PASS",
+   "detail": "8 verified switches, installed 0 removed 0"
+  },
+  {
+   "test": "R5",
+   "check": "forwarding uninterrupted across the controller restart",
+   "status": "PASS",
+   "detail": {
+    "tx": 200,
+    "rx": 200,
+    "rtt_median": 40.9
+   }
+  },
+  {
+   "test": "R5/R6",
+   "check": "no rule reinstalled after controller restart (counters preserved)",
+   "status": "PASS",
+   "detail": "0 touched []"
+  },
+  {
+   "test": "R7",
+   "check": "telemetry shows sB not applied during the outage",
+   "status": "PASS",
+   "detail": "2 records"
+  },
+  {
+   "test": "R7",
+   "check": "telemetry shows policy applied again after reconcile",
+   "status": "PASS",
+   "detail": {
+    "policy_underlay": "M",
+    "applied_underlay_sA": "M",
+    "applied_underlay_sB": "M",
+    "policy_applied": true,
+    "seconds_since_policy_change": 11.4087975025177
+   }
+  },
+  {
+   "test": "R7",
+   "check": "reconcile events recorded in telemetry (incl. after Ryu restart)",
+   "status": "PASS",
+   "detail": "62 reconcile events"
+  },
+  {
+   "test": "R7",
+   "check": "collector detected the Ryu restart (event/stat sequence reset)",
+   "status": "PASS",
+   "detail": "1 records"
+  },
+  {
+   "test": "ALL",
+   "check": "cleanup",
+   "status": "PASS",
+   "detail": "(none)"
+  }
+ ],
+ "marks": {
+  "R1_disconnect": 1794840707.2607741,
+  "R1_reconnect": 1794840710.7910888,
+  "R2_policy": 1794840714.428751,
+  "R2_flush": 1794840714.9958916,
+  "R4_topology_restart": 1794840717.3275354,
+  "R5_ryu_stop": 1794840735.4559908,
+  "R5_ryu_start": 1794840738.9706094
+ }
+}

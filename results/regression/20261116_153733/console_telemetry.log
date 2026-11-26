@@ -1,0 +1,76 @@
+  [    0.0] start 
+  [    0.0] T1_idle_start 
+  [   22.0] T1_idle_end 
+  [   34.4] T2_M 
+  [   47.5] T2_I 
+  [   60.7] T2_L 
+  [   63.3] T3_impair_start 
+  [   71.3] T3_impair_end 
+  [   75.3] T4_loss_start 
+  [   87.3] T4_loss_end 
+  [   91.3] T5_blackhole_start 
+  [   93.8] T5_blackhole_end 
+  [   98.8] T6_start 
+  [  106.4] T6_end 
+  [  109.4] T7_disconnect 
+  [  114.4] T7_reconnect 
+  [  120.5] T8_pause 
+  [  125.5] T8_resume 
+  [  129.5] T9_kill 
+  [  134.5] T9_restart 
+  [  155.1] T10_on_idle {'busy': 1.56, 'goodput': None}
+  [  170.6] T10_on_loaded {'busy': 5.13, 'goodput': 9.255632848846204}
+  [  185.8] T10_off_idle {'busy': 0.42, 'goodput': None}
+  [  201.4] T10_off_loaded {'busy': 5.4, 'goodput': 9.274706032283932}
+  [  201.4] end 
+  [PASS        ] T1 probe windows M: one per second, valid, RTT ~20 ms, no loss: 18 windows in 19 s, median RTT 21.43 ms, lost 0
+  [PASS        ] T1 probe windows I: one per second, valid, RTT ~40 ms, no loss: 18 windows in 19 s, median RTT 41.22 ms, lost 0
+  [PASS        ] T1 probe windows L: one per second, valid, RTT ~60 ms, no loss: 18 windows in 19 s, median RTT 61.24 ms, lost 0
+  [PASS        ] T1 OF flow stats every interval: sA: 19 samples in 19 s
+  [PASS        ] T1 OF flow stats every interval: sB: 19 samples in 19 s
+  [PASS        ] T1 OF flow stats every interval: uMa: 19 samples in 19 s
+  [PASS        ] T1 OF flow stats every interval: uMb: 19 samples in 19 s
+  [PASS        ] T1 OF flow stats every interval: uIa: 19 samples in 19 s
+  [PASS        ] T1 OF flow stats every interval: uIb: 19 samples in 19 s
+  [PASS        ] T1 OF flow stats every interval: uLa: 19 samples in 19 s
+  [PASS        ] T1 OF flow stats every interval: uLb: 19 samples in 19 s
+  [PASS        ] T1 no missing records during idle: 0 missing
+  [PASS        ] T2 flow-counter rate vs sysfs ground truth (bulk via M): telemetry 5.151 Mbit/s over 4.0 s, sysfs 5.148 Mbit/s, error 0.06%
+  [PASS        ] T2 port-counter rate vs sysfs (sA port 2, bulk via M): telemetry 5.147, sysfs 5.148 Mbit/s, error 0.02%
+  [PASS        ] T2 flow-counter rate vs sysfs ground truth (bulk via I): telemetry 5.153 Mbit/s over 4.0 s, sysfs 5.149 Mbit/s, error 0.07%
+  [PASS        ] T2 port-counter rate vs sysfs (sA port 2, bulk via I): telemetry 5.150, sysfs 5.149 Mbit/s, error 0.02%
+  [PASS        ] T2 flow-counter rate vs sysfs ground truth (bulk via L): telemetry 5.156 Mbit/s over 4.0 s, sysfs 5.148 Mbit/s, error 0.15%
+  [PASS        ] T2 port-counter rate vs sysfs (sA port 2, bulk via L): telemetry 5.147, sysfs 5.148 Mbit/s, error 0.01%
+  [PASS        ] T3 +30 ms on I A->B: M RTT ~20 ms: median of 7 windows 21.57 ms
+  [PASS        ] T3 +30 ms on I A->B: I RTT ~70 ms: median of 7 windows 71.25 ms
+  [PASS        ] T3 +30 ms on I A->B: L RTT ~60 ms: median of 7 windows 61.29 ms
+  [PASS        ] T3 detection latency (impairment start -> record available): 2.72 s (window 1 s + timeout 2 s + collection)
+  [PASS        ] T4 forward loss attributed to forward direction (10% on I A->B): lost_fwd 16/220 = 7.3% (99% band 4.8-15.2%)
+  [PASS        ] T4 no loss attributed to reverse direction: lost_rev 0, unknown 0
+  [PASS        ] T4 M and L unaffected: lost 0
+  [PASS        ] T5 windows without replies are invalid with null RTT (never zero): 1 windows with n_rtt=0: [(20, 20, 0, False)]
+  [PASS        ] T5 lost probes attributed to the reverse direction: see above (sent, lost_rev, lost_fwd, valid)
+  [PASS        ] T6 flow_removed events with final counters for migrated/cleared class rules: 12 flow_removed events; 12 normalized removed records; final bulk-M packets [21, 21, 21, 21]
+  [PASS        ] T6 expired identities recorded: 12 expired records
+  [PASS        ] T6 no negative counter deltas anywhere in the run: 0 negative deltas
+  [PASS        ] T7 disconnect and reconnect events for sB: ['switch_disconnected', 'switch_connected', 'reconcile_result']
+  [PASS        ] T7 sB samples marked missing (switch_disconnected / no_stats_reply), not zero: 5 missing records: ['switch_disconnected', 'switch_disconnected', 'switch_disconnected', 'switch_disconnected', 'switch_disconnected']
+  [PASS        ] T7 class rules on sB survive a lost controller connection (no expiry): 0 sB identities expired
+  [PASS        ] T7 reconnect reconciled without re-installing rules (no counter resets): 0 counter_reset records; reconcile [(True, 0, 0)]
+  [PASS        ] T7 forwarding continued during controller disconnect: {'tx': 120, 'rx': 120}
+  [PASS        ] T8/T9 Ryu stats sequence contiguous, no duplicates (pause + restart): seqs 1..2886, duplicates 0, gaps []
+  [PASS        ] T8/T9 probe windows contiguous across pause/restart (M): 172 windows, holes [], missing records 0
+  [PASS        ] T8/T9 probe windows contiguous across pause/restart (I): 172 windows, holes [], missing records 0
+  [PASS        ] T8/T9 probe windows contiguous across pause/restart (L): 172 windows, holes [], missing records 0
+  [PASS        ] T8 records from the paused period keep measurement timestamps: 104 records with t_end inside pause; processing lag 0.7-3.7 s
+  [PASS        ] T9 collector restart recorded and resumed from checkpoint: 2 meta entries, last restart=True
+  [PASS        ] T9 first counter deltas after restart use the persisted state (no first_sample): 13 identities, reasons ['None'], gap-flagged 0
+  [PASS        ] ALL missing records carry no numeric placeholders: 0 offending
+  [PASS        ] ALL feature file contains no ground-truth tier: tiers in telemetry.jsonl: ['C', 'E', 'O', 'P']
+  [PASS        ] ALL ground-truth file contains only tier G: 12112 records
+  [PASS        ] T10 bulk goodput unaffected by telemetry (loaded: on vs off): on 9.256, off 9.275 Mbit/s
+  [PASS        ] T10 Ryu event loop not blocked (policy change & barrier latency, telemetry on vs off): policy change ms on [514.236, 513.484, 513.623, 512.517] off [515.41, 512.817, 532.874, 521.849]; switchover barrier ms on [0.394, 0.491, 0.579, 0.483]
+  [PASS        ] T10 overhead measured (VM CPU busy %, component CPU/RSS): VM busy on/off idle 1.56/0.42 %, loaded 5.13/5.4 %; components {'on_idle': {'ryu': {'cpu_pct_median': 1.0, 'cpu_pct_max': 2.94, 'rss_mb': 54.1, 'n': 13}, 'collector': {'cpu_pct_median': 1.02, 'cpu_pct_max': 3.91, 'rss_mb': 18.3, 'n': 13}, 'probe_agent': {'cpu_pct_median': 1.0, 'cpu_pct_max': 2.0, 'rss_mb': 14.1, 'n': 13}, 'probe_reflector': {'cpu_pct_median': 0.0, 'cpu_pct_max': 2.0, 'rss_mb': 12.4, 'n': 13}}, 'on_loaded': {'ryu': {'cpu_pct_median': 1.0, 'cpu_pct_max': 3.0, 'rss_mb': 54.1, 'n': 16}, 'collector': {'cpu_pct_median': 1.0, 'cpu_pct_max': 3.01, 'rss_mb': 18.3, 'n': 16}, 'probe_agent': {'cpu_pct_median': 1.0, 'cpu_pct_max': 1.0, 'rss_mb': 14.1, 'n': 16}, 'probe_reflector': {'cpu_pct_median': 0.0, 'cpu_pct_max': 1.0, 'rss_mb': 12.4, 'n': 16}}}
+
+Report: /home/yazdan/Downloads/mpls/results/telemetry/20261116_153957/validation_report.md
+Overall: 49/49 PASS

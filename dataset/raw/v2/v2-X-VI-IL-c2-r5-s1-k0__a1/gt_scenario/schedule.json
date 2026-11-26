@@ -1,0 +1,129 @@
+[
+ [
+  20.0,
+  "delay",
+  {
+   "underlay": "I",
+   "dir": "AB",
+   "extra_ms": 90.0
+  }
+ ],
+ [
+  20.0,
+  "delay",
+  {
+   "underlay": "I",
+   "dir": "BA",
+   "extra_ms": 90.0
+  }
+ ],
+ [
+  20.0,
+  "loss",
+  {
+   "underlay": "I",
+   "dir": "AB",
+   "loss": 0.003
+  }
+ ],
+ [
+  20.0,
+  "loss",
+  {
+   "underlay": "I",
+   "dir": "BA",
+   "loss": 0.003
+  }
+ ],
+ [
+  35.0,
+  "nominal",
+  {
+   "underlay": "I"
+  }
+ ],
+ [
+  45.0,
+  "delay",
+  {
+   "underlay": "I",
+   "dir": "AB",
+   "extra_ms": 30.0
+  }
+ ],
+ [
+  45.0,
+  "delay",
+  {
+   "underlay": "I",
+   "dir": "BA",
+   "extra_ms": 30.0
+  }
+ ],
+ [
+  45.0,
+  "loss",
+  {
+   "underlay": "I",
+   "dir": "AB",
+   "loss": 0.003
+  }
+ ],
+ [
+  45.0,
+  "loss",
+  {
+   "underlay": "I",
+   "dir": "BA",
+   "loss": 0.003
+  }
+ ],
+ [
+  60.0,
+  "nominal",
+  {
+   "underlay": "I"
+  }
+ ],
+ [
+  70.0,
+  "cross_load",
+  {
+   "fraction": 1.15,
+   "rate_mbit": 23.0
+  }
+ ],
+ [
+  70.0,
+  "delay",
+  {
+   "underlay": "I",
+   "dir": "AB",
+   "extra_ms": 30.0
+  }
+ ],
+ [
+  70.0,
+  "delay",
+  {
+   "underlay": "I",
+   "dir": "BA",
+   "extra_ms": 30.0
+  }
+ ],
+ [
+  85.0,
+  "cross_load",
+  {
+   "fraction": 0.0,
+   "rate_mbit": 0.0
+  }
+ ],
+ [
+  85.0,
+  "nominal",
+  {
+   "underlay": "I"
+  }
+ ]
+]

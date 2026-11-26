@@ -1,0 +1,63 @@
+*** Placement P2
+  AB   P2 M AB tcp1  t1: goodput 9.50 udp - | delivered 9.47 Mbit/s drops 48 max backlog 24326 B | probe 34.988 ms | idle 84.9%
+  AB   P2 M AB tcp1  t2: goodput 9.49 udp - | delivered 9.48 Mbit/s drops 30 max backlog 24326 B | probe 35.26 ms | idle 83.9%
+  AB   P2 M AB tcp1  t3: goodput 9.52 udp - | delivered 9.50 Mbit/s drops 31 max backlog 24326 B | probe 35.461 ms | idle 79.3%
+  AB   P2 M AB tcp4  t1: goodput 9.53 udp - | delivered 9.43 Mbit/s drops 121 max backlog 24326 B | probe 38.963 ms | idle 86.7%
+  AB   P2 M AB udp   t1: goodput - udp 15.00 | delivered 9.43 Mbit/s drops 2829 max backlog 24718 B | probe 41.631 ms | idle 84.9%
+  AB   P2 M AB udp   t2: goodput - udp 15.00 | delivered 9.43 Mbit/s drops 2830 max backlog 24616 B | probe 41.15 ms | idle 90.8%
+  AB   P2 M BA tcp1  t1: goodput 9.53 udp - | delivered 9.68 Mbit/s drops 29 max backlog 24326 B | probe 35.21 ms | idle 89.8%
+  AB   P2 M BA tcp1  t2: goodput 9.52 udp - | delivered 9.76 Mbit/s drops 29 max backlog 21298 B | probe 35.901 ms | idle 87.4%
+  AB   P2 M BA tcp1  t3: goodput 9.52 udp - | delivered 9.70 Mbit/s drops 26 max backlog 24326 B | probe 35.675 ms | idle 86.5%
+  AB   P2 M BA tcp4  t1: goodput 9.48 udp - | delivered 9.56 Mbit/s drops 128 max backlog 24326 B | probe 38.999 ms | idle 72.3%
+  AB   P2 M BA udp   t1: goodput - udp 15.00 | delivered 9.53 Mbit/s drops 2864 max backlog 24718 B | probe 41.367 ms | idle 56.5%
+  AB   P2 M BA udp   t2: goodput - udp 15.00 | delivered 9.53 Mbit/s drops 2864 max backlog 24718 B | probe 41.567 ms | idle 68.5%
+  AB   P2 I AB tcp1  t1: goodput 19.06 udp - | delivered 18.32 Mbit/s drops 18 max backlog 244264 B | probe 120.878 ms | idle 70.3%
+  AB   P2 I AB tcp1  t2: goodput 19.08 udp - | delivered 18.33 Mbit/s drops 19 max backlog 244264 B | probe 121.032 ms | idle 87.2%
+  AB   P2 I AB tcp1  t3: goodput 19.08 udp - | delivered 18.43 Mbit/s drops 25 max backlog 244060 B | probe 122.405 ms | idle 86.5%
+  AB   P2 I AB tcp4  t1: goodput 19.09 udp - | delivered 18.16 Mbit/s drops 13 max backlog 247292 B | probe 130.355 ms | idle 87.0%
+  AB   P2 I AB udp   t1: goodput - udp 29.99 | delivered 18.31 Mbit/s drops 5537 max backlog 249976 B | probe 141.094 ms | idle 88.0%
+  AB   P2 I AB udp   t2: goodput - udp 30.00 | delivered 18.33 Mbit/s drops 5536 max backlog 249976 B | probe 141.055 ms | idle 88.3%
+  AB   P2 I BA tcp1  t1: goodput 19.09 udp - | delivered 19.07 Mbit/s drops 20 max backlog 245742 B | probe 122.458 ms | idle 87.5%
+  AB   P2 I BA tcp1  t2: goodput 19.09 udp - | delivered 19.25 Mbit/s drops 21 max backlog 242750 B | probe 114.908 ms | idle 88.3%
+  AB   P2 I BA tcp1  t3: goodput 19.09 udp - | delivered 19.09 Mbit/s drops 18 max backlog 247088 B | probe 121.504 ms | idle 89.5%
+  AB   P2 I BA tcp4  t1: goodput 19.08 udp - | delivered 19.06 Mbit/s drops 14 max backlog 245778 B | probe 131.099 ms | idle 74.7%
+  AB   P2 I BA udp   t1: goodput - udp 30.00 | delivered 18.57 Mbit/s drops 5625 max backlog 249976 B | probe 141.284 ms | idle 90.7%
+  AB   P2 I BA udp   t2: goodput - udp 29.99 | delivered 18.55 Mbit/s drops 5635 max backlog 249976 B | probe 141.13 ms | idle 90.3%
+  AB   P2 L AB tcp1  t1: goodput 9.93 udp - | delivered 8.93 Mbit/s drops 33 max backlog 249316 B | probe 223.913 ms | idle 88.4%
+  AB   P2 L AB tcp1  t2: goodput 9.94 udp - | delivered 8.95 Mbit/s drops 29 max backlog 249316 B | probe 241.771 ms | idle 92.3%
+  AB   P2 L AB tcp1  t3: goodput 9.91 udp - | delivered 8.93 Mbit/s drops 34 max backlog 247496 B | probe 226.274 ms | idle 88.9%
+  AB   P2 L AB tcp4  t1: goodput 9.53 udp - | delivered 8.86 Mbit/s drops 11 max backlog 249214 B | probe 245.853 ms | idle 92.3%
+  AB   P2 L AB udp   t1: goodput - udp 15.00 | delivered 8.95 Mbit/s drops 2673 max backlog 249146 B | probe 260.75 ms | idle 91.2%
+  AB   P2 L AB udp   t2: goodput - udp 15.00 | delivered 8.95 Mbit/s drops 2673 max backlog 249044 B | probe 261.158 ms | idle 85.2%
+  AB   P2 L BA tcp1  t1: goodput 4.74 udp - | delivered 4.77 Mbit/s drops 28 max backlog 124862 B | probe 227.45 ms | idle 90.8%
+  AB   P2 L BA tcp1  t2: goodput 4.74 udp - | delivered 4.82 Mbit/s drops 28 max backlog 123654 B | probe 226.754 ms | idle 90.6%
+  AB   P2 L BA tcp1  t3: goodput 4.74 udp - | delivered 4.77 Mbit/s drops 28 max backlog 121936 B | probe 227.246 ms | idle 92.8%
+  AB   P2 L BA tcp4  t1: goodput 4.75 udp - | delivered 4.69 Mbit/s drops 51 max backlog 124964 B | probe 248.727 ms | idle 90.1%
+  AB   P2 L BA udp   t1: goodput - udp 7.50 | delivered 4.56 Mbit/s drops 1405 max backlog 124928 B | probe 261.882 ms | idle 89.9%
+  AB   P2 L BA udp   t2: goodput - udp 7.50 | delivered 4.57 Mbit/s drops 1406 max backlog 124928 B | probe 261.582 ms | idle 91.8%
+  C    P2 I AB tcp1  t1: goodput 18.96 udp - | delivered 18.21 Mbit/s drops 17 max backlog 247292 B | probe 115.074 ms | idle 83.2%
+  C    P2 I AB tcp1  t1: goodput 14.15 udp - | delivered 19.42 Mbit/s drops 63 max backlog 248058 B | probe 120.404 ms | idle 81.8%
+  C    P2 I AB tcp1  t1: goodput 9.40 udp - | delivered 20.43 Mbit/s drops 48 max backlog 249288 B | probe 125.501 ms | idle 74.8%
+  C    P2 I AB tcp1  t1: goodput 4.35 udp - | delivered 21.36 Mbit/s drops 47 max backlog 249250 B | probe 128.311 ms | idle 85.1%
+  C    P2 I AB tcp1  t1: goodput 0.10 udp - | delivered 21.68 Mbit/s drops 579 max backlog 249976 B | probe 141.207 ms | idle 82.7%
+  C    P2 I AB tcp1  t1: goodput 0.06 udp - | delivered 18.67 Mbit/s drops 4365 max backlog 249976 B | probe 141.086 ms | idle 86.2%
+  C    P2 I AB tcp1  t2: goodput 19.07 udp - | delivered 18.29 Mbit/s drops 16 max backlog 242750 B | probe 120.698 ms | idle 84.8%
+  C    P2 I AB tcp1  t2: goodput 14.37 udp - | delivered 19.40 Mbit/s drops 51 max backlog 247224 B | probe 120.146 ms | idle 81.5%
+  C    P2 I AB tcp1  t2: goodput 9.25 udp - | delivered 20.47 Mbit/s drops 34 max backlog 243262 B | probe 120.85 ms | idle 79.5%
+  C    P2 I AB tcp1  t2: goodput 4.35 udp - | delivered 21.35 Mbit/s drops 49 max backlog 249972 B | probe 128.151 ms | idle 85.6%
+  C    P2 I AB tcp1  t2: goodput 0.15 udp - | delivered 21.53 Mbit/s drops 599 max backlog 249976 B | probe 140.995 ms | idle 82.0%
+  C    P2 I AB tcp1  t2: goodput 0.01 udp - | delivered 19.75 Mbit/s drops 4377 max backlog 249976 B | probe 140.821 ms | idle 90.2%
+  D    P2 M AB udp   t1: goodput - udp 5.00 | delivered 4.87 Mbit/s drops 0 max backlog 0 B | probe 22.081 ms | idle 90.5%
+  D    P2 M AB udp   t1: goodput - udp 9.00 | delivered 8.75 Mbit/s drops 0 max backlog 0 B | probe 22.284 ms | idle 89.2%
+  D    P2 M AB udp   t1: goodput - udp 12.00 | delivered 9.42 Mbit/s drops 1222 max backlog 24718 B | probe 41.606 ms | idle 85.4%
+  D    P2 I AB udp   t1: goodput - udp 10.00 | delivered 9.46 Mbit/s drops 0 max backlog 0 B | probe 41.311 ms | idle 95.2%
+  D    P2 I AB udp   t1: goodput - udp 18.00 | delivered 17.02 Mbit/s drops 0 max backlog 0 B | probe 41.87 ms | idle 90.9%
+  D    P2 I AB udp   t1: goodput - udp 24.00 | delivered 18.32 Mbit/s drops 2319 max backlog 249976 B | probe 141.14 ms | idle 85.2%
+  D    P2 L AB udp   t1: goodput - udp 5.00 | delivered 4.63 Mbit/s drops 0 max backlog 0 B | probe 62.288 ms | idle 89.6%
+  D    P2 L AB udp   t1: goodput - udp 9.00 | delivered 8.28 Mbit/s drops 0 max backlog 0 B | probe 62.145 ms | idle 89.6%
+  D    P2 L AB udp   t1: goodput - udp 12.00 | delivered 8.95 Mbit/s drops 1066 max backlog 249146 B | probe 260.869 ms | idle 84.3%
+
+Status: complete, 57 cases
+Raw: /home/yazdan/Downloads/mpls/results/phase2/raw_20261115_092244.jsonl
+Meta: /home/yazdan/Downloads/mpls/results/phase2/meta_20261115_092244.json
+Cleanup: {'bridges': '(none)', 'processes': '(none)'}

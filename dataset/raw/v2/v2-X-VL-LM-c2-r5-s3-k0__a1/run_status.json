@@ -1,0 +1,133 @@
+{
+ "run_id": "v2-X-VL-LM-c2-r5-s3-k0",
+ "attempt": 1,
+ "status": "validated",
+ "t_start": 1794844539.786283,
+ "stage": "postprocess",
+ "storage": {
+  "worst_level": "OK",
+  "avail_start": 4205797376,
+  "avail_end": 4198764544,
+  "fs_consumed_bytes": 7032832
+ },
+ "assignment_verified": {
+  "sA": {
+   "voip": "L",
+   "bulk": "M"
+  },
+  "sB": {
+   "voip": "L",
+   "bulk": "M"
+  }
+ },
+ "error": null,
+ "cleanup": {
+  "clean": true,
+  "problems": [],
+  "forced_cleanup": false
+ },
+ "t_end": 1794844659.0892618,
+ "validation": [
+  {
+   "check": "run_config present and complete",
+   "ok": true,
+   "detail": "missing keys []"
+  },
+  {
+   "check": "traffic window consistent",
+   "ok": true,
+   "detail": "1794844560.655..1794844650.655 (90.0 s)"
+  },
+  {
+   "check": "collector completed",
+   "ok": true,
+   "detail": "collector status completed"
+  },
+  {
+   "check": "telemetry present, schema 1, no tier G in feature file",
+   "ok": true,
+   "detail": "5605 records, 0 bad"
+  },
+  {
+   "check": "probe windows M",
+   "ok": true,
+   "detail": "90 of 90 s"
+  },
+  {
+   "check": "probe windows I",
+   "ok": true,
+   "detail": "90 of 90 s"
+  },
+  {
+   "check": "probe windows L",
+   "ok": true,
+   "detail": "90 of 90 s"
+  },
+  {
+   "check": "policy voip=L applied on both edges",
+   "ok": true,
+   "detail": "90/90 records match"
+  },
+  {
+   "check": "policy bulk=M applied on both edges",
+   "ok": true,
+   "detail": "90/90 records match"
+  },
+  {
+   "check": "voip ground truth present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "voip AB sent >= 98% of 9000",
+   "ok": true,
+   "detail": "sent 9000"
+  },
+  {
+   "check": "voip AB accounting consistent",
+   "ok": true,
+   "detail": "{\"sent\": 9000, \"received\": 8992, \"lost\": 8, \"duplicates\": 0, \"reordered\": 1, \"rtt_samples\": 8950, \"rx_without_tx\": 0, \"timestamp_mismatch\": 0}"
+  },
+  {
+   "check": "voip BA sent >= 98% of 9000",
+   "ok": true,
+   "detail": "sent 9000"
+  },
+  {
+   "check": "voip BA accounting consistent",
+   "ok": true,
+   "detail": "{\"sent\": 9000, \"received\": 8991, \"lost\": 9, \"duplicates\": 0, \"reordered\": 0, \"rtt_samples\": 8949, \"rx_without_tx\": 0, \"timestamp_mismatch\": 0}"
+  },
+  {
+   "check": "bulk receiver samples cover the traffic period",
+   "ok": true,
+   "detail": "901 samples, expected 900"
+  },
+  {
+   "check": "bulk cumulative counter monotonic and > 0",
+   "ok": true,
+   "detail": "final 56249279 bytes"
+  },
+  {
+   "check": "bulk source ran the full period",
+   "ok": true,
+   "detail": "{\"event\": \"source_stop\", \"interrupted\": false, \"offered_mbit\": 4.999972521407279, \"debt_dropped_bytes\": 0}"
+  },
+  {
+   "check": "all scenario actions applied on time",
+   "ok": true,
+   "detail": "15 planned, 15 applied, 0 failed, 0 late"
+  },
+  {
+   "check": "environment clean after the run",
+   "ok": true,
+   "detail": "{\"clean\": true, \"problems\": [], \"forced_cleanup\": false}"
+  },
+  {
+   "check": "storage never critical",
+   "ok": true,
+   "detail": "{\"worst_level\": \"OK\", \"avail_start\": 4205797376, \"avail_end\": 4198764544, \"fs_consumed_bytes\": 7032832}"
+  }
+ ],
+ "run_dir_bytes": 6783848
+}

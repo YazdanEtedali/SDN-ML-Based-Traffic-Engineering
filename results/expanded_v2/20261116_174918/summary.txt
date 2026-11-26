@@ -1,0 +1,13 @@
+=== expanded v2 pipeline 20261116_174918 mode=all start 17:49:18; run deadline 21:29:16
+free bytes at start: 4583256064
+=== G1 runner integration (17:49:18)
+Report: /home/yazdan/Downloads/mpls/results/runner_selftest/20261116_174918/runner_integration_report.md
+Overall: 42/42 PASS
+=== G2 regression (17:55:09)
+Overall: 55/55 checks PASS
+Overall: 49/49 PASS
+Overall: 31/32 PASS
+  [FAIL] R5 all 8 switches reconciled; nothing installed or removed: 5 verified switches, installed 0 removed 0
+Overall: 15/15 PASS
+Summary: /home/yazdan/Downloads/mpls/results/regression/20261116_175509/summary.txt
+=== end 18:04:38: G2 FAILED: missing 'Overall: 32/32 PASS'

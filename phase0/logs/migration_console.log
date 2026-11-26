@@ -1,0 +1,88 @@
+*** Creating network
+*** Adding controller
+*** Adding hosts:
+h1 h2 h3 h4 
+*** Adding switches:
+s1 s2 
+*** Adding links:
+(h1, s1) (h2, s2) (h3, s1) (h4, s2) (s1, s2) (s1, s2) 
+*** Configuring hosts
+h1 h2 h3 h4 
+*** Starting controller
+c0 
+*** Starting 2 switches
+s1 s2 ...
+*** Waiting for switches to connect
+s1 s2 
+*** Stopping 1 controllers
+c0 
+*** Stopping 6 links
+......
+*** Stopping 2 switches
+s1 s2 
+*** Stopping 4 hosts
+h1 h2 h3 h4 
+*** Done
+*** Scenario equal_paths
+    [PASS] ping h1->h2 on path 1: 3 received
+    [PASS] ping h3->h4 on path 1: 3 received
+    [PASS] initial rules: F1 and F2 on path 1 only (4 rules each): F1P1=4 F2P1=4 F1P2=0
+    [PASS] A_initial: s1-eth2 carries ~1800 pkts: tx delta 1802 (expected 1800)
+    [PASS] A_initial: s1-eth3 carries no stream traffic: tx delta 2 (expected 0)
+    [PASS] A_initial: F1 rules with cookie 0xb011 match the stream: +2004 packets
+    [PASS] mbb F1 p1->p2: barriers acknowledged, no OpenFlow errors: duration 504.9 ms, errors 0
+    [PASS] mbb F1 p1->p2: new cookie 0xb012 has 4 rules, old cookie 0xb011 removed: new=4 old=0
+    [PASS] B_after_mbb_to_p2: s1-eth2 carries ~999 pkts: tx delta 1000 (expected 999)
+    [PASS] B_after_mbb_to_p2: s1-eth3 carries ~999 pkts: tx delta 1001 (expected 999)
+    [PASS] B_after_mbb_to_p2: F1 rules with cookie 0xb012 match the stream: +2001 packets
+    [PASS] mbb F1 p2->p1: barriers acknowledged, no OpenFlow errors: duration 504.7 ms, errors 0
+    [PASS] mbb F1 p2->p1: new cookie 0xb011 has 4 rules, old cookie 0xb012 removed: new=4 old=0
+    [PASS] C_after_mbb_back_to_p1: s1-eth2 carries ~1701 pkts: tx delta 1703 (expected 1701)
+    [PASS] C_after_mbb_back_to_p1: s1-eth3 carries no stream traffic: tx delta 0 (expected 0)
+    [PASS] C_after_mbb_back_to_p1: F1 rules with cookie 0xb011 match the stream: +1753 packets
+    [PASS] bbm F1 p1->p2: barriers acknowledged, no OpenFlow errors: duration 104.4 ms, errors 0
+    [PASS] bbm F1 p1->p2: new cookie 0xb012 has 4 rules, old cookie 0xb011 removed: new=4 old=0
+    [PASS] D_after_bbm_to_p2: s1-eth2 carries ~749 pkts: tx delta 753 (expected 749)
+    [PASS] D_after_bbm_to_p2: s1-eth3 carries ~749 pkts: tx delta 750 (expected 749)
+    [PASS] D_after_bbm_to_p2: F1 rules with cookie 0xb012 match the stream: +1504 packets
+    [PASS] F2 rules never reinstalled (4 rules, durations monotonic): 4 rules, youngest 12.6s; 4 rules, youngest 13.0s; 4 rules, youngest 15.9s
+    [PASS] F1 mbb F1 p1->p2: zero loss: 0 lost
+    [PASS] F1 mbb F1 p2->p1: zero loss: 0 lost
+    [PASS] F1 bbm F1 p1->p2 (control): interruption detected: 52 lost, interruption 103.6 ms
+    [PASS] F2 (unrelated) stream: zero loss, zero reordering over whole run: lost 0, reordered 0, sent 7001
+    [PASS] F2 during "mbb F1 p1->p2": no loss: lost 0, max gap 4.08 ms
+    [PASS] F2 during "mbb F1 p2->p1": no loss: lost 0, max gap 5.22 ms
+    [PASS] F2 during "bbm F1 p1->p2": no loss: lost 0, max gap 4.28 ms
+*** Scenario path1_slower_10ms
+    [PASS] ping h1->h2 on path 1: 3 received
+    [PASS] ping h3->h4 on path 1: 3 received
+    [PASS] initial rules: F1 and F2 on path 1 only (4 rules each): F1P1=4 F2P1=4 F1P2=0
+    [PASS] A_initial: s1-eth2 carries ~1799 pkts: tx delta 1800 (expected 1799)
+    [PASS] A_initial: s1-eth3 carries no stream traffic: tx delta 0 (expected 0)
+    [PASS] A_initial: F1 rules with cookie 0xb011 match the stream: +2002 packets
+    [PASS] mbb F1 p1->p2: barriers acknowledged, no OpenFlow errors: duration 504.3 ms, errors 0
+    [PASS] mbb F1 p1->p2: new cookie 0xb012 has 4 rules, old cookie 0xb011 removed: new=4 old=0
+    [PASS] B_after_mbb_to_p2: s1-eth2 carries ~1000 pkts: tx delta 1002 (expected 1000)
+    [PASS] B_after_mbb_to_p2: s1-eth3 carries ~1000 pkts: tx delta 1001 (expected 1000)
+    [PASS] B_after_mbb_to_p2: F1 rules with cookie 0xb012 match the stream: +1755 packets
+    [PASS] mbb F1 p2->p1: barriers acknowledged, no OpenFlow errors: duration 504.3 ms, errors 0
+    [PASS] mbb F1 p2->p1: new cookie 0xb011 has 4 rules, old cookie 0xb012 removed: new=4 old=0
+    [PASS] C_after_mbb_back_to_p1: s1-eth2 carries ~1699 pkts: tx delta 1699 (expected 1699)
+    [PASS] C_after_mbb_back_to_p1: s1-eth3 carries no stream traffic: tx delta 2 (expected 0)
+    [PASS] C_after_mbb_back_to_p1: F1 rules with cookie 0xb011 match the stream: +1504 packets
+    [PASS] bbm F1 p1->p2: barriers acknowledged, no OpenFlow errors: duration 104.3 ms, errors 0
+    [PASS] bbm F1 p1->p2: new cookie 0xb012 has 4 rules, old cookie 0xb011 removed: new=4 old=0
+    [PASS] D_after_bbm_to_p2: s1-eth2 carries ~750 pkts: tx delta 750 (expected 750)
+    [PASS] D_after_bbm_to_p2: s1-eth3 carries ~750 pkts: tx delta 750 (expected 750)
+    [PASS] D_after_bbm_to_p2: F1 rules with cookie 0xb012 match the stream: +1502 packets
+    [PASS] F2 rules never reinstalled (4 rules, durations monotonic): 4 rules, youngest 12.6s; 4 rules, youngest 13.0s; 4 rules, youngest 15.9s
+    [PASS] F1 mbb F1 p1->p2: zero loss: 0 lost
+    [PASS] F1 mbb F1 p2->p1: zero loss: 0 lost
+    [PASS] F1 bbm F1 p1->p2 (control): interruption detected: 57 lost, interruption 104.5 ms
+    [FAIL] F2 (unrelated) stream: zero loss, zero reordering over whole run: lost 0, reordered 1, sent 7001
+    [PASS] F2 during "mbb F1 p1->p2": no loss: lost 0, max gap 5.46 ms
+    [PASS] F2 during "mbb F1 p2->p1": no loss: lost 0, max gap 4.49 ms
+    [PASS] F2 during "bbm F1 p1->p2": no loss: lost 0, max gap 5.19 ms
+
+Results: /home/yazdan/Downloads/mpls/phase0/logs/migration_20261114_014617.md
+Overall: FAIL

@@ -1,0 +1,13 @@
+{
+  "_comment": "Storage protection thresholds (STORAGE_MONITOR.md). Bytes are decimal (1 GB = 1e9). A level triggers when EITHER its free-bytes or its used-percent condition is met (the more conservative applies). Set a *_used_pct to null to disable that condition.",
+  "warning_free_bytes": 1500000000,
+  "critical_free_bytes": 750000000,
+  "warning_used_pct": null,
+  "critical_used_pct": null,
+  "min_start_free_bytes": 1500000000,
+  "check_interval_s": 30,
+  "growth_window_s": 600,
+  "run_size_interval_s": 60,
+  "log_path": "results/storage_monitor.log",
+  "transfer_candidate_min_age_s": 3600
+}

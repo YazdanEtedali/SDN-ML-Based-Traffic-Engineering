@@ -1,0 +1,46 @@
+*** Creating network
+*** Adding controller
+*** Adding hosts:
+h1 h2 
+*** Adding switches:
+s1 s2 
+*** Adding links:
+(h1, s1) (h2, s2) (s1, s2) 
+*** Configuring hosts
+h1 h2 
+*** Starting controller
+c0 
+*** Starting 2 switches
+s1 s2 ...
+*** Waiting for switches to connect
+s1 s2 
+*** Capturing 20 s of idle traffic (IPv6 identification)
+*** Warm-up: install learned rules (first packets go via Ryu)
+*** Test baseline               netem {'s1-eth2': None, 's2-eth2': None}
+    tx=1000 rx=1000 loss=0.00% rtt median=0.067 ms min=0.023 ms  PASS
+*** Test delay_oneway           netem {'s1-eth2': 'delay 50ms', 's2-eth2': None}
+    tx=1000 rx=1000 loss=0.00% rtt median=50.700 ms min=50.000 ms  PASS
+*** Test delay_bidirectional    netem {'s1-eth2': 'delay 50ms', 's2-eth2': 'delay 50ms'}
+    tx=1000 rx=1000 loss=0.00% rtt median=101.000 ms min=100.000 ms  PASS
+*** Test loss_oneway            netem {'s1-eth2': 'loss 10%', 's2-eth2': None}
+    tx=1000 rx=903 loss=9.70% rtt median=0.064 ms min=0.021 ms  PASS
+*** Test loss_bidirectional     netem {'s1-eth2': 'loss 10%', 's2-eth2': 'loss 10%'}
+    tx=1000 rx=796 loss=20.40% rtt median=0.066 ms min=0.017 ms  PASS
+*** Test combined_asymmetric    netem {'s1-eth2': 'delay 40ms loss 5%', 's2-eth2': 'delay 10ms'}
+    tx=1000 rx=956 loss=4.40% rtt median=51.200 ms min=50.100 ms  PASS
+*** Test recovery               netem {'s1-eth2': None, 's2-eth2': None}
+    tx=1000 rx=1000 loss=0.00% rtt median=0.056 ms min=0.015 ms  PASS
+*** Stopping 1 controllers
+c0 
+*** Stopping 3 links
+...
+*** Stopping 2 switches
+s1 s2 
+*** Stopping 2 hosts
+h1 h2 
+*** Done
+
+Results: /home/yazdan/Downloads/mpls/phase0/logs/tc_impairment_20261114_012443.md
+         /home/yazdan/Downloads/mpls/phase0/logs/tc_impairment_20261114_012443.json
+         /home/yazdan/Downloads/mpls/phase0/logs/ipv6_capture_20261114_012443.txt
+Overall: 7/7 test cases PASS

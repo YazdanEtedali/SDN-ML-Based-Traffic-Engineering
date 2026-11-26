@@ -1,0 +1,62 @@
+=== pilot pipeline 20261115_183248 mode=all (started 18:32:48)
+free bytes at start: 4843638784
+=== G1 runner integration (18:32:48)
+Report: /home/yazdan/Downloads/mpls/results/runner_selftest/20261115_183248/runner_integration_report.md
+Overall: 42/42 PASS
+=== G2 regression suites (18:38:40)
+Overall: 55/55 checks PASS
+Overall: 49/49 PASS
+Overall: 32/32 PASS
+Overall: 15/15 PASS
+Summary: /home/yazdan/Downloads/mpls/results/regression/20261115_183840/summary.txt
+=== G3 pilot: 12 runs (18:47:58)
+STORAGE OK: 4.77 GB available of 24.65 GB (79.6% used) on /home/yazdan/Downloads/mpls/dataset/raw/pilot; run output - [experiment run S0-vM-bI-c2-r5-s1]
+18:47:58 === RUN S0-vM-bI-c2-r5-s1 attempt 1 -> /home/yazdan/Downloads/mpls/dataset/raw/pilot/S0-vM-bI-c2-r5-s1__a1
+STORAGE OK: 4.77 GB available of 24.65 GB (79.6% used) on /home/yazdan/Downloads/mpls/dataset/raw/pilot; run output 1.22 MB [run S0-vM-bI-c2-r5-s1]
+18:51:29 === S0-vM-bI-c2-r5-s1 VALIDATED: no error; 20/20 checks ok; ; run dir 5.06 MB; fs consumed 5.36 MB
+STORAGE OK: 4.77 GB available of 24.65 GB (79.6% used) on /home/yazdan/Downloads/mpls/dataset/raw/pilot; run output - [experiment run S0-vI-bL-c2-r5-s1]
+18:51:30 === RUN S0-vI-bL-c2-r5-s1 attempt 1 -> /home/yazdan/Downloads/mpls/dataset/raw/pilot/S0-vI-bL-c2-r5-s1__a1
+STORAGE OK: 4.77 GB available of 24.65 GB (79.6% used) on /home/yazdan/Downloads/mpls/dataset/raw/pilot; run output 1.18 MB [run S0-vI-bL-c2-r5-s1]
+18:55:01 === S0-vI-bL-c2-r5-s1 VALIDATED: no error; 20/20 checks ok; ; run dir 5.01 MB; fs consumed 5.26 MB
+STORAGE OK: 4.76 GB available of 24.65 GB (79.6% used) on /home/yazdan/Downloads/mpls/dataset/raw/pilot; run output - [experiment run S0-vL-bM-c2-r5-s1]
+18:55:01 === RUN S0-vL-bM-c2-r5-s1 attempt 1 -> /home/yazdan/Downloads/mpls/dataset/raw/pilot/S0-vL-bM-c2-r5-s1__a1
+STORAGE OK: 4.76 GB available of 24.65 GB (79.6% used) on /home/yazdan/Downloads/mpls/dataset/raw/pilot; run output 1.17 MB [run S0-vL-bM-c2-r5-s1]
+18:58:36 === S0-vL-bM-c2-r5-s1 VALIDATED: no error; 20/20 checks ok; ; run dir 5.07 MB; fs consumed 5.33 MB
+STORAGE OK: 4.76 GB available of 24.65 GB (79.7% used) on /home/yazdan/Downloads/mpls/dataset/raw/pilot; run output - [experiment run S2-vM-bI-c2-r5-s1]
+18:58:36 === RUN S2-vM-bI-c2-r5-s1 attempt 1 -> /home/yazdan/Downloads/mpls/dataset/raw/pilot/S2-vM-bI-c2-r5-s1__a1
+STORAGE OK: 4.76 GB available of 24.65 GB (79.7% used) on /home/yazdan/Downloads/mpls/dataset/raw/pilot; run output 1.06 MB [run S2-vM-bI-c2-r5-s1]
+19:02:07 === S2-vM-bI-c2-r5-s1 VALIDATED: no error; 20/20 checks ok; ; run dir 5.08 MB; fs consumed 5.33 MB
+STORAGE OK: 4.75 GB available of 24.65 GB (79.7% used) on /home/yazdan/Downloads/mpls/dataset/raw/pilot; run output - [experiment run S2-vI-bL-c2-r5-s1]
+19:02:07 === RUN S2-vI-bL-c2-r5-s1 attempt 1 -> /home/yazdan/Downloads/mpls/dataset/raw/pilot/S2-vI-bL-c2-r5-s1__a1
+STORAGE OK: 4.75 GB available of 24.65 GB (79.7% used) on /home/yazdan/Downloads/mpls/dataset/raw/pilot; run output 1.02 MB [run S2-vI-bL-c2-r5-s1]
+19:05:39 === S2-vI-bL-c2-r5-s1 VALIDATED: no error; 20/20 checks ok; ; run dir 5.14 MB; fs consumed 5.40 MB
+STORAGE OK: 4.75 GB available of 24.65 GB (79.7% used) on /home/yazdan/Downloads/mpls/dataset/raw/pilot; run output - [experiment run S2-vL-bM-c2-r5-s1]
+19:05:39 === RUN S2-vL-bM-c2-r5-s1 attempt 1 -> /home/yazdan/Downloads/mpls/dataset/raw/pilot/S2-vL-bM-c2-r5-s1__a1
+STORAGE OK: 4.75 GB available of 24.65 GB (79.7% used) on /home/yazdan/Downloads/mpls/dataset/raw/pilot; run output 998.12 kB [run S2-vL-bM-c2-r5-s1]
+19:09:09 === S2-vL-bM-c2-r5-s1 VALIDATED: no error; 20/20 checks ok; ; run dir 5.11 MB; fs consumed 5.38 MB
+STORAGE OK: 4.74 GB available of 24.65 GB (79.7% used) on /home/yazdan/Downloads/mpls/dataset/raw/pilot; run output - [experiment run S4-vM-bI-c2-r5-s1]
+19:09:09 === RUN S4-vM-bI-c2-r5-s1 attempt 1 -> /home/yazdan/Downloads/mpls/dataset/raw/pilot/S4-vM-bI-c2-r5-s1__a1
+STORAGE OK: 4.74 GB available of 24.65 GB (79.7% used) on /home/yazdan/Downloads/mpls/dataset/raw/pilot; run output 1.10 MB [run S4-vM-bI-c2-r5-s1]
+19:12:46 === S4-vM-bI-c2-r5-s1 VALIDATED: no error; 21/21 checks ok; ; run dir 5.10 MB; fs consumed 5.36 MB
+STORAGE OK: 4.74 GB available of 24.65 GB (79.7% used) on /home/yazdan/Downloads/mpls/dataset/raw/pilot; run output - [experiment run S4-vI-bL-c2-r5-s1]
+19:12:46 === RUN S4-vI-bL-c2-r5-s1 attempt 1 -> /home/yazdan/Downloads/mpls/dataset/raw/pilot/S4-vI-bL-c2-r5-s1__a1
+STORAGE OK: 4.73 GB available of 24.65 GB (79.8% used) on /home/yazdan/Downloads/mpls/dataset/raw/pilot; run output 1.12 MB [run S4-vI-bL-c2-r5-s1]
+19:16:17 === S4-vI-bL-c2-r5-s1 VALIDATED: no error; 21/21 checks ok; ; run dir 5.08 MB; fs consumed 5.36 MB
+STORAGE OK: 4.73 GB available of 24.65 GB (79.8% used) on /home/yazdan/Downloads/mpls/dataset/raw/pilot; run output - [experiment run S4-vL-bM-c2-r5-s1]
+19:16:17 === RUN S4-vL-bM-c2-r5-s1 attempt 1 -> /home/yazdan/Downloads/mpls/dataset/raw/pilot/S4-vL-bM-c2-r5-s1__a1
+STORAGE OK: 4.73 GB available of 24.65 GB (79.8% used) on /home/yazdan/Downloads/mpls/dataset/raw/pilot; run output 1.01 MB [run S4-vL-bM-c2-r5-s1]
+19:19:48 === S4-vL-bM-c2-r5-s1 VALIDATED: no error; 21/21 checks ok; ; run dir 5.12 MB; fs consumed 5.39 MB
+STORAGE OK: 4.72 GB available of 24.65 GB (79.8% used) on /home/yazdan/Downloads/mpls/dataset/raw/pilot; run output - [experiment run S5-vM-bI-c2-r5-s1]
+19:19:48 === RUN S5-vM-bI-c2-r5-s1 attempt 1 -> /home/yazdan/Downloads/mpls/dataset/raw/pilot/S5-vM-bI-c2-r5-s1__a1
+STORAGE OK: 4.72 GB available of 24.65 GB (79.8% used) on /home/yazdan/Downloads/mpls/dataset/raw/pilot; run output 1.14 MB [run S5-vM-bI-c2-r5-s1]
+19:23:24 === S5-vM-bI-c2-r5-s1 VALIDATED: no error; 20/20 checks ok; ; run dir 5.05 MB; fs consumed 5.30 MB
+STORAGE OK: 4.72 GB available of 24.65 GB (79.8% used) on /home/yazdan/Downloads/mpls/dataset/raw/pilot; run output - [experiment run S5-vI-bL-c2-r5-s1]
+19:23:24 === RUN S5-vI-bL-c2-r5-s1 attempt 1 -> /home/yazdan/Downloads/mpls/dataset/raw/pilot/S5-vI-bL-c2-r5-s1__a1
+STORAGE OK: 4.72 GB available of 24.65 GB (79.8% used) on /home/yazdan/Downloads/mpls/dataset/raw/pilot; run output 875.17 kB [run S5-vI-bL-c2-r5-s1]
+19:26:50 === S5-vI-bL-c2-r5-s1 VALIDATED: no error; 20/20 checks ok; ; run dir 4.98 MB; fs consumed 5.23 MB
+STORAGE OK: 4.71 GB available of 24.65 GB (79.8% used) on /home/yazdan/Downloads/mpls/dataset/raw/pilot; run output - [experiment run S5-vL-bM-c2-r5-s1]
+19:26:51 === RUN S5-vL-bM-c2-r5-s1 attempt 1 -> /home/yazdan/Downloads/mpls/dataset/raw/pilot/S5-vL-bM-c2-r5-s1__a1
+STORAGE OK: 4.71 GB available of 24.65 GB (79.8% used) on /home/yazdan/Downloads/mpls/dataset/raw/pilot; run output 1.04 MB [run S5-vL-bM-c2-r5-s1]
+19:30:21 === S5-vL-bM-c2-r5-s1 VALIDATED: no error; 20/20 checks ok; ; run dir 5.03 MB; fs consumed 5.30 MB
+free bytes at end: 4708904960
+=== end 19:30:21: OK

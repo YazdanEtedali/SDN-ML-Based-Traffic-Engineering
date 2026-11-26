@@ -1,0 +1,8 @@
+{
+  "version": "sla-candidates-1",
+  "status": "PROVISIONAL",
+  "_note": "Candidate values pending the SLA literature review (D10). Not project SLAs. RTT-based delay assumes symmetric delay; it does not establish one-way compliance.",
+  "voip": {"rtt_mean_ms_max": 200.0, "jitter_ms_max": 30.0, "loss_ratio_max": 0.01,
+           "pkt_rate_per_call_pps": 50, "min_sent_fraction": 0.9, "min_rtt_samples": 10},
+  "bulk": {"goodput_ratio_min": 0.9, "payload_fraction_of_wire": 0.9564, "min_coverage": 0.9, "sample_period_s": 0.1}
+}

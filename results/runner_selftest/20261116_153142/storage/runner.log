@@ -1,0 +1,10 @@
+15:36:59 plan pilot: 2 runs -> /home/yazdan/Downloads/mpls/results/runner_selftest/20261116_153142/storage
+15:36:59 === RUN S0-vI-bL-c2-r5-s1 attempt 1 -> /home/yazdan/Downloads/mpls/results/runner_selftest/20261116_153142/storage/S0-vI-bL-c2-r5-s1__a1
+15:36:59   [S0-vI-bL-c2-r5-s1__a1] start_ryu
+15:37:00   [S0-vI-bL-c2-r5-s1__a1] start_topology
+15:37:13   [S0-vI-bL-c2-r5-s1__a1] assign
+15:37:13   [S0-vI-bL-c2-r5-s1__a1] start_telemetry
+15:37:19   [S0-vI-bL-c2-r5-s1__a1] traffic
+15:37:30   [S0-vI-bL-c2-r5-s1__a1] teardown
+15:37:32 === S0-vI-bL-c2-r5-s1 INCOMPLETE_STORAGE: storage CRITICAL (0.50 GB free): run stopped safely; 10/20 checks ok; probe windows M (9 of 40 s); probe windows I (9 of 40 s); probe windows L (8 of 40 s); policy voip=I applied on both edges (9/9 records match); policy bulk=L applied on both edges (9/9 records match); voip AB sent >= 98% of 4000 (sent 753); voip BA sent >= 98% of 4000 (sent 753); bulk receiver samples cover the traffic period (76 samples, expected 400); bulk source ran the full period ({"event": "source_stop", "interrupted": true, "offered_mbit": 4.990519733099688, "debt_dropped_bytes": 0}); storage never critical ({"worst_level": "CRITICAL", "avail_start": 4622729216, "avail_end": 499998720, ; run dir 2.30 MB; fs consumed 4122.73 MB
+15:37:32 STORAGE: stopping the plan; no further runs are started

@@ -1,0 +1,13 @@
+selftest schedules: {"S2-vM-bI-c2-r5-s1": [[12, "loss", {"underlay": "I", "dir": "AB", "loss": 0.05}], [18.120925512334075, "nominal", {"underlay": "I"}], [28, "nominal", {"underlay": "all"}]], "S4-vI-bL-c2-r5-s1": [[12, "cross_load", {"fraction": 0.134}], [15.455703438196103, "cross_load", {"fraction": 0.56}], [19.148771497596872, "cross_load", {"fraction": 0.126}], [24.113465322147828, "cross_load", {"fraction": 0.726}], [27.343041740840373, "cross_load", {"fraction": 0.512}], [28, "cross_load", {"fraction": 0.0}], [28, "nominal", {"underlay": "all"}]], "S5-vL-bM-c2-r5-s1": [[12, "rate", {"underlay": "L", "dir"
+Traceback (most recent call last):
+  File "/home/yazdan/Downloads/mpls/validation/runner_integration.py", line 219, in <module>
+    sys.exit(main())
+  File "/home/yazdan/Downloads/mpls/validation/runner_integration.py", line 78, in main
+    rc, so, dt = run_runner(out, mp, sel)
+  File "/home/yazdan/Downloads/mpls/validation/runner_integration.py", line 47, in run_runner
+    p = subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, universal_newlines=True)
+  File "/usr/lib/python3.8/subprocess.py", line 495, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+  File "/usr/lib/python3.8/subprocess.py", line 1015, in communicate
+    stdout = self.stdout.read()
+KeyboardInterrupt

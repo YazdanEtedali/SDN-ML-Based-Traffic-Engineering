@@ -1,0 +1,56 @@
+### s1-eth2 (17 lines)
+01:24:52.026359 22:84:92:35:83:4a > 33:33:00:00:00:fb, ethertype IPv6 (0x86dd), length 107: fe80::2084:92ff:fe35:834a.5353 > ff02::fb.5353: 0 [2q] PTR (QM)? _ipps._tcp.local. PTR (QM)? _ipp._tcp.local. (45)
+01:24:52.026427 96:e6:e3:e5:41:7d > 33:33:00:00:00:fb, ethertype IPv6 (0x86dd), length 107: fe80::94e6:e3ff:fee5:417d.5353 > ff02::fb.5353: 0 [2q] PTR (QM)? _ipps._tcp.local. PTR (QM)? _ipp._tcp.local. (45)
+01:24:52.346840 00:00:00:00:00:01 > 33:33:00:00:00:02, ethertype IPv6 (0x86dd), length 70: fe80::200:ff:fe00:1 > ff02::2: ICMP6, router solicitation, length 16
+01:24:52.602819 00:00:00:00:00:02 > 33:33:00:00:00:02, ethertype IPv6 (0x86dd), length 70: fe80::200:ff:fe00:2 > ff02::2: ICMP6, router solicitation, length 16
+01:24:52.858258 96:e6:e3:e5:41:7d > 33:33:00:00:00:02, ethertype IPv6 (0x86dd), length 70: fe80::94e6:e3ff:fee5:417d > ff02::2: ICMP6, router solicitation, length 16
+01:24:52.858335 22:84:92:35:83:4a > 33:33:00:00:00:02, ethertype IPv6 (0x86dd), length 70: fe80::2084:92ff:fe35:834a > ff02::2: ICMP6, router solicitation, length 16
+01:24:53.208345 22:84:92:35:83:4a > 33:33:00:00:00:fb, ethertype IPv6 (0x86dd), length 199: fe80::2084:92ff:fe35:834a.5353 > ff02::fb.5353: 0*- [0q] 2/0/0 (Cache flush) PTR yeezy.local., (Cache flush) AAAA fe80::2084:92ff:fe35:834a (137)
+01:24:53.208421 96:e6:e3:e5:41:7d > 33:33:00:00:00:fb, ethertype IPv6 (0x86dd), length 199: fe80::94e6:e3ff:fee5:417d.5353 > ff02::fb.5353: 0*- [0q] 2/0/0 (Cache flush) PTR yeezy.local., (Cache flush) AAAA fe80::94e6:e3ff:fee5:417d (137)
+01:24:56.027450 22:84:92:35:83:4a > 33:33:00:00:00:fb, ethertype IPv6 (0x86dd), length 107: fe80::2084:92ff:fe35:834a.5353 > ff02::fb.5353: 0 [2q] PTR (QM)? _ipps._tcp.local. PTR (QM)? _ipp._tcp.local. (45)
+01:24:56.027527 96:e6:e3:e5:41:7d > 33:33:00:00:00:fb, ethertype IPv6 (0x86dd), length 107: fe80::94e6:e3ff:fee5:417d.5353 > ff02::fb.5353: 0 [2q] PTR (QM)? _ipps._tcp.local. PTR (QM)? _ipp._tcp.local. (45)
+01:24:59.771763 00:00:00:00:00:01 > 33:33:00:00:00:02, ethertype IPv6 (0x86dd), length 70: fe80::200:ff:fe00:1 > ff02::2: ICMP6, router solicitation, length 16
+01:24:59.771936 00:00:00:00:00:02 > 33:33:00:00:00:02, ethertype IPv6 (0x86dd), length 70: fe80::200:ff:fe00:2 > ff02::2: ICMP6, router solicitation, length 16
+01:25:00.537815 96:e6:e3:e5:41:7d > 33:33:00:00:00:02, ethertype IPv6 (0x86dd), length 70: fe80::94e6:e3ff:fee5:417d > ff02::2: ICMP6, router solicitation, length 16
+01:25:00.794099 22:84:92:35:83:4a > 33:33:00:00:00:02, ethertype IPv6 (0x86dd), length 70: fe80::2084:92ff:fe35:834a > ff02::2: ICMP6, router solicitation, length 16
+01:25:04.029553 22:84:92:35:83:4a > 33:33:00:00:00:fb, ethertype IPv6 (0x86dd), length 107: fe80::2084:92ff:fe35:834a.5353 > ff02::fb.5353: 0 [2q] PTR (QM)? _ipps._tcp.local. PTR (QM)? _ipp._tcp.local. (45)
+01:25:04.029716 96:e6:e3:e5:41:7d > 33:33:00:00:00:fb, ethertype IPv6 (0x86dd), length 107: fe80::94e6:e3ff:fee5:417d.5353 > ff02::fb.5353: 0 [2q] PTR (QM)? _ipps._tcp.local. PTR (QM)? _ipp._tcp.local. (45)
+
+
+### s2-eth2 (17 lines)
+01:24:52.026356 22:84:92:35:83:4a > 33:33:00:00:00:fb, ethertype IPv6 (0x86dd), length 107: fe80::2084:92ff:fe35:834a.5353 > ff02::fb.5353: 0 [2q] PTR (QM)? _ipps._tcp.local. PTR (QM)? _ipp._tcp.local. (45)
+01:24:52.026428 96:e6:e3:e5:41:7d > 33:33:00:00:00:fb, ethertype IPv6 (0x86dd), length 107: fe80::94e6:e3ff:fee5:417d.5353 > ff02::fb.5353: 0 [2q] PTR (QM)? _ipps._tcp.local. PTR (QM)? _ipp._tcp.local. (45)
+01:24:52.346843 00:00:00:00:00:01 > 33:33:00:00:00:02, ethertype IPv6 (0x86dd), length 70: fe80::200:ff:fe00:1 > ff02::2: ICMP6, router solicitation, length 16
+01:24:52.602816 00:00:00:00:00:02 > 33:33:00:00:00:02, ethertype IPv6 (0x86dd), length 70: fe80::200:ff:fe00:2 > ff02::2: ICMP6, router solicitation, length 16
+01:24:52.858264 22:84:92:35:83:4a > 33:33:00:00:00:02, ethertype IPv6 (0x86dd), length 70: fe80::2084:92ff:fe35:834a > ff02::2: ICMP6, router solicitation, length 16
+01:24:52.858288 96:e6:e3:e5:41:7d > 33:33:00:00:00:02, ethertype IPv6 (0x86dd), length 70: fe80::94e6:e3ff:fee5:417d > ff02::2: ICMP6, router solicitation, length 16
+01:24:53.208342 22:84:92:35:83:4a > 33:33:00:00:00:fb, ethertype IPv6 (0x86dd), length 199: fe80::2084:92ff:fe35:834a.5353 > ff02::fb.5353: 0*- [0q] 2/0/0 (Cache flush) PTR yeezy.local., (Cache flush) AAAA fe80::2084:92ff:fe35:834a (137)
+01:24:53.208422 96:e6:e3:e5:41:7d > 33:33:00:00:00:fb, ethertype IPv6 (0x86dd), length 199: fe80::94e6:e3ff:fee5:417d.5353 > ff02::fb.5353: 0*- [0q] 2/0/0 (Cache flush) PTR yeezy.local., (Cache flush) AAAA fe80::94e6:e3ff:fee5:417d (137)
+01:24:56.027447 22:84:92:35:83:4a > 33:33:00:00:00:fb, ethertype IPv6 (0x86dd), length 107: fe80::2084:92ff:fe35:834a.5353 > ff02::fb.5353: 0 [2q] PTR (QM)? _ipps._tcp.local. PTR (QM)? _ipp._tcp.local. (45)
+01:24:56.027528 96:e6:e3:e5:41:7d > 33:33:00:00:00:fb, ethertype IPv6 (0x86dd), length 107: fe80::94e6:e3ff:fee5:417d.5353 > ff02::fb.5353: 0 [2q] PTR (QM)? _ipps._tcp.local. PTR (QM)? _ipp._tcp.local. (45)
+01:24:59.771766 00:00:00:00:00:01 > 33:33:00:00:00:02, ethertype IPv6 (0x86dd), length 70: fe80::200:ff:fe00:1 > ff02::2: ICMP6, router solicitation, length 16
+01:24:59.771935 00:00:00:00:00:02 > 33:33:00:00:00:02, ethertype IPv6 (0x86dd), length 70: fe80::200:ff:fe00:2 > ff02::2: ICMP6, router solicitation, length 16
+01:25:00.537857 96:e6:e3:e5:41:7d > 33:33:00:00:00:02, ethertype IPv6 (0x86dd), length 70: fe80::94e6:e3ff:fee5:417d > ff02::2: ICMP6, router solicitation, length 16
+01:25:00.794086 22:84:92:35:83:4a > 33:33:00:00:00:02, ethertype IPv6 (0x86dd), length 70: fe80::2084:92ff:fe35:834a > ff02::2: ICMP6, router solicitation, length 16
+01:25:04.029540 22:84:92:35:83:4a > 33:33:00:00:00:fb, ethertype IPv6 (0x86dd), length 107: fe80::2084:92ff:fe35:834a.5353 > ff02::fb.5353: 0 [2q] PTR (QM)? _ipps._tcp.local. PTR (QM)? _ipp._tcp.local. (45)
+01:25:04.029719 96:e6:e3:e5:41:7d > 33:33:00:00:00:fb, ethertype IPv6 (0x86dd), length 107: fe80::94e6:e3ff:fee5:417d.5353 > ff02::fb.5353: 0 [2q] PTR (QM)? _ipps._tcp.local. PTR (QM)? _ipp._tcp.local. (45)
+
+
+### h1-eth0 (16 lines)
+01:24:52.027557 22:84:92:35:83:4a > 33:33:00:00:00:fb, ethertype IPv6 (0x86dd), length 107: fe80::2084:92ff:fe35:834a.5353 > ff02::fb.5353: 0 [2q] PTR (QM)? _ipps._tcp.local. PTR (QM)? _ipp._tcp.local. (45)
+01:24:52.345796 00:00:00:00:00:01 > 33:33:00:00:00:02, ethertype IPv6 (0x86dd), length 70: fe80::200:ff:fe00:1 > ff02::2: ICMP6, router solicitation, length 16
+01:24:52.345828 ea:7b:2f:b8:f0:52 > 33:33:00:00:00:02, ethertype IPv6 (0x86dd), length 70: fe80::e87b:2fff:feb8:f052 > ff02::2: ICMP6, router solicitation, length 16
+01:24:52.603484 00:00:00:00:00:02 > 33:33:00:00:00:02, ethertype IPv6 (0x86dd), length 70: fe80::200:ff:fe00:2 > ff02::2: ICMP6, router solicitation, length 16
+01:24:52.663414 ea:7b:2f:b8:f0:52 > 33:33:00:00:00:fb, ethertype IPv6 (0x86dd), length 199: fe80::e87b:2fff:feb8:f052.5353 > ff02::fb.5353: 0*- [0q] 2/0/0 (Cache flush) PTR yeezy.local., (Cache flush) AAAA fe80::e87b:2fff:feb8:f052 (137)
+01:24:52.859433 22:84:92:35:83:4a > 33:33:00:00:00:02, ethertype IPv6 (0x86dd), length 70: fe80::2084:92ff:fe35:834a > ff02::2: ICMP6, router solicitation, length 16
+01:24:53.209439 22:84:92:35:83:4a > 33:33:00:00:00:fb, ethertype IPv6 (0x86dd), length 199: fe80::2084:92ff:fe35:834a.5353 > ff02::fb.5353: 0*- [0q] 2/0/0 (Cache flush) PTR yeezy.local., (Cache flush) AAAA fe80::2084:92ff:fe35:834a (137)
+01:24:55.484915 ea:7b:2f:b8:f0:52 > 33:33:00:00:00:fb, ethertype IPv6 (0x86dd), length 107: fe80::e87b:2fff:feb8:f052.5353 > ff02::fb.5353: 0 [2q] PTR (QM)? _ipps._tcp.local. PTR (QM)? _ipp._tcp.local. (45)
+01:24:56.030119 22:84:92:35:83:4a > 33:33:00:00:00:fb, ethertype IPv6 (0x86dd), length 107: fe80::2084:92ff:fe35:834a.5353 > ff02::fb.5353: 0 [2q] PTR (QM)? _ipps._tcp.local. PTR (QM)? _ipp._tcp.local. (45)
+01:24:59.769683 00:00:00:00:00:01 > 33:33:00:00:00:02, ethertype IPv6 (0x86dd), length 70: fe80::200:ff:fe00:1 > ff02::2: ICMP6, router solicitation, length 16
+01:24:59.769771 ea:7b:2f:b8:f0:52 > 33:33:00:00:00:02, ethertype IPv6 (0x86dd), length 70: fe80::e87b:2fff:feb8:f052 > ff02::2: ICMP6, router solicitation, length 16
+01:24:59.772557 00:00:00:00:00:02 > 33:33:00:00:00:02, ethertype IPv6 (0x86dd), length 70: fe80::200:ff:fe00:2 > ff02::2: ICMP6, router solicitation, length 16
+01:25:00.795479 22:84:92:35:83:4a > 33:33:00:00:00:02, ethertype IPv6 (0x86dd), length 70: fe80::2084:92ff:fe35:834a > ff02::2: ICMP6, router solicitation, length 16
+01:25:03.487656 ea:7b:2f:b8:f0:52 > 33:33:00:00:00:fb, ethertype IPv6 (0x86dd), length 107: fe80::e87b:2fff:feb8:f052.5353 > ff02::fb.5353: 0 [2q] PTR (QM)? _ipps._tcp.local. PTR (QM)? _ipp._tcp.local. (45)
+01:25:04.034749 22:84:92:35:83:4a > 33:33:00:00:00:fb, ethertype IPv6 (0x86dd), length 107: fe80::2084:92ff:fe35:834a.5353 > ff02::fb.5353: 0 [2q] PTR (QM)? _ipps._tcp.local. PTR (QM)? _ipp._tcp.local. (45)
+
+

@@ -1,0 +1,27 @@
+[
+ {
+  "run_id": "S0-vI-bL-c2-r5-s1",
+  "attempt": 1,
+  "status": "incomplete_storage",
+  "dir": "/home/yazdan/Downloads/mpls/results/runner_selftest/20261116_153142/storage/S0-vI-bL-c2-r5-s1__a1",
+  "error": "storage CRITICAL (0.50 GB free): run stopped safely",
+  "failed_checks": [
+   "probe windows M",
+   "probe windows I",
+   "probe windows L",
+   "policy voip=I applied on both edges",
+   "policy bulk=L applied on both edges",
+   "voip AB sent >= 98% of 4000",
+   "voip BA sent >= 98% of 4000",
+   "bulk receiver samples cover the traffic period",
+   "bulk source ran the full period",
+   "storage never critical"
+  ],
+  "run_dir_bytes": 2302084,
+  "cleanup": {
+   "clean": true,
+   "problems": [],
+   "forced_cleanup": false
+  }
+ }
+]

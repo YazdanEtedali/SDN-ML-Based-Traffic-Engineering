@@ -1,0 +1,855 @@
+{
+ "dataset_id": "ds-a6c447ad2cca-h5",
+ "schema_version": 1,
+ "created": 1794755319.9026518,
+ "horizon_s": 5,
+ "decision_step_s": 1.0,
+ "config": {
+  "version": "dataset-config-1",
+  "decision_step_s": 1.0,
+  "horizon_s": 5,
+  "horizons_supported_s": [
+   2,
+   5,
+   10
+  ],
+  "lookbacks_s": [
+   5,
+   10
+  ],
+  "warmup_s": 10,
+  "policy_stability_pre_s": 1.0,
+  "split_by_seed": {
+   "1": "train",
+   "2": "validation",
+   "3": "test"
+  },
+  "held_out_families": [],
+  "storage_check_every_samples": 500
+ },
+ "thresholds": {
+  "version": "sla-candidates-1",
+  "status": "PROVISIONAL",
+  "_note": "Candidate values pending the SLA literature review (D10). Not project SLAs. RTT-based delay assumes symmetric delay; it does not establish one-way compliance.",
+  "voip": {
+   "rtt_mean_ms_max": 200.0,
+   "jitter_ms_max": 30.0,
+   "loss_ratio_max": 0.01,
+   "pkt_rate_per_call_pps": 50,
+   "min_sent_fraction": 0.9,
+   "min_rtt_samples": 10
+  },
+  "bulk": {
+   "goodput_ratio_min": 0.9,
+   "payload_fraction_of_wire": 0.9564,
+   "min_coverage": 0.9,
+   "sample_period_s": 0.1
+  }
+ },
+ "status": "complete",
+ "final": false,
+ "runs": [
+  {
+   "run_id": "S2-vM-bI-c2-r5-s1",
+   "dir": "results/runner_selftest/20261115_183248/mech/S2-vM-bI-c2-r5-s1__a1",
+   "split": "train",
+   "attempt": 1,
+   "assignment": {
+    "voip": "M",
+    "bulk": "I"
+   },
+   "demand": {
+    "voip_calls": 2,
+    "bulk_mbit": 5
+   },
+   "thresholds_at_run": {
+    "version": "sla-candidates-1",
+    "status": "PROVISIONAL",
+    "sha256": "70dc3029d4a94c35a671a06862d659deb658d21a47b3f7168dbf9b61aa4e3bdb"
+   },
+   "scenario_family": "S2",
+   "seed": 1,
+   "telemetry_records": {
+    "records": 2964,
+    "used": 2682,
+    "schema_mismatch": 0
+   },
+   "inputs": [
+    {
+     "file": "collector.log",
+     "bytes": 400,
+     "mtime": 1794755037.086
+    },
+    {
+     "file": "collector_status.json",
+     "bytes": 216,
+     "mtime": 1794755037.086
+    },
+    {
+     "file": "manifest.json",
+     "bytes": 4204,
+     "mtime": 1794755038.561
+    },
+    {
+     "file": "meta.jsonl",
+     "bytes": 389,
+     "mtime": 1794754981.554
+    },
+    {
+     "file": "run_config.json",
+     "bytes": 3531,
+     "mtime": 1794754987.454
+    },
+    {
+     "file": "run_status.json",
+     "bytes": 3140,
+     "mtime": 1794755038.565
+    },
+    {
+     "file": "state.json",
+     "bytes": 28885,
+     "mtime": 1794755037.078
+    },
+    {
+     "file": "storage_monitor.log",
+     "bytes": 5405,
+     "mtime": 1794755028.042
+    },
+    {
+     "file": "gt_scenario/actions.jsonl",
+     "bytes": 787,
+     "mtime": 1794755018.57
+    },
+    {
+     "file": "gt_scenario/schedule.json",
+     "bytes": 209,
+     "mtime": 1794754968.398
+    },
+    {
+     "file": "normalized/ground_truth.jsonl",
+     "bytes": 2887688,
+     "mtime": 1794755036.57
+    },
+    {
+     "file": "normalized/telemetry.jsonl",
+     "bytes": 2347789,
+     "mtime": 1794755036.566
+    },
+    {
+     "file": "raw/agent.log",
+     "bytes": 0,
+     "mtime": 1794754981.434
+    },
+    {
+     "file": "raw/probe_packets.csv.gz",
+     "bytes": 60151,
+     "mtime": 1794755035.51
+    },
+    {
+     "file": "raw/probe_windows.jsonl",
+     "bytes": 97513,
+     "mtime": 1794755035.51
+    },
+    {
+     "file": "raw/reflector.log",
+     "bytes": 0,
+     "mtime": 1794754981.43
+    },
+    {
+     "file": "raw/ryu_events.jsonl",
+     "bytes": 5363,
+     "mtime": 1794754981.57
+    },
+    {
+     "file": "raw/ryu_stats.jsonl",
+     "bytes": 1157380,
+     "mtime": 1794755036.558
+    },
+    {
+     "file": "controller/policy_state.json",
+     "bytes": 95,
+     "mtime": 1794754981.414
+    },
+    {
+     "file": "controller/ryu.log",
+     "bytes": 24398,
+     "mtime": 1794755038.157
+    },
+    {
+     "file": "gt_app/bulk_rx.jsonl",
+     "bytes": 31322,
+     "mtime": 1794755032.454
+    },
+    {
+     "file": "gt_app/bulk_rx.jsonl.meta.json",
+     "bytes": 231,
+     "mtime": 1794755032.454
+    },
+    {
+     "file": "gt_app/bulk_sink.out",
+     "bytes": 0,
+     "mtime": 1794754987.454
+    },
+    {
+     "file": "gt_app/bulk_source.json",
+     "bytes": 227,
+     "mtime": 1794755030.454
+    },
+    {
+     "file": "gt_app/bulk_source.out",
+     "bytes": 0,
+     "mtime": 1794754987.962
+    },
+    {
+     "file": "gt_app/voip_A.log.gz",
+     "bytes": 83086,
+     "mtime": 1794755038.405
+    },
+    {
+     "file": "gt_app/voip_A.out",
+     "bytes": 0,
+     "mtime": 1794754987.458
+    },
+    {
+     "file": "gt_app/voip_B.log.gz",
+     "bytes": 83121,
+     "mtime": 1794755038.465
+    },
+    {
+     "file": "gt_app/voip_B.out",
+     "bytes": 0,
+     "mtime": 1794754987.458
+    },
+    {
+     "file": "gt_app/voip_packets.jsonl.gz",
+     "bytes": 102654,
+     "mtime": 1794755038.353
+    },
+    {
+     "file": "gt_app/voip_summary.json",
+     "bytes": 1334,
+     "mtime": 1794755038.353
+    }
+   ]
+  },
+  {
+   "run_id": "S4-vI-bL-c2-r5-s1",
+   "dir": "results/runner_selftest/20261115_183248/mech/S4-vI-bL-c2-r5-s1__a1",
+   "split": "train",
+   "attempt": 1,
+   "assignment": {
+    "voip": "I",
+    "bulk": "L"
+   },
+   "demand": {
+    "voip_calls": 2,
+    "bulk_mbit": 5
+   },
+   "thresholds_at_run": {
+    "version": "sla-candidates-1",
+    "status": "PROVISIONAL",
+    "sha256": "70dc3029d4a94c35a671a06862d659deb658d21a47b3f7168dbf9b61aa4e3bdb"
+   },
+   "scenario_family": "S4",
+   "seed": 1,
+   "telemetry_records": {
+    "records": 3074,
+    "used": 2792,
+    "schema_mismatch": 0
+   },
+   "inputs": [
+    {
+     "file": "collector.log",
+     "bytes": 400,
+     "mtime": 1794755108.057
+    },
+    {
+     "file": "collector_status.json",
+     "bytes": 217,
+     "mtime": 1794755108.057
+    },
+    {
+     "file": "manifest.json",
+     "bytes": 4650,
+     "mtime": 1794755109.489
+    },
+    {
+     "file": "meta.jsonl",
+     "bytes": 389,
+     "mtime": 1794755052.429
+    },
+    {
+     "file": "run_config.json",
+     "bytes": 3532,
+     "mtime": 1794755058.365
+    },
+    {
+     "file": "run_status.json",
+     "bytes": 3250,
+     "mtime": 1794755109.493
+    },
+    {
+     "file": "state.json",
+     "bytes": 28969,
+     "mtime": 1794755108.053
+    },
+    {
+     "file": "storage_monitor.log",
+     "bytes": 5408,
+     "mtime": 1794755098.957
+    },
+    {
+     "file": "gt_scenario/actions.jsonl",
+     "bytes": 1771,
+     "mtime": 1794755089.449
+    },
+    {
+     "file": "gt_scenario/cross_rx.json",
+     "bytes": 443,
+     "mtime": 1794755103.413
+    },
+    {
+     "file": "gt_scenario/cross_schedule.json",
+     "bytes": 211,
+     "mtime": 1794755058.373
+    },
+    {
+     "file": "gt_scenario/cross_tx.jsonl",
+     "bytes": 921,
+     "mtime": 1794755101.365
+    },
+    {
+     "file": "gt_scenario/schedule.json",
+     "bytes": 466,
+     "mtime": 1794755038.601
+    },
+    {
+     "file": "normalized/ground_truth.jsonl",
+     "bytes": 3020955,
+     "mtime": 1794755107.445
+    },
+    {
+     "file": "normalized/telemetry.jsonl",
+     "bytes": 2441156,
+     "mtime": 1794755107.441
+    },
+    {
+     "file": "raw/agent.log",
+     "bytes": 0,
+     "mtime": 1794755052.357
+    },
+    {
+     "file": "raw/probe_packets.csv.gz",
+     "bytes": 60130,
+     "mtime": 1794755106.429
+    },
+    {
+     "file": "raw/probe_windows.jsonl",
+     "bytes": 97512,
+     "mtime": 1794755106.429
+    },
+    {
+     "file": "raw/reflector.log",
+     "bytes": 0,
+     "mtime": 1794755052.353
+    },
+    {
+     "file": "raw/ryu_events.jsonl",
+     "bytes": 5369,
+     "mtime": 1794755052.457
+    },
+    {
+     "file": "raw/ryu_stats.jsonl",
+     "bytes": 1219169,
+     "mtime": 1794755107.437
+    },
+    {
+     "file": "controller/policy_state.json",
+     "bytes": 95,
+     "mtime": 1794755052.337
+    },
+    {
+     "file": "controller/ryu.log",
+     "bytes": 24403,
+     "mtime": 1794755109.093
+    },
+    {
+     "file": "gt_app/bulk_rx.jsonl",
+     "bytes": 31343,
+     "mtime": 1794755103.369
+    },
+    {
+     "file": "gt_app/bulk_rx.jsonl.meta.json",
+     "bytes": 229,
+     "mtime": 1794755103.369
+    },
+    {
+     "file": "gt_app/bulk_sink.out",
+     "bytes": 0,
+     "mtime": 1794755058.369
+    },
+    {
+     "file": "gt_app/bulk_source.json",
+     "bytes": 221,
+     "mtime": 1794755101.365
+    },
+    {
+     "file": "gt_app/bulk_source.out",
+     "bytes": 0,
+     "mtime": 1794755058.881
+    },
+    {
+     "file": "gt_app/voip_A.log.gz",
+     "bytes": 80420,
+     "mtime": 1794755109.325
+    },
+    {
+     "file": "gt_app/voip_A.out",
+     "bytes": 0,
+     "mtime": 1794755058.369
+    },
+    {
+     "file": "gt_app/voip_B.log.gz",
+     "bytes": 79830,
+     "mtime": 1794755109.377
+    },
+    {
+     "file": "gt_app/voip_B.out",
+     "bytes": 0,
+     "mtime": 1794755058.369
+    },
+    {
+     "file": "gt_app/voip_packets.jsonl.gz",
+     "bytes": 102935,
+     "mtime": 1794755109.269
+    },
+    {
+     "file": "gt_app/voip_summary.json",
+     "bytes": 1335,
+     "mtime": 1794755109.269
+    }
+   ]
+  },
+  {
+   "run_id": "S5-vL-bM-c2-r5-s1",
+   "dir": "results/runner_selftest/20261115_183248/mech/S5-vL-bM-c2-r5-s1__a1",
+   "split": "train",
+   "attempt": 1,
+   "assignment": {
+    "voip": "L",
+    "bulk": "M"
+   },
+   "demand": {
+    "voip_calls": 2,
+    "bulk_mbit": 5
+   },
+   "thresholds_at_run": {
+    "version": "sla-candidates-1",
+    "status": "PROVISIONAL",
+    "sha256": "70dc3029d4a94c35a671a06862d659deb658d21a47b3f7168dbf9b61aa4e3bdb"
+   },
+   "scenario_family": "S5",
+   "seed": 1,
+   "telemetry_records": {
+    "records": 3010,
+    "used": 2728,
+    "schema_mismatch": 0
+   },
+   "inputs": [
+    {
+     "file": "collector.log",
+     "bytes": 400,
+     "mtime": 1794755178.637
+    },
+    {
+     "file": "collector_status.json",
+     "bytes": 217,
+     "mtime": 1794755178.633
+    },
+    {
+     "file": "manifest.json",
+     "bytes": 4206,
+     "mtime": 1794755180.041
+    },
+    {
+     "file": "meta.jsonl",
+     "bytes": 389,
+     "mtime": 1794755123.101
+    },
+    {
+     "file": "run_config.json",
+     "bytes": 3535,
+     "mtime": 1794755129.041
+    },
+    {
+     "file": "run_status.json",
+     "bytes": 3137,
+     "mtime": 1794755180.041
+    },
+    {
+     "file": "state.json",
+     "bytes": 28932,
+     "mtime": 1794755178.629
+    },
+    {
+     "file": "storage_monitor.log",
+     "bytes": 5414,
+     "mtime": 1794755169.653
+    },
+    {
+     "file": "gt_scenario/actions.jsonl",
+     "bytes": 3531,
+     "mtime": 1794755160.169
+    },
+    {
+     "file": "gt_scenario/schedule.json",
+     "bytes": 1323,
+     "mtime": 1794755109.533
+    },
+    {
+     "file": "normalized/ground_truth.jsonl",
+     "bytes": 2944878,
+     "mtime": 1794755178.121
+    },
+    {
+     "file": "normalized/telemetry.jsonl",
+     "bytes": 2389317,
+     "mtime": 1794755178.113
+    },
+    {
+     "file": "raw/agent.log",
+     "bytes": 0,
+     "mtime": 1794755123.029
+    },
+    {
+     "file": "raw/probe_packets.csv.gz",
+     "bytes": 60185,
+     "mtime": 1794755177.057
+    },
+    {
+     "file": "raw/probe_windows.jsonl",
+     "bytes": 97348,
+     "mtime": 1794755177.057
+    },
+    {
+     "file": "raw/reflector.log",
+     "bytes": 0,
+     "mtime": 1794755123.025
+    },
+    {
+     "file": "raw/ryu_events.jsonl",
+     "bytes": 5372,
+     "mtime": 1794755123.125
+    },
+    {
+     "file": "raw/ryu_stats.jsonl",
+     "bytes": 1182278,
+     "mtime": 1794755178.109
+    },
+    {
+     "file": "controller/policy_state.json",
+     "bytes": 95,
+     "mtime": 1794755123.013
+    },
+    {
+     "file": "controller/ryu.log",
+     "bytes": 24403,
+     "mtime": 1794755179.677
+    },
+    {
+     "file": "gt_app/bulk_rx.jsonl",
+     "bytes": 31350,
+     "mtime": 1794755174.041
+    },
+    {
+     "file": "gt_app/bulk_rx.jsonl.meta.json",
+     "bytes": 229,
+     "mtime": 1794755174.041
+    },
+    {
+     "file": "gt_app/bulk_sink.out",
+     "bytes": 0,
+     "mtime": 1794755129.041
+    },
+    {
+     "file": "gt_app/bulk_source.json",
+     "bytes": 222,
+     "mtime": 1794755172.037
+    },
+    {
+     "file": "gt_app/bulk_source.out",
+     "bytes": 0,
+     "mtime": 1794755129.545
+    },
+    {
+     "file": "gt_app/voip_A.log.gz",
+     "bytes": 83665,
+     "mtime": 1794755179.881
+    },
+    {
+     "file": "gt_app/voip_A.out",
+     "bytes": 0,
+     "mtime": 1794755129.041
+    },
+    {
+     "file": "gt_app/voip_B.log.gz",
+     "bytes": 83607,
+     "mtime": 1794755179.941
+    },
+    {
+     "file": "gt_app/voip_B.out",
+     "bytes": 0,
+     "mtime": 1794755129.041
+    },
+    {
+     "file": "gt_app/voip_packets.jsonl.gz",
+     "bytes": 102989,
+     "mtime": 1794755179.829
+    },
+    {
+     "file": "gt_app/voip_summary.json",
+     "bytes": 1333,
+     "mtime": 1794755179.829
+    }
+   ]
+  },
+  {
+   "run_id": "S0-vM-bI-c2-r5-s1",
+   "dir": "results/runner_selftest/20261115_183248/fail/S0-vM-bI-c2-r5-s1__a2",
+   "split": "train",
+   "attempt": 2,
+   "assignment": {
+    "voip": "M",
+    "bulk": "I"
+   },
+   "demand": {
+    "voip_calls": 2,
+    "bulk_mbit": 5
+   },
+   "thresholds_at_run": {
+    "version": "sla-candidates-1",
+    "status": "PROVISIONAL",
+    "sha256": "70dc3029d4a94c35a671a06862d659deb658d21a47b3f7168dbf9b61aa4e3bdb"
+   },
+   "scenario_family": "S0",
+   "seed": 1,
+   "telemetry_records": {
+    "records": 2962,
+    "used": 2680,
+    "schema_mismatch": 0
+   },
+   "inputs": [
+    {
+     "file": "collector.log",
+     "bytes": 400,
+     "mtime": 1794755285.644
+    },
+    {
+     "file": "collector_status.json",
+     "bytes": 217,
+     "mtime": 1794755285.644
+    },
+    {
+     "file": "manifest.json",
+     "bytes": 4200,
+     "mtime": 1794755287.064
+    },
+    {
+     "file": "meta.jsonl",
+     "bytes": 389,
+     "mtime": 1794755230.108
+    },
+    {
+     "file": "run_config.json",
+     "bytes": 3519,
+     "mtime": 1794755235.992
+    },
+    {
+     "file": "run_status.json",
+     "bytes": 3136,
+     "mtime": 1794755287.068
+    },
+    {
+     "file": "state.json",
+     "bytes": 28910,
+     "mtime": 1794755285.64
+    },
+    {
+     "file": "storage_monitor.log",
+     "bytes": 5405,
+     "mtime": 1794755276.6
+    },
+    {
+     "file": "gt_scenario/actions.jsonl",
+     "bytes": 0,
+     "mtime": 1794755236.5
+    },
+    {
+     "file": "gt_scenario/schedule.json",
+     "bytes": 2,
+     "mtime": 1794755217.26
+    },
+    {
+     "file": "normalized/ground_truth.jsonl",
+     "bytes": 2889119,
+     "mtime": 1794755285.132
+    },
+    {
+     "file": "normalized/telemetry.jsonl",
+     "bytes": 2345581,
+     "mtime": 1794755285.128
+    },
+    {
+     "file": "raw/agent.log",
+     "bytes": 0,
+     "mtime": 1794755229.968
+    },
+    {
+     "file": "raw/probe_packets.csv.gz",
+     "bytes": 60088,
+     "mtime": 1794755284.024
+    },
+    {
+     "file": "raw/probe_windows.jsonl",
+     "bytes": 96225,
+     "mtime": 1794755284.02
+    },
+    {
+     "file": "raw/reflector.log",
+     "bytes": 0,
+     "mtime": 1794755229.964
+    },
+    {
+     "file": "raw/ryu_events.jsonl",
+     "bytes": 5370,
+     "mtime": 1794755230.124
+    },
+    {
+     "file": "raw/ryu_stats.jsonl",
+     "bytes": 1157929,
+     "mtime": 1794755285.12
+    },
+    {
+     "file": "controller/policy_state.json",
+     "bytes": 95,
+     "mtime": 1794755229.948
+    },
+    {
+     "file": "controller/ryu.log",
+     "bytes": 24398,
+     "mtime": 1794755286.672
+    },
+    {
+     "file": "gt_app/bulk_rx.jsonl",
+     "bytes": 31329,
+     "mtime": 1794755280.992
+    },
+    {
+     "file": "gt_app/bulk_rx.jsonl.meta.json",
+     "bytes": 229,
+     "mtime": 1794755280.992
+    },
+    {
+     "file": "gt_app/bulk_sink.out",
+     "bytes": 0,
+     "mtime": 1794755235.992
+    },
+    {
+     "file": "gt_app/bulk_source.json",
+     "bytes": 220,
+     "mtime": 1794755278.996
+    },
+    {
+     "file": "gt_app/bulk_source.out",
+     "bytes": 0,
+     "mtime": 1794755236.5
+    },
+    {
+     "file": "gt_app/voip_A.log.gz",
+     "bytes": 83071,
+     "mtime": 1794755286.896
+    },
+    {
+     "file": "gt_app/voip_A.out",
+     "bytes": 0,
+     "mtime": 1794755235.996
+    },
+    {
+     "file": "gt_app/voip_B.log.gz",
+     "bytes": 82979,
+     "mtime": 1794755286.956
+    },
+    {
+     "file": "gt_app/voip_B.out",
+     "bytes": 0,
+     "mtime": 1794755235.996
+    },
+    {
+     "file": "gt_app/voip_packets.jsonl.gz",
+     "bytes": 103119,
+     "mtime": 1794755286.844
+    },
+    {
+     "file": "gt_app/voip_summary.json",
+     "bytes": 1336,
+     "mtime": 1794755286.844
+    }
+   ]
+  }
+ ],
+ "counts": {
+  "samples": 200,
+  "rejects": 2,
+  "by_reason": {
+   "run_not_validated": 2
+  }
+ },
+ "prevalence": {
+  "train|bulk|I": {
+   "n": 50,
+   "violations": 6,
+   "rate": 0.12
+  },
+  "train|bulk|L": {
+   "n": 25,
+   "violations": 0,
+   "rate": 0.0
+  },
+  "train|bulk|M": {
+   "n": 25,
+   "violations": 0,
+   "rate": 0.0
+  },
+  "train|voip|I": {
+   "n": 25,
+   "violations": 0,
+   "rate": 0.0
+  },
+  "train|voip|L": {
+   "n": 25,
+   "violations": 0,
+   "rate": 0.0
+  },
+  "train|voip|M": {
+   "n": 50,
+   "violations": 0,
+   "rate": 0.0
+  }
+ },
+ "final_blocked_reason": "SLA thresholds status is PROVISIONAL",
+ "runs_rejected": [
+  {
+   "dir": "results/runner_selftest/20261115_183248/fail/S0-vM-bI-c2-r5-s1__a1",
+   "status": "failed"
+  },
+  {
+   "dir": "results/runner_selftest/20261115_183248/storage/S0-vI-bL-c2-r5-s1__a1",
+   "status": "incomplete_storage"
+  }
+ ],
+ "storage": {
+  "level": "OK",
+  "avail_bytes": 4799778816,
+  "run_bytes": 0
+ }
+}

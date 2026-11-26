@@ -1,0 +1,17 @@
+  state at kill: {'rotated': 12, 'compressed': 11, 'plain_segments': ['ryu_stats.000004.jsonl'], 'tmp_files': ['ryu_stats.000004.jsonl.gz.tmp', 'ryu_stats.000004.jsonl.gz.tmp']}
+  [PASS] rotation occurred repeatedly during collection (every 15 s, 4 files): 21 rotations, 21 compressions
+  [PASS] collector killed right after a rotation; restart recovered pending work: at kill: {'rotated': 12, 'compressed': 11, 'plain_segments': ['ryu_stats.000004.jsonl'], 'tmp_files': ['ryu_stats.000004.jsonl.gz.tmp', 'ryu_stats.000004.jsonl.gz.tmp']}; recover events after restart: ['recover_removed_partial_tmp']
+  [PASS] final state: every completed segment compressed, no plain or .tmp leftovers: plain/missing {'normalized/telemetry.jsonl': [], 'normalized/ground_truth.jsonl': [], 'raw/ryu_stats.jsonl': [], 'raw/ryu_events.jsonl': []} tmp []
+  [PASS] every compression verified (sha256 + line count): 21/21 verified
+  [PASS] decompressed segments are byte-identical to the original plain bytes: 0 mismatches
+  [PASS] record accounting: logged counts == stored lines for every segment; reader == segments + active: {'telemetry.jsonl': {'segments': 7, 'stored_in_segments': 5965, 'active': 215, 'reader_total': 6180, 'count_mismatches': [], 'segments_without_rotation_log': []}, 'ground_truth.jsonl': {'segments': 7, 'stored_in_segments': 7791, 'active': 271, 'reader_total': 8062, 'count_mismatches': [], 'segments_without_rotation_log': []}, 'ryu_stats.jsonl': {'segments': 7, 'stored_in_segments': 1875, 'active': 47, 'reader_total': 1922, 'count_mismatches': [], 'segments_without_rotation_log': []}, 'ryu_events.jsonl': {'segments': 0, 'stored_in_segments': 0, 'active': 22, 'reader_total': 22, 'count_mismatches': [], 'segments_without_rotation_log': []}}
+  [FAIL] Ryu stats seqs: no duplicates, no gaps across rotation, kill and restart: 1922 records, seq 1..1906, duplicates 16, gaps [], ordered False
+  [PASS] Ryu event seqs: no duplicates: 22 events
+  [FAIL] normalized probe windows: no duplicates, no holes across kill/restart: 342 windows, duplicates 3, holes {'M': [], 'I': [], 'L': []}
+  [PASS] numeric precision preserved (full float repr round-trips): checked 2000 records
+  [PASS] collection non-blocking: cycle time during rotation/compression stays far below the 1 s interval: cycle ms median 22.5 p95 40.6 max 62.7; within 2 s of a rotation: max 49.2 (n=34)
+  [PASS] overhead measured: collector CPU% median 2.0 max 6.0; compression CPU 0.50 s over 116 s run (0.43% of one core); compressed 12.00 MB -> 0.709 MB (ratio 16.9)
+  [PASS] cleanup: (none)
+
+Report: /home/yazdan/Downloads/mpls/results/rotation/20261115_115616/rotation_report.md
+Overall: 11/13 PASS

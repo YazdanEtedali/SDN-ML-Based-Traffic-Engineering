@@ -1,0 +1,22 @@
+{
+  "version": "runner-config-1",
+  "_note": "Experiment-runner timing and run-acceptance gates (pilot). Acceptance gates check that a run was executed and recorded correctly; they never look at SLA outcomes.",
+  "telemetry_warmup_s": 6,
+  "traffic_start_delay_s": 3,
+  "generator_linger_s": 2,
+  "post_traffic_settle_s": 3,
+  "storage_check_s": 10,
+  "collector_rotate_s": 60,
+  "voip_base_port": 16000,
+  "bulk_port": 5001,
+  "cross_port": 5201,
+  "acceptance": {
+    "voip_min_sent_fraction": 0.98,
+    "bulk_min_sample_coverage": 0.95,
+    "probe_min_window_fraction": 0.9,
+    "probe_min_valid_fraction": 0.5,
+    "_probe_note": "A probe window counts as recorded if it is valid OR it has missing_reason no_replies with probes sent (a measured 100% loss). probe_min_valid_fraction guards against a dead echo responder. Changed 2026-11-16 after two v2 runs were rejected for real total-loss windows.",
+    "policy_min_record_fraction": 0.9,
+    "action_max_lateness_s": 0.5
+  }
+}

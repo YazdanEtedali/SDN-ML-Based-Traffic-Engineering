@@ -1,0 +1,12 @@
+  [PASS] C1 all calibration runs validated: {'cal-v2-C-BL-IL-c6-r5-s2-k0__a1': 'validated', 'cal-v2-C-VI-IL-c6-r2-s4-k0__a1': 'validated', 'cal-v2-D-VM-MI-c6-r5-s4-k0__a1': 'validated', 'cal-v2-L-BM-LM-c2-r2-s3-k0__a1': 'validated', 'cal-v2-L-VL-LM-c2-r8-s1-k0__a1': 'validated', 'cal-v2-X-BI-MI-c2-r8-s1-k0__a1': 'validated'}
+STORAGE OK: 4.40 GB available of 24.65 GB (81.2% used) on /home/yazdan/Downloads/mpls/results/expanded_v2/20261116_180928/calibration; run output 0 B [dataset build ds-191d242d85cf-h5]
+dataset ds-191d242d85cf-h5: 900 samples, 0 rejects {}, status complete
+  [PASS] C2 baseline windows compliant (both classes, all runs): 60 baseline samples, 0 violations
+  [PASS] C3 VoIP RTT violation > 140 ms with margin: 28 RTT-violating windows; max window mean RTT 220.8 ms
+  [PASS] C4 VoIP directional loss violation > 1%: 42 loss-violating windows; max loss 0.054
+  [PASS] C5 Bulk violation (goodput < 0.9 x demand): 78 violating windows; min goodput/demand 0.00
+  [PASS] C6 non-target class unaffected (impairment isolated to target underlay): 0 non-target violations []
+  [PASS] C7 VoIP moderate episodes clearly compliant: 75 moderate windows, 0 violations, max mean RTT 100.8 ms
+  [PASS] C8 no reordering in runs with delay changes: {'cal-v2-D-VM-MI-c6-r5-s4-k0': {'AB': 0, 'BA': 0}, 'cal-v2-X-BI-MI-c2-r8-s1-k0': {'AB': 0, 'BA': 0}}
+  [PASS] C9 severe impairment visible on the target underlay (VoIP: app ground truth; Bulk: goodput or probes): {'cal-v2-C-BL-IL-c6-r5-s2-k0': {'baseline_goodput_min': 4.992, 'severe_goodput_min': 2.503, 'demand': 5, 'probe_rtt_max_base_vs_severe': (60.84620952606201, 720.8009958267212), 'probe_loss_mean10_max': (0.0, 0.0), 'app_effect': True, 'effect': True}, 'cal-v2-C-VI-IL-c6-r2-s4-k0': {'baseline_rtt_max'
+Calibration gate: 9/9 PASS

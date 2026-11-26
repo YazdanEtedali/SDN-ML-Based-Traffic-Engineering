@@ -1,0 +1,16 @@
+STORAGE OK: 4.55 GB available of 24.65 GB (80.5% used) on /home/yazdan/Downloads/mpls; run output - [regression suites]
+=== topology (17:55:09)
+Results: /home/yazdan/Downloads/mpls/results/phase1/topology_validation_20261116_175510.md
+Overall: 55/55 checks PASS
+=== telemetry (17:57:36)
+Report: /home/yazdan/Downloads/mpls/results/telemetry/20261116_175737/validation_report.md
+Overall: 49/49 PASS
+=== resync (18:01:21)
+Report: /home/yazdan/Downloads/mpls/results/resync/20261116_180121/resync_report.md
+Overall: 31/32 PASS
+  [FAIL] R5 all 8 switches reconciled; nothing installed or removed: 5 verified switches, installed 0 removed 0
+=== rotation (18:02:24)
+Report: /home/yazdan/Downloads/mpls/results/rotation/20261116_180224/rotation_report.md
+Overall: 15/15 PASS
+=== done (18:04:38); leftover processes:
+Summary: /home/yazdan/Downloads/mpls/results/regression/20261116_175509/summary.txt

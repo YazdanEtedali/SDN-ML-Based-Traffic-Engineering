@@ -1,0 +1,128 @@
+{
+ "timestamp": "20261114_233211",
+ "kernel": "5.15.0-139-generic",
+ "mininet": "2.3.0.dev6",
+ "ovs": "ovs-vsctl (Open vSwitch) 2.13.8",
+ "iperf3": "iperf 3.7 (cJSON 1.5.2)",
+ "sysctl": {
+  "net.ipv4.tcp_limit_output_bytes": "1048576",
+  "net.core.wmem_default": "212992",
+  "net.core.wmem_max": "16777216",
+  "net.ipv4.tcp_wmem": "10240\t87380\t16777216",
+  "net.ipv4.tcp_congestion_control": "cubic",
+  "net.core.default_qdisc": "fq_codel"
+ },
+ "nominal_profile": {
+  "M": {
+   "AB": {
+    "rate_mbit": 10.0,
+    "buffer_bytes": 25000,
+    "delay_ms": 10.0
+   },
+   "BA": {
+    "rate_mbit": 10.0,
+    "buffer_bytes": 25000,
+    "delay_ms": 10.0
+   }
+  },
+  "I": {
+   "AB": {
+    "rate_mbit": 20.0,
+    "buffer_bytes": 250000,
+    "delay_ms": 20.0
+   },
+   "BA": {
+    "rate_mbit": 20.0,
+    "buffer_bytes": 250000,
+    "delay_ms": 20.0
+   }
+  },
+  "L": {
+   "AB": {
+    "rate_mbit": 10.0,
+    "buffer_bytes": 250000,
+    "delay_ms": 30.0
+   },
+   "BA": {
+    "rate_mbit": 5.0,
+    "buffer_bytes": 125000,
+    "delay_ms": 30.0
+   }
+  }
+ },
+ "load_s": 6,
+ "omit_s": 1,
+ "probe_interval_s": 0.02,
+ "sample_s": 0.1,
+ "cross_levels_mbit": [
+  0,
+  5,
+  10,
+  15,
+  20,
+  25
+ ],
+ "sweep_factors": [
+  0.5,
+  0.9,
+  1.2
+ ],
+ "tc_P0": [
+  "tc qdisc add dev uMa-eth2 root handle 1: htb default 10",
+  "tc class add dev uMa-eth2 parent 1: classid 1:10 htb rate 10mbit ceil 10mbit quantum 1514 burst 15k cburst 15k",
+  "tc qdisc add dev uMa-eth2 parent 1:10 handle 10: bfifo limit 25000",
+  "tc qdisc add dev uMb-eth1 root handle 1: netem delay 10ms  limit 1000",
+  "tc qdisc add dev uMb-eth2 root handle 1: htb default 10",
+  "tc class add dev uMb-eth2 parent 1: classid 1:10 htb rate 10mbit ceil 10mbit quantum 1514 burst 15k cburst 15k",
+  "tc qdisc add dev uMb-eth2 parent 1:10 handle 10: bfifo limit 25000",
+  "tc qdisc add dev uMa-eth1 root handle 1: netem delay 10ms  limit 1000",
+  "tc qdisc add dev uIa-eth2 root handle 1: htb default 10",
+  "tc class add dev uIa-eth2 parent 1: classid 1:10 htb rate 20mbit ceil 20mbit quantum 1514 burst 15k cburst 15k",
+  "tc qdisc add dev uIa-eth2 parent 1:10 handle 10: bfifo limit 250000",
+  "tc qdisc add dev uIb-eth1 root handle 1: netem delay 20ms  limit 1000",
+  "tc qdisc add dev uIb-eth2 root handle 1: htb default 10",
+  "tc class add dev uIb-eth2 parent 1: classid 1:10 htb rate 20mbit ceil 20mbit quantum 1514 burst 15k cburst 15k",
+  "tc qdisc add dev uIb-eth2 parent 1:10 handle 10: bfifo limit 250000",
+  "tc qdisc add dev uIa-eth1 root handle 1: netem delay 20ms  limit 1000",
+  "tc qdisc add dev uLa-eth2 root handle 1: htb default 10",
+  "tc class add dev uLa-eth2 parent 1: classid 1:10 htb rate 10mbit ceil 10mbit quantum 1514 burst 15k cburst 15k",
+  "tc qdisc add dev uLa-eth2 parent 1:10 handle 10: bfifo limit 250000",
+  "tc qdisc add dev uLb-eth1 root handle 1: netem delay 30ms  limit 1000",
+  "tc qdisc add dev uLb-eth2 root handle 1: htb default 10",
+  "tc class add dev uLb-eth2 parent 1: classid 1:10 htb rate 5mbit ceil 5mbit quantum 1514 burst 15k cburst 15k",
+  "tc qdisc add dev uLb-eth2 parent 1:10 handle 10: bfifo limit 125000",
+  "tc qdisc add dev uLa-eth1 root handle 1: netem delay 30ms  limit 1000"
+ ],
+ "tc_P1": [
+  "tc qdisc add dev uMb-eth1 root handle 1: htb default 10",
+  "tc class add dev uMb-eth1 parent 1: classid 1:10 htb rate 10mbit ceil 10mbit quantum 1514 burst 15k cburst 15k",
+  "tc qdisc add dev uMb-eth1 parent 1:10 handle 10: bfifo limit 25000",
+  "tc qdisc add dev uMa-eth2 root handle 1: netem delay 10ms  limit 1000",
+  "tc qdisc add dev uMa-eth1 root handle 1: htb default 10",
+  "tc class add dev uMa-eth1 parent 1: classid 1:10 htb rate 10mbit ceil 10mbit quantum 1514 burst 15k cburst 15k",
+  "tc qdisc add dev uMa-eth1 parent 1:10 handle 10: bfifo limit 25000",
+  "tc qdisc add dev uMb-eth2 root handle 1: netem delay 10ms  limit 1000",
+  "tc qdisc add dev uIb-eth1 root handle 1: htb default 10",
+  "tc class add dev uIb-eth1 parent 1: classid 1:10 htb rate 20mbit ceil 20mbit quantum 1514 burst 15k cburst 15k",
+  "tc qdisc add dev uIb-eth1 parent 1:10 handle 10: bfifo limit 250000",
+  "tc qdisc add dev uIa-eth2 root handle 1: netem delay 20ms  limit 1000",
+  "tc qdisc add dev uIa-eth1 root handle 1: htb default 10",
+  "tc class add dev uIa-eth1 parent 1: classid 1:10 htb rate 20mbit ceil 20mbit quantum 1514 burst 15k cburst 15k",
+  "tc qdisc add dev uIa-eth1 parent 1:10 handle 10: bfifo limit 250000",
+  "tc qdisc add dev uIb-eth2 root handle 1: netem delay 20ms  limit 1000",
+  "tc qdisc add dev uLb-eth1 root handle 1: htb default 10",
+  "tc class add dev uLb-eth1 parent 1: classid 1:10 htb rate 10mbit ceil 10mbit quantum 1514 burst 15k cburst 15k",
+  "tc qdisc add dev uLb-eth1 parent 1:10 handle 10: bfifo limit 250000",
+  "tc qdisc add dev uLa-eth2 root handle 1: netem delay 30ms  limit 1000",
+  "tc qdisc add dev uLa-eth1 root handle 1: htb default 10",
+  "tc class add dev uLa-eth1 parent 1: classid 1:10 htb rate 5mbit ceil 5mbit quantum 1514 burst 15k cburst 15k",
+  "tc qdisc add dev uLa-eth1 parent 1:10 handle 10: bfifo limit 125000",
+  "tc qdisc add dev uLb-eth2 root handle 1: netem delay 30ms  limit 1000"
+ ],
+ "status": "complete",
+ "cases": 96,
+ "cleanup": {
+  "bridges": "(none)",
+  "processes": "(none)"
+ }
+}

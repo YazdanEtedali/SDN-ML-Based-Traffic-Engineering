@@ -1,0 +1,152 @@
+{
+ "run_id": "v2-D-VM-MI-c6-r5-s4-k0",
+ "attempt": 1,
+ "scenario_family": "delay",
+ "scenario_name": "delay",
+ "seed": 4,
+ "target": {
+  "class": "voip",
+  "underlay": "M"
+ },
+ "episodes": [
+  {
+   "k": 1,
+   "start_s": 20.0,
+   "end_s": 35.0,
+   "kind": "delay_moderate",
+   "severity": "moderate"
+  },
+  {
+   "k": 2,
+   "start_s": 45.0,
+   "end_s": 60.0,
+   "kind": "delay_severe",
+   "severity": "severe"
+  },
+  {
+   "k": 3,
+   "start_s": 70.0,
+   "end_s": 85.0,
+   "kind": "delay_severe",
+   "severity": "severe"
+  }
+ ],
+ "calibration_of": null,
+ "assignment": {
+  "voip": "M",
+  "bulk": "I"
+ },
+ "demand": {
+  "voip_calls": 6,
+  "bulk_mbit": 5
+ },
+ "voip_pps": 50,
+ "duration_s": 90.0,
+ "lead_in_s": null,
+ "scenario_s": null,
+ "tail_s": null,
+ "traffic_start": 1794846653.007,
+ "traffic_end": 1794846743.007,
+ "schedule_file": "gt_scenario/schedule.json",
+ "matrix": {
+  "version": "matrix-v2-1",
+  "status": "APPROVED_V2",
+  "pilot_status": null,
+  "file": "dataset/config/plan_v2.json",
+  "sha256": "76ac9d0ac5808ab305667390b0fb2154ace58710f72535ffe1acb07963934816"
+ },
+ "reorder_guard": "rate 1000mbit",
+ "thresholds": {
+  "version": "sla-project-2",
+  "status": "APPROVED",
+  "sha256": "c9bcaa2267202dfb003ebedb0683f71747953fc0b7201e0d85bb8aea8bc064b5"
+ },
+ "dataset_config_sha256": "be4c00afa50aa585e98a6a8932a60fb3834400c69578905449b57cd5eb26a9a9",
+ "runner_config": {
+  "version": "runner-config-1",
+  "_note": "Experiment-runner timing and run-acceptance gates (pilot). Acceptance gates check that a run was executed and recorded correctly; they never look at SLA outcomes.",
+  "telemetry_warmup_s": 6,
+  "traffic_start_delay_s": 3,
+  "generator_linger_s": 2,
+  "post_traffic_settle_s": 3,
+  "storage_check_s": 10,
+  "collector_rotate_s": 60,
+  "voip_base_port": 16000,
+  "bulk_port": 5001,
+  "cross_port": 5201,
+  "acceptance": {
+   "voip_min_sent_fraction": 0.98,
+   "bulk_min_sample_coverage": 0.95,
+   "probe_min_window_fraction": 0.9,
+   "policy_min_record_fraction": 0.9,
+   "action_max_lateness_s": 0.5
+  }
+ },
+ "nominal_profile": {
+  "M": {
+   "AB": {
+    "rate_mbit": 10.0,
+    "buffer_bytes": 25000,
+    "delay_ms": 10.0
+   },
+   "BA": {
+    "rate_mbit": 10.0,
+    "buffer_bytes": 25000,
+    "delay_ms": 10.0
+   }
+  },
+  "I": {
+   "AB": {
+    "rate_mbit": 20.0,
+    "buffer_bytes": 250000,
+    "delay_ms": 20.0
+   },
+   "BA": {
+    "rate_mbit": 20.0,
+    "buffer_bytes": 250000,
+    "delay_ms": 20.0
+   }
+  },
+  "L": {
+   "AB": {
+    "rate_mbit": 10.0,
+    "buffer_bytes": 250000,
+    "delay_ms": 30.0
+   },
+   "BA": {
+    "rate_mbit": 5.0,
+    "buffer_bytes": 125000,
+    "delay_ms": 30.0
+   }
+  }
+ },
+ "code_sha256": {
+  "dataset/runner.py": "73915c8d2efc1d8b057d249dfb99dad63be9238f37f9b54570685f574357c0f4",
+  "dataset/run_validation.py": "19f265407369cb2379fad93ef6cdb9e7532eef4c1038d07d683c4efaaf4c49bc",
+  "dataset/experiments.py": "66813b6e0f1b72ed26f99822aa58b7694acd75bad6c187aeafd157a3ffad82c8",
+  "traffic/voip.py": "06f76677c7f0d157aad5dbdb9624d8b1744e1d528e111d58cb7e72748fce1bb9",
+  "traffic/bulk.py": "9ee2e71e8b2f7b6b9f44a423dafc34a5c0b1f8a0a1cfc79a499f3e592eed6bb9",
+  "traffic/cross.py": "7406bb7d9827b32f508ca64d4fa3e59b28b92af0e40c6659b1d7af5fc35a29e5",
+  "telemetry/collector.py": "8f73fd406e1effc352a4ed9c2b318cef9034efe47cc01514601a2accceea64f5",
+  "telemetry/probe.py": "3e141ff68a06496c6383cdb319fe7dd19cfe369271f7d7d62115dbbbd8d5837e",
+  "controller/sdwan_controller.py": "d31145fd633496d31d85d392009b24181ae8e5c4c3dff6f659c0c0c852a0b34d",
+  "topology/underlays.py": "7f7e9fff9a37d23d918d5ba32ab8633e21076d7f37227f55dbd5460dcdf5935f",
+  "topology/sdwan_topo.py": "a7cf50396ed959deb4749ed873674d7634563673cba2cc4f12d6c15ad0d79165"
+ },
+ "environment": {
+  "kernel": "5.15.0-139-generic",
+  "python": "3.8.10",
+  "ovs": "ovs-vsctl (Open vSwitch) 2.13.8",
+  "ryu": "4.34"
+ },
+ "hosts": {
+  "hAv": "10.0.0.11",
+  "hAb": "10.0.0.12",
+  "hAp": "10.0.0.13",
+  "hBv": "10.0.0.21",
+  "hBb": "10.0.0.22",
+  "hBp": "10.0.0.23",
+  "xIa": "10.0.0.31",
+  "xIb": "10.0.0.32"
+ }
+}

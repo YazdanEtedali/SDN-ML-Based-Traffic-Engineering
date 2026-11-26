@@ -1,0 +1,18 @@
+=== topology (15:37:33)
+exit=0
+Results: /home/yazdan/Downloads/mpls/results/phase1/topology_validation_20261116_153734.md
+Overall: 55/55 checks PASS
+=== telemetry (15:39:57)
+exit=0
+Report: /home/yazdan/Downloads/mpls/results/telemetry/20261116_153957/validation_report.md
+Overall: 49/49 PASS
+=== resync (15:43:41)
+exit=0
+Report: /home/yazdan/Downloads/mpls/results/resync/20261116_154341/resync_report.md
+Overall: 31/32 PASS
+  [FAIL] R7 telemetry shows policy applied again after reconcile: {'policy_underlay': 'I', 'applied_underlay_sA': None, 'applied_underlay_sB': None, 'policy_applied': False, 'seconds_since_policy_change': 11.440537214279175}
+=== rotation (15:44:43)
+exit=0
+Report: /home/yazdan/Downloads/mpls/results/rotation/20261116_154444/rotation_report.md
+Overall: 15/15 PASS
+=== done (15:46:57); leftover processes:

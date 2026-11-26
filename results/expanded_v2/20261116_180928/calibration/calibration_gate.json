@@ -1,0 +1,179 @@
+{
+ "checks": [
+  {
+   "id": "C1",
+   "check": "all calibration runs validated",
+   "status": "PASS",
+   "detail": "{'cal-v2-C-BL-IL-c6-r5-s2-k0__a1': 'validated', 'cal-v2-C-VI-IL-c6-r2-s4-k0__a1': 'validated', 'cal-v2-D-VM-MI-c6-r5-s4-k0__a1': 'validated', 'cal-v2-L-BM-LM-c2-r2-s3-k0__a1': 'validated', 'cal-v2-L-VL-LM-c2-r8-s1-k0__a1': 'validated', 'cal-v2-X-BI-MI-c2-r8-s1-k0__a1': 'validated'}"
+  },
+  {
+   "id": "C2",
+   "check": "baseline windows compliant (both classes, all runs)",
+   "status": "PASS",
+   "detail": "60 baseline samples, 0 violations"
+  },
+  {
+   "id": "C3",
+   "check": "VoIP RTT violation > 140 ms with margin",
+   "status": "PASS",
+   "detail": "28 RTT-violating windows; max window mean RTT 220.8 ms"
+  },
+  {
+   "id": "C4",
+   "check": "VoIP directional loss violation > 1%",
+   "status": "PASS",
+   "detail": "42 loss-violating windows; max loss 0.054"
+  },
+  {
+   "id": "C5",
+   "check": "Bulk violation (goodput < 0.9 x demand)",
+   "status": "PASS",
+   "detail": "78 violating windows; min goodput/demand 0.00"
+  },
+  {
+   "id": "C6",
+   "check": "non-target class unaffected (impairment isolated to target underlay)",
+   "status": "PASS",
+   "detail": "0 non-target violations []"
+  },
+  {
+   "id": "C7",
+   "check": "VoIP moderate episodes clearly compliant",
+   "status": "PASS",
+   "detail": "75 moderate windows, 0 violations, max mean RTT 100.8 ms"
+  },
+  {
+   "id": "C8",
+   "check": "no reordering in runs with delay changes",
+   "status": "PASS",
+   "detail": "{'cal-v2-D-VM-MI-c6-r5-s4-k0': {'AB': 0, 'BA': 0}, 'cal-v2-X-BI-MI-c2-r8-s1-k0': {'AB': 0, 'BA': 0}}"
+  },
+  {
+   "id": "C9",
+   "check": "severe impairment visible on the target underlay (VoIP: app ground truth; Bulk: goodput or probes)",
+   "status": "PASS",
+   "detail": "{'cal-v2-C-BL-IL-c6-r5-s2-k0': {'baseline_goodput_min': 4.992, 'severe_goodput_min': 2.503, 'demand': 5, 'probe_rtt_max_base_vs_severe': (60.84620952606201, 720.8009958267212), 'probe_loss_mean10_max': (0.0, 0.0), 'app_effect': True, 'effect': True}, 'cal-v2-C-VI-IL-c6-r2-s4-k0': {'baseline_rtt_max': 40.8, 'severe_rtt_max': 140.2, 'baseline_loss_max': 0.0, 'severe_loss_max': 0.0227, 'probe_rtt_max_base_vs_severe': (40.992021560668945, 140.6775712966919), 'probe_loss_mean10_max': (0.0, 0.0), 'eff"
+  }
+ ],
+ "dataset": "/home/yazdan/Downloads/mpls/results/expanded_v2/20261116_180928/calibration/ds-191d242d85cf-h5",
+ "samples": 900,
+ "violations": 167,
+ "per_run": {
+  "cal-v2-C-BL-IL-c6-r5-s2-k0": {
+   "n": 150,
+   "viol": 31
+  },
+  "cal-v2-C-VI-IL-c6-r2-s4-k0": {
+   "n": 150,
+   "viol": 24
+  },
+  "cal-v2-D-VM-MI-c6-r5-s4-k0": {
+   "n": 150,
+   "viol": 28
+  },
+  "cal-v2-L-BM-LM-c2-r2-s3-k0": {
+   "n": 150,
+   "viol": 0
+  },
+  "cal-v2-L-VL-LM-c2-r8-s1-k0": {
+   "n": 150,
+   "viol": 37
+  },
+  "cal-v2-X-BI-MI-c2-r8-s1-k0": {
+   "n": 150,
+   "viol": 47
+  }
+ },
+ "effects": {
+  "cal-v2-C-BL-IL-c6-r5-s2-k0": {
+   "baseline_goodput_min": 4.992,
+   "severe_goodput_min": 2.503,
+   "demand": 5,
+   "probe_rtt_max_base_vs_severe": [
+    60.84620952606201,
+    720.8009958267212
+   ],
+   "probe_loss_mean10_max": [
+    0.0,
+    0.0
+   ],
+   "app_effect": true,
+   "effect": true
+  },
+  "cal-v2-C-VI-IL-c6-r2-s4-k0": {
+   "baseline_rtt_max": 40.8,
+   "severe_rtt_max": 140.2,
+   "baseline_loss_max": 0.0,
+   "severe_loss_max": 0.0227,
+   "probe_rtt_max_base_vs_severe": [
+    40.992021560668945,
+    140.6775712966919
+   ],
+   "probe_loss_mean10_max": [
+    0.0,
+    0.0
+   ],
+   "effect": true
+  },
+  "cal-v2-D-VM-MI-c6-r5-s4-k0": {
+   "baseline_rtt_max": 20.8,
+   "severe_rtt_max": 220.8,
+   "baseline_loss_max": 0.0,
+   "severe_loss_max": 0.0,
+   "probe_rtt_max_base_vs_severe": [
+    20.93636989593506,
+    221.03512287139893
+   ],
+   "probe_loss_mean10_max": [
+    0.0,
+    0.0
+   ],
+   "effect": true
+  },
+  "cal-v2-L-BM-LM-c2-r2-s3-k0": {
+   "baseline_goodput_min": 1.999,
+   "severe_goodput_min": 1.936,
+   "demand": 2,
+   "probe_rtt_max_base_vs_severe": [
+    20.948290824890137,
+    21.122217178344727
+   ],
+   "probe_loss_mean10_max": [
+    0.0,
+    0.06474820143884892
+   ],
+   "app_effect": false,
+   "effect": true
+  },
+  "cal-v2-L-VL-LM-c2-r8-s1-k0": {
+   "baseline_rtt_max": 60.8,
+   "severe_rtt_max": 60.9,
+   "baseline_loss_max": 0.0,
+   "severe_loss_max": 0.054,
+   "probe_rtt_max_base_vs_severe": [
+    60.918331146240234,
+    61.285972595214844
+   ],
+   "probe_loss_mean10_max": [
+    0.0,
+    0.08571428571428572
+   ],
+   "effect": true
+  },
+  "cal-v2-X-BI-MI-c2-r8-s1-k0": {
+   "baseline_goodput_min": 7.995,
+   "severe_goodput_min": 0.007,
+   "demand": 8,
+   "probe_rtt_max_base_vs_severe": [
+    40.952444076538086,
+    221.44460678100586
+   ],
+   "probe_loss_mean10_max": [
+    0.0,
+    0.02857142857142857
+   ],
+   "app_effect": true,
+   "effect": true
+  }
+ }
+}

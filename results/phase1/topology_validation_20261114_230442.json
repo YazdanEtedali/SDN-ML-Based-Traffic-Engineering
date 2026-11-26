@@ -1,0 +1,1028 @@
+{
+ "meta": {
+  "timestamp": "20261114_230442",
+  "kernel": "5.15.0-139-generic",
+  "mininet": "2.3.0.dev6",
+  "ovs": "ovs-vsctl (Open vSwitch) 2.13.8",
+  "tc": "tc utility, iproute2-ss200127",
+  "iperf3": "iperf 3.7 (cJSON 1.5.2)"
+ },
+ "checks": [
+  {
+   "test": "T1",
+   "check": "topology size",
+   "pass": true,
+   "detail": "8 switches, 8 hosts, 17 links"
+  },
+  {
+   "test": "T1",
+   "check": "all 8 switches connected to Ryu",
+   "pass": true,
+   "detail": "['sA', 'sB', 'uIa', 'uIb', 'uLa', 'uLb', 'uMa', 'uMb']"
+  },
+  {
+   "test": "T1",
+   "check": "base rule count per switch",
+   "pass": true,
+   "detail": "got {'sA': 9, 'sB': 9, 'uMa': 5, 'uMb': 5, 'uIa': 7, 'uIb': 7, 'uLa': 5, 'uLb': 5} expected {'sA': 9, 'sB': 9, 'uMa': 5, 'uMb': 5, 'uIa': 7, 'uIb': 7, 'uLa': 5, 'uLb': 5}"
+  },
+  {
+   "test": "T2",
+   "check": "MPLS-like AB stage1 uMa-eth2 / stage2 uMb-eth1",
+   "pass": true,
+   "detail": "class: class htb 1:10 root leaf 10: prio 0 rate 10Mbit ceil 10Mbit burst 15Kb cburst 15Kb | bfifo: ['qdisc bfifo 10: parent 1:10 limit 25000b'] | netem: qdisc netem 1: root refcnt 129 limit 1000 delay 10.0ms"
+  },
+  {
+   "test": "T2",
+   "check": "MPLS-like BA stage1 uMb-eth2 / stage2 uMa-eth1",
+   "pass": true,
+   "detail": "class: class htb 1:10 root leaf 10: prio 0 rate 10Mbit ceil 10Mbit burst 15Kb cburst 15Kb | bfifo: ['qdisc bfifo 10: parent 1:10 limit 25000b'] | netem: qdisc netem 1: root refcnt 129 limit 1000 delay 10.0ms"
+  },
+  {
+   "test": "T2",
+   "check": "Internet-like AB stage1 uIa-eth2 / stage2 uIb-eth1",
+   "pass": true,
+   "detail": "class: class htb 1:10 root leaf 10: prio 0 rate 20Mbit ceil 20Mbit burst 15Kb cburst 15Kb | bfifo: ['qdisc bfifo 10: parent 1:10 limit 250000b'] | netem: qdisc netem 1: root refcnt 129 limit 1000 delay 20.0ms"
+  },
+  {
+   "test": "T2",
+   "check": "Internet-like BA stage1 uIb-eth2 / stage2 uIa-eth1",
+   "pass": true,
+   "detail": "class: class htb 1:10 root leaf 10: prio 0 rate 20Mbit ceil 20Mbit burst 15Kb cburst 15Kb | bfifo: ['qdisc bfifo 10: parent 1:10 limit 250000b'] | netem: qdisc netem 1: root refcnt 129 limit 1000 delay 20.0ms"
+  },
+  {
+   "test": "T2",
+   "check": "LTE-like AB stage1 uLa-eth2 / stage2 uLb-eth1",
+   "pass": true,
+   "detail": "class: class htb 1:10 root leaf 10: prio 0 rate 10Mbit ceil 10Mbit burst 15Kb cburst 15Kb | bfifo: ['qdisc bfifo 10: parent 1:10 limit 250000b'] | netem: qdisc netem 1: root refcnt 129 limit 1000 delay 30.0ms"
+  },
+  {
+   "test": "T2",
+   "check": "LTE-like BA stage1 uLb-eth2 / stage2 uLa-eth1",
+   "pass": true,
+   "detail": "class: class htb 1:10 root leaf 10: prio 0 rate 5Mbit ceil 5Mbit burst 15Kb cburst 15Kb | bfifo: ['qdisc bfifo 10: parent 1:10 limit 125000b'] | netem: qdisc netem 1: root refcnt 129 limit 1000 delay 30.0ms"
+  },
+  {
+   "test": "T3",
+   "check": "probe over MPLS-like: no loss, RTT ~20 ms",
+   "pass": true,
+   "detail": "median 21.463 ms, lost 0/20"
+  },
+  {
+   "test": "T3",
+   "check": "probe M used only its underlay",
+   "pass": true,
+   "detail": "transit pkts delta {'M': 78, 'I': 0, 'L': 0}"
+  },
+  {
+   "test": "T3",
+   "check": "probe over Internet-like: no loss, RTT ~40 ms",
+   "pass": true,
+   "detail": "median 41.486 ms, lost 0/20"
+  },
+  {
+   "test": "T3",
+   "check": "probe I used only its underlay",
+   "pass": false,
+   "detail": "transit pkts delta {'M': 2, 'I': 72, 'L': 0}"
+  },
+  {
+   "test": "T3",
+   "check": "probe over LTE-like: no loss, RTT ~60 ms",
+   "pass": true,
+   "detail": "median 61.504 ms, lost 0/20"
+  },
+  {
+   "test": "T3",
+   "check": "probe L used only its underlay",
+   "pass": false,
+   "detail": "transit pkts delta {'M': 0, 'I': 8, 'L': 66}"
+  },
+  {
+   "test": "T4",
+   "check": "voip via MPLS-like: reachable, RTT ~20 ms",
+   "pass": true,
+   "detail": "10/10, median 21.0 ms, barriers_ok=True"
+  },
+  {
+   "test": "T4",
+   "check": "voip via M: isolated (only this underlay forwarded it)",
+   "pass": true,
+   "detail": "transit delta {'M': 38, 'I': 0, 'L': 0}, sA ingress rule +10"
+  },
+  {
+   "test": "T4",
+   "check": "voip via Internet-like: reachable, RTT ~40 ms",
+   "pass": true,
+   "detail": "10/10, median 40.7 ms, barriers_ok=True"
+  },
+  {
+   "test": "T4",
+   "check": "voip via I: isolated (only this underlay forwarded it)",
+   "pass": true,
+   "detail": "transit delta {'M': 0, 'I': 38, 'L': 0}, sA ingress rule +10"
+  },
+  {
+   "test": "T4",
+   "check": "voip via LTE-like: reachable, RTT ~60 ms",
+   "pass": true,
+   "detail": "10/10, median 61.05 ms, barriers_ok=True"
+  },
+  {
+   "test": "T4",
+   "check": "voip via L: isolated (only this underlay forwarded it)",
+   "pass": false,
+   "detail": "transit delta {'M': 0, 'I': 0, 'L': 34}, sA ingress rule +9"
+  },
+  {
+   "test": "T4",
+   "check": "bulk via MPLS-like: reachable, RTT ~20 ms",
+   "pass": true,
+   "detail": "10/10, median 20.8 ms, barriers_ok=True"
+  },
+  {
+   "test": "T4",
+   "check": "bulk via M: isolated (only this underlay forwarded it)",
+   "pass": true,
+   "detail": "transit delta {'M': 40, 'I': 0, 'L': 0}, sA ingress rule +10"
+  },
+  {
+   "test": "T4",
+   "check": "bulk via Internet-like: reachable, RTT ~40 ms",
+   "pass": true,
+   "detail": "10/10, median 41.25 ms, barriers_ok=True"
+  },
+  {
+   "test": "T4",
+   "check": "bulk via I: isolated (only this underlay forwarded it)",
+   "pass": true,
+   "detail": "transit delta {'M': 0, 'I': 38, 'L': 0}, sA ingress rule +10"
+  },
+  {
+   "test": "T4",
+   "check": "bulk via LTE-like: reachable, RTT ~60 ms",
+   "pass": true,
+   "detail": "10/10, median 61.1 ms, barriers_ok=True"
+  },
+  {
+   "test": "T4",
+   "check": "bulk via L: isolated (only this underlay forwarded it)",
+   "pass": false,
+   "detail": "transit delta {'M': 0, 'I': 0, 'L': 36}, sA ingress rule +9"
+  },
+  {
+   "test": "T5",
+   "check": "+50 ms on MPLS-like AB (uMb-eth1) affects only that underlay",
+   "pass": true,
+   "detail": "M 71.685 ms (exp 70); I 41.582 ms (exp 40); L 61.395 ms (exp 60)"
+  },
+  {
+   "test": "T5",
+   "check": "+50 ms on MPLS-like BA (uMa-eth1) affects only that underlay",
+   "pass": true,
+   "detail": "M 71.212 ms (exp 70); I 41.49 ms (exp 40); L 61.015 ms (exp 60)"
+  },
+  {
+   "test": "T5",
+   "check": "+50 ms on Internet-like AB (uIb-eth1) affects only that underlay",
+   "pass": true,
+   "detail": "M 21.627 ms (exp 20); I 91.213 ms (exp 90); L 61.364 ms (exp 60)"
+  },
+  {
+   "test": "T5",
+   "check": "+50 ms on Internet-like BA (uIa-eth1) affects only that underlay",
+   "pass": true,
+   "detail": "M 21.612 ms (exp 20); I 91.281 ms (exp 90); L 61.491 ms (exp 60)"
+  },
+  {
+   "test": "T5",
+   "check": "+50 ms on LTE-like AB (uLb-eth1) affects only that underlay",
+   "pass": true,
+   "detail": "M 21.576 ms (exp 20); I 41.577 ms (exp 40); L 111.032 ms (exp 110)"
+  },
+  {
+   "test": "T5",
+   "check": "+50 ms on LTE-like BA (uLa-eth1) affects only that underlay",
+   "pass": true,
+   "detail": "M 21.526 ms (exp 20); I 41.467 ms (exp 40); L 111.337 ms (exp 110)"
+  },
+  {
+   "test": "T5",
+   "check": "all underlays back to nominal RTT after restore",
+   "pass": true,
+   "detail": "M 21.261 ms; I 41.262 ms; L 61.289 ms"
+  },
+  {
+   "test": "T6",
+   "check": "MPLS-like AB shaped to 10 Mbit/s",
+   "pass": true,
+   "detail": "TCP goodput 9.561 Mbit/s (95.6% of rate), retransmits 0, CPU idle 98.4% steal 0.0%"
+  },
+  {
+   "test": "T6",
+   "check": "MPLS-like BA shaped to 10 Mbit/s",
+   "pass": false,
+   "detail": "TCP goodput None Mbit/s (- of rate), retransmits None, CPU idle 100.0% steal 0.0%"
+  },
+  {
+   "test": "T6",
+   "check": "Internet-like AB shaped to 20 Mbit/s",
+   "pass": true,
+   "detail": "TCP goodput 19.123 Mbit/s (95.6% of rate), retransmits 0, CPU idle 97.6% steal 0.0%"
+  },
+  {
+   "test": "T6",
+   "check": "Internet-like BA shaped to 20 Mbit/s",
+   "pass": false,
+   "detail": "TCP goodput None Mbit/s (- of rate), retransmits None, CPU idle 100.0% steal 0.0%"
+  },
+  {
+   "test": "T6",
+   "check": "LTE-like AB shaped to 10 Mbit/s",
+   "pass": true,
+   "detail": "TCP goodput 9.56 Mbit/s (95.6% of rate), retransmits 0, CPU idle 89.8% steal 0.0%"
+  },
+  {
+   "test": "T6",
+   "check": "LTE-like BA shaped to 5 Mbit/s",
+   "pass": false,
+   "detail": "TCP goodput None Mbit/s (- of rate), retransmits None, CPU idle 100.0% steal 0.0%"
+  },
+  {
+   "test": "T7",
+   "check": "cross-traffic loads the Internet-like bottleneck",
+   "pass": true,
+   "detail": "Internet-like probe RTT 41.312 -> 68.064 ms, lost 0/40; cross iperf3 {'sent_mbit': 19.37899513633713, 'lost_percent': 0}"
+  },
+  {
+   "test": "T7",
+   "check": "MPLS-like unaffected by cross-traffic",
+   "pass": true,
+   "detail": "RTT 21.726 -> 20.733 ms, lost 0"
+  },
+  {
+   "test": "T7",
+   "check": "LTE-like unaffected by cross-traffic",
+   "pass": true,
+   "detail": "RTT 61.276 -> 60.967 ms, lost 0"
+  },
+  {
+   "test": "T7",
+   "check": "cross-traffic never reached the sites (no Packet-In, edge rules carry probes only)",
+   "pass": true,
+   "detail": "Packet-In delta 0, cross rule pkts +24288, edge rule pkts delta {'sA': 368, 'sB': 369}"
+  },
+  {
+   "test": "T7",
+   "check": "Internet-like recovers after cross-traffic stops",
+   "pass": true,
+   "detail": "RTT 41.375 ms"
+  },
+  {
+   "test": "T8",
+   "check": "no IPv6 Packet-In reached Ryu",
+   "pass": true,
+   "detail": "Packet-In by ethertype {} (total 0)"
+  },
+  {
+   "test": "T8",
+   "check": "IPv6 background traffic dropped and counted in OVS",
+   "pass": true,
+   "detail": "IPv6 drop rule pkts {'sA': 50, 'sB': 63, 'uMa': 19, 'uMb': 24, 'uIa': 24, 'uIb': 28, 'uLa': 17, 'uLb': 23}"
+  },
+  {
+   "test": "T8",
+   "check": "IPv4 mDNS counted separately (presence reported)",
+   "pass": true,
+   "detail": "IPv4 mDNS drop rule pkts {'sA': 0, 'sB': 0, 'uMa': 0, 'uMb': 0, 'uIa': 0, 'uIb': 0, 'uLa': 0, 'uLb': 0} (total 0)"
+  },
+  {
+   "test": "T9",
+   "check": "class rules removed selectively; base rules kept",
+   "pass": true,
+   "detail": "rules before {'sA': 13, 'sB': 13, 'uMa': 5, 'uMb': 5, 'uIa': 7, 'uIb': 7, 'uLa': 5, 'uLb': 5} after {'sA': 9, 'sB': 9, 'uMa': 5, 'uMb': 5, 'uIa': 7, 'uIb': 7, 'uLa': 5, 'uLb': 5}"
+  },
+  {
+   "test": "T9",
+   "check": "no bridges, interfaces or processes left",
+   "pass": false,
+   "detail": "{'bridges after stop': '(none)', 'topology interfaces after stop': '(none)', 'leftover processes': '3356 bash --norc --noediting -is mininet:c0'}"
+  }
+ ],
+ "data": {
+  "links": 17,
+  "base_rules": {
+   "sA": [
+    "cookie=0x5d03010600000000, duration=6.105s, table=0, n_packets=0, n_bytes=0, priority=300,udp,in_port=3,nw_src=10.0.0.13,nw_dst=10.0.0.23,tp_dst=7001 actions=output:11",
+    "cookie=0x5d03020600000000, duration=6.105s, table=0, n_packets=0, n_bytes=0, priority=300,udp,in_port=3,nw_src=10.0.0.13,nw_dst=10.0.0.23,tp_dst=7002 actions=output:12",
+    "cookie=0x5d03030600000000, duration=6.105s, table=0, n_packets=0, n_bytes=0, priority=300,udp,in_port=3,nw_src=10.0.0.13,nw_dst=10.0.0.23,tp_dst=7003 actions=output:13",
+    "cookie=0x5d03010600000000, duration=6.105s, table=0, n_packets=0, n_bytes=0, priority=300,udp,in_port=11,nw_dst=10.0.0.13,tp_src=7001 actions=output:3",
+    "cookie=0x5d03020600000000, duration=6.105s, table=0, n_packets=0, n_bytes=0, priority=300,udp,in_port=12,nw_dst=10.0.0.13,tp_src=7002 actions=output:3",
+    "cookie=0x5d03030600000000, duration=6.105s, table=0, n_packets=0, n_bytes=0, priority=300,udp,in_port=13,nw_dst=10.0.0.13,tp_src=7003 actions=output:3",
+    "cookie=0x5d00000400000002, duration=6.105s, table=0, n_packets=0, n_bytes=0, priority=2,udp,nw_dst=224.0.0.251,tp_dst=5353 actions=drop",
+    "cookie=0x5d00000400000001, duration=6.105s, table=0, n_packets=23, n_bytes=2211, priority=1,ipv6 actions=drop",
+    "cookie=0x5d00000500000000, duration=6.105s, table=0, n_packets=0, n_bytes=0, priority=0 actions=CONTROLLER:65509"
+   ],
+   "sB": [
+    "cookie=0x5d03010600000000, duration=6.023s, table=0, n_packets=0, n_bytes=0, priority=300,udp,in_port=11,nw_dst=10.0.0.23,tp_dst=7001 actions=output:3",
+    "cookie=0x5d03020600000000, duration=6.023s, table=0, n_packets=0, n_bytes=0, priority=300,udp,in_port=12,nw_dst=10.0.0.23,tp_dst=7002 actions=output:3",
+    "cookie=0x5d03030600000000, duration=6.023s, table=0, n_packets=0, n_bytes=0, priority=300,udp,in_port=13,nw_dst=10.0.0.23,tp_dst=7003 actions=output:3",
+    "cookie=0x5d03010600000000, duration=6.023s, table=0, n_packets=0, n_bytes=0, priority=300,udp,in_port=3,nw_src=10.0.0.23,nw_dst=10.0.0.13,tp_src=7001 actions=output:11",
+    "cookie=0x5d03020600000000, duration=6.023s, table=0, n_packets=0, n_bytes=0, priority=300,udp,in_port=3,nw_src=10.0.0.23,nw_dst=10.0.0.13,tp_src=7002 actions=output:12",
+    "cookie=0x5d03030600000000, duration=6.023s, table=0, n_packets=0, n_bytes=0, priority=300,udp,in_port=3,nw_src=10.0.0.23,nw_dst=10.0.0.13,tp_src=7003 actions=output:13",
+    "cookie=0x5d00000400000002, duration=6.023s, table=0, n_packets=0, n_bytes=0, priority=2,udp,nw_dst=224.0.0.251,tp_dst=5353 actions=drop",
+    "cookie=0x5d00000400000001, duration=6.023s, table=0, n_packets=34, n_bytes=4084, priority=1,ipv6 actions=drop",
+    "cookie=0x5d00000500000000, duration=6.023s, table=0, n_packets=0, n_bytes=0, priority=0 actions=CONTROLLER:65509"
+   ],
+   "uMa": [
+    "cookie=0x5d00010300000000, duration=5.721s, table=0, n_packets=0, n_bytes=0, priority=10,ip,in_port=1 actions=output:2",
+    "cookie=0x5d00010300000000, duration=5.721s, table=0, n_packets=0, n_bytes=0, priority=10,ip,in_port=2 actions=output:1",
+    "cookie=0x5d00000400000002, duration=5.721s, table=0, n_packets=0, n_bytes=0, priority=2,udp,nw_dst=224.0.0.251,tp_dst=5353 actions=drop",
+    "cookie=0x5d00000400000001, duration=5.721s, table=0, n_packets=7, n_bytes=859, priority=1,ipv6 actions=drop",
+    "cookie=0x5d00000500000000, duration=5.721s, table=0, n_packets=0, n_bytes=0, priority=0 actions=CONTROLLER:65509"
+   ],
+   "uMb": [
+    "cookie=0x5d00010300000000, duration=5.662s, table=0, n_packets=0, n_bytes=0, priority=10,ip,in_port=1 actions=output:2",
+    "cookie=0x5d00010300000000, duration=5.662s, table=0, n_packets=0, n_bytes=0, priority=10,ip,in_port=2 actions=output:1",
+    "cookie=0x5d00000400000002, duration=5.662s, table=0, n_packets=0, n_bytes=0, priority=2,udp,nw_dst=224.0.0.251,tp_dst=5353 actions=drop",
+    "cookie=0x5d00000400000001, duration=5.662s, table=0, n_packets=10, n_bytes=1364, priority=1,ipv6 actions=drop",
+    "cookie=0x5d00000500000000, duration=5.662s, table=0, n_packets=0, n_bytes=0, priority=0 actions=CONTROLLER:65509"
+   ],
+   "uIa": [
+    "cookie=0x5d04020300000000, duration=5.947s, table=0, n_packets=0, n_bytes=0, priority=20,ip,in_port=3,nw_src=10.0.0.31,nw_dst=10.0.0.32 actions=output:2",
+    "cookie=0x5d04020300000000, duration=5.946s, table=0, n_packets=0, n_bytes=0, priority=20,ip,in_port=2,nw_dst=10.0.0.31 actions=output:3",
+    "cookie=0x5d00020300000000, duration=5.947s, table=0, n_packets=0, n_bytes=0, priority=10,ip,in_port=1 actions=output:2",
+    "cookie=0x5d00020300000000, duration=5.947s, table=0, n_packets=0, n_bytes=0, priority=10,ip,in_port=2 actions=output:1",
+    "cookie=0x5d00000400000002, duration=5.947s, table=0, n_packets=0, n_bytes=0, priority=2,udp,nw_dst=224.0.0.251,tp_dst=5353 actions=drop",
+    "cookie=0x5d00000400000001, duration=5.947s, table=0, n_packets=9, n_bytes=889, priority=1,ipv6 actions=drop",
+    "cookie=0x5d00000500000000, duration=5.947s, table=0, n_packets=0, n_bytes=0, priority=0 actions=CONTROLLER:65509"
+   ],
+   "uIb": [
+    "cookie=0x5d04020300000000, duration=5.917s, table=0, n_packets=0, n_bytes=0, priority=20,ip,in_port=3,nw_src=10.0.0.32,nw_dst=10.0.0.31 actions=output:2",
+    "cookie=0x5d04020300000000, duration=5.917s, table=0, n_packets=0, n_bytes=0, priority=20,ip,in_port=2,nw_dst=10.0.0.32 actions=output:3",
+    "cookie=0x5d00020300000000, duration=5.917s, table=0, n_packets=0, n_bytes=0, priority=10,ip,in_port=1 actions=output:2",
+    "cookie=0x5d00020300000000, duration=5.917s, table=0, n_packets=0, n_bytes=0, priority=10,ip,in_port=2 actions=output:1",
+    "cookie=0x5d00000400000002, duration=5.917s, table=0, n_packets=0, n_bytes=0, priority=2,udp,nw_dst=224.0.0.251,tp_dst=5353 actions=drop",
+    "cookie=0x5d00000400000001, duration=5.917s, table=0, n_packets=13, n_bytes=1464, priority=1,ipv6 actions=drop",
+    "cookie=0x5d00000500000000, duration=5.917s, table=0, n_packets=0, n_bytes=0, priority=0 actions=CONTROLLER:65509"
+   ],
+   "uLa": [
+    "cookie=0x5d00030300000000, duration=5.857s, table=0, n_packets=0, n_bytes=0, priority=10,ip,in_port=1 actions=output:2",
+    "cookie=0x5d00030300000000, duration=5.857s, table=0, n_packets=0, n_bytes=0, priority=10,ip,in_port=2 actions=output:1",
+    "cookie=0x5d00000400000002, duration=5.857s, table=0, n_packets=0, n_bytes=0, priority=2,udp,nw_dst=224.0.0.251,tp_dst=5353 actions=drop",
+    "cookie=0x5d00000400000001, duration=5.857s, table=0, n_packets=5, n_bytes=590, priority=1,ipv6 actions=drop",
+    "cookie=0x5d00000500000000, duration=5.857s, table=0, n_packets=0, n_bytes=0, priority=0 actions=CONTROLLER:65509"
+   ],
+   "uLb": [
+    "cookie=0x5d00030300000000, duration=5.852s, table=0, n_packets=0, n_bytes=0, priority=10,ip,in_port=1 actions=output:2",
+    "cookie=0x5d00030300000000, duration=5.852s, table=0, n_packets=0, n_bytes=0, priority=10,ip,in_port=2 actions=output:1",
+    "cookie=0x5d00000400000002, duration=5.852s, table=0, n_packets=0, n_bytes=0, priority=2,udp,nw_dst=224.0.0.251,tp_dst=5353 actions=drop",
+    "cookie=0x5d00000400000001, duration=5.852s, table=0, n_packets=10, n_bytes=1364, priority=1,ipv6 actions=drop",
+    "cookie=0x5d00000500000000, duration=5.852s, table=0, n_packets=0, n_bytes=0, priority=0 actions=CONTROLLER:65509"
+   ]
+  },
+  "base_rule_counts": {
+   "sA": 9,
+   "sB": 9,
+   "uMa": 5,
+   "uMb": 5,
+   "uIa": 7,
+   "uIb": 7,
+   "uLa": 5,
+   "uLb": 5
+  },
+  "tc_nominal": {
+   "uIa-eth1": "qdisc netem 1: root refcnt 129 limit 1000 delay 20.0ms",
+   "uIa-eth2": "qdisc htb 1: root refcnt 129 r2q 10 default 0x10 direct_packets_stat 0 direct_qlen 1000\nqdisc bfifo 10: parent 1:10 limit 250000b",
+   "uIb-eth1": "qdisc netem 1: root refcnt 129 limit 1000 delay 20.0ms",
+   "uIb-eth2": "qdisc htb 1: root refcnt 129 r2q 10 default 0x10 direct_packets_stat 0 direct_qlen 1000\nqdisc bfifo 10: parent 1:10 limit 250000b",
+   "uLa-eth1": "qdisc netem 1: root refcnt 129 limit 1000 delay 30.0ms",
+   "uLa-eth2": "qdisc htb 1: root refcnt 129 r2q 10 default 0x10 direct_packets_stat 0 direct_qlen 1000\nqdisc bfifo 10: parent 1:10 limit 250000b",
+   "uLb-eth1": "qdisc netem 1: root refcnt 129 limit 1000 delay 30.0ms",
+   "uLb-eth2": "qdisc htb 1: root refcnt 129 r2q 10 default 0x10 direct_packets_stat 0 direct_qlen 1000\nqdisc bfifo 10: parent 1:10 limit 125000b",
+   "uMa-eth1": "qdisc netem 1: root refcnt 129 limit 1000 delay 10.0ms",
+   "uMa-eth2": "qdisc htb 1: root refcnt 129 r2q 10 default 0x10 direct_packets_stat 0 direct_qlen 1000\nqdisc bfifo 10: parent 1:10 limit 25000b",
+   "uMb-eth1": "qdisc netem 1: root refcnt 129 limit 1000 delay 10.0ms",
+   "uMb-eth2": "qdisc htb 1: root refcnt 129 r2q 10 default 0x10 direct_packets_stat 0 direct_qlen 1000\nqdisc bfifo 10: parent 1:10 limit 25000b"
+  },
+  "probes_nominal": {
+   "M": {
+    "dst": "10.0.0.23",
+    "port": 7001,
+    "sent": 20,
+    "received": 20,
+    "lost": 0,
+    "rtt_min": 20.725,
+    "rtt_median": 21.463,
+    "rtt_max": 24.582,
+    "rtt_mean": 21.667
+   },
+   "I": {
+    "dst": "10.0.0.23",
+    "port": 7002,
+    "sent": 20,
+    "received": 20,
+    "lost": 0,
+    "rtt_min": 40.596,
+    "rtt_median": 41.486,
+    "rtt_max": 43.259,
+    "rtt_mean": 41.596
+   },
+   "L": {
+    "dst": "10.0.0.23",
+    "port": 7003,
+    "sent": 20,
+    "received": 20,
+    "lost": 0,
+    "rtt_min": 60.635,
+    "rtt_median": 61.504,
+    "rtt_max": 62.555,
+    "rtt_mean": 61.411
+   }
+  },
+  "matrix": {
+   "voip/M": {
+    "policy": {
+     "class": "voip",
+     "from": null,
+     "to": "M",
+     "t_start": 1794684903.7739244,
+     "barrier_egress_ms": 0.573,
+     "barrier_switchover_ms": 0.46,
+     "t_end": 1794684903.7755601,
+     "barriers_ok": true,
+     "ofp_errors": [],
+     "changed": true,
+     "duration_ms": 1.636
+    },
+    "ping": {
+     "tx": 10,
+     "rx": 10,
+     "rtt_median": 21.0,
+     "rtt_min": 20.4
+    },
+    "transit_delta": {
+     "M": 38,
+     "I": 0,
+     "L": 0
+    },
+    "ingress_rule_delta": 10
+   },
+   "voip/I": {
+    "policy": {
+     "class": "voip",
+     "from": "M",
+     "to": "I",
+     "t_start": 1794684904.8454375,
+     "barrier_egress_ms": 0.643,
+     "barrier_switchover_ms": 0.533,
+     "barrier_delete_ms": 0.715,
+     "t_end": 1794684905.3488832,
+     "barriers_ok": true,
+     "ofp_errors": [],
+     "changed": true,
+     "duration_ms": 503.446
+    },
+    "ping": {
+     "tx": 10,
+     "rx": 10,
+     "rtt_median": 40.7,
+     "rtt_min": 40.3
+    },
+    "transit_delta": {
+     "M": 0,
+     "I": 38,
+     "L": 0
+    },
+    "ingress_rule_delta": 10
+   },
+   "voip/L": {
+    "policy": {
+     "class": "voip",
+     "from": "I",
+     "to": "L",
+     "t_start": 1794684906.4239929,
+     "barrier_egress_ms": 0.595,
+     "barrier_switchover_ms": 0.491,
+     "barrier_delete_ms": 1.1,
+     "t_end": 1794684906.92837,
+     "barriers_ok": true,
+     "ofp_errors": [],
+     "changed": true,
+     "duration_ms": 504.377
+    },
+    "ping": {
+     "tx": 10,
+     "rx": 10,
+     "rtt_median": 61.05,
+     "rtt_min": 60.5
+    },
+    "transit_delta": {
+     "M": 0,
+     "I": 0,
+     "L": 34
+    },
+    "ingress_rule_delta": 9
+   },
+   "bulk/M": {
+    "policy": {
+     "class": "bulk",
+     "from": null,
+     "to": "M",
+     "t_start": 1794684908.0863247,
+     "barrier_egress_ms": 0.718,
+     "barrier_switchover_ms": 0.432,
+     "t_end": 1794684908.08804,
+     "barriers_ok": true,
+     "ofp_errors": [],
+     "changed": true,
+     "duration_ms": 1.715
+    },
+    "ping": {
+     "tx": 10,
+     "rx": 10,
+     "rtt_median": 20.8,
+     "rtt_min": 20.5
+    },
+    "transit_delta": {
+     "M": 40,
+     "I": 0,
+     "L": 0
+    },
+    "ingress_rule_delta": 10
+   },
+   "bulk/I": {
+    "policy": {
+     "class": "bulk",
+     "from": "M",
+     "to": "I",
+     "t_start": 1794684909.143464,
+     "barrier_egress_ms": 0.473,
+     "barrier_switchover_ms": 0.911,
+     "barrier_delete_ms": 2.357,
+     "t_end": 1794684909.649483,
+     "barriers_ok": true,
+     "ofp_errors": [],
+     "changed": true,
+     "duration_ms": 506.019
+    },
+    "ping": {
+     "tx": 10,
+     "rx": 10,
+     "rtt_median": 41.25,
+     "rtt_min": 40.6
+    },
+    "transit_delta": {
+     "M": 0,
+     "I": 38,
+     "L": 0
+    },
+    "ingress_rule_delta": 10
+   },
+   "bulk/L": {
+    "policy": {
+     "class": "bulk",
+     "from": "I",
+     "to": "L",
+     "t_start": 1794684910.7143168,
+     "barrier_egress_ms": 0.575,
+     "barrier_switchover_ms": 0.547,
+     "barrier_delete_ms": 1.719,
+     "t_end": 1794684911.219701,
+     "barriers_ok": true,
+     "ofp_errors": [],
+     "changed": true,
+     "duration_ms": 505.384
+    },
+    "ping": {
+     "tx": 10,
+     "rx": 10,
+     "rtt_median": 61.1,
+     "rtt_min": 60.4
+    },
+    "transit_delta": {
+     "M": 0,
+     "I": 0,
+     "L": 36
+    },
+    "ingress_rule_delta": 9
+   }
+  },
+  "impairment": {
+   "M_AB": {
+    "M": {
+     "dst": "10.0.0.23",
+     "port": 7001,
+     "sent": 15,
+     "received": 15,
+     "lost": 0,
+     "rtt_min": 70.65,
+     "rtt_median": 71.685,
+     "rtt_max": 72.609,
+     "rtt_mean": 71.734
+    },
+    "I": {
+     "dst": "10.0.0.23",
+     "port": 7002,
+     "sent": 15,
+     "received": 15,
+     "lost": 0,
+     "rtt_min": 40.948,
+     "rtt_median": 41.582,
+     "rtt_max": 42.377,
+     "rtt_mean": 41.633
+    },
+    "L": {
+     "dst": "10.0.0.23",
+     "port": 7003,
+     "sent": 15,
+     "received": 15,
+     "lost": 0,
+     "rtt_min": 60.567,
+     "rtt_median": 61.395,
+     "rtt_max": 63.006,
+     "rtt_mean": 61.479
+    }
+   },
+   "M_BA": {
+    "M": {
+     "dst": "10.0.0.23",
+     "port": 7001,
+     "sent": 15,
+     "received": 15,
+     "lost": 0,
+     "rtt_min": 70.684,
+     "rtt_median": 71.212,
+     "rtt_max": 72.327,
+     "rtt_mean": 71.386
+    },
+    "I": {
+     "dst": "10.0.0.23",
+     "port": 7002,
+     "sent": 15,
+     "received": 15,
+     "lost": 0,
+     "rtt_min": 40.629,
+     "rtt_median": 41.49,
+     "rtt_max": 42.169,
+     "rtt_mean": 41.407
+    },
+    "L": {
+     "dst": "10.0.0.23",
+     "port": 7003,
+     "sent": 15,
+     "received": 15,
+     "lost": 0,
+     "rtt_min": 60.437,
+     "rtt_median": 61.015,
+     "rtt_max": 62.28,
+     "rtt_mean": 61.15
+    }
+   },
+   "I_AB": {
+    "M": {
+     "dst": "10.0.0.23",
+     "port": 7001,
+     "sent": 15,
+     "received": 15,
+     "lost": 0,
+     "rtt_min": 20.602,
+     "rtt_median": 21.627,
+     "rtt_max": 22.157,
+     "rtt_mean": 21.55
+    },
+    "I": {
+     "dst": "10.0.0.23",
+     "port": 7002,
+     "sent": 15,
+     "received": 15,
+     "lost": 0,
+     "rtt_min": 90.528,
+     "rtt_median": 91.213,
+     "rtt_max": 92.376,
+     "rtt_mean": 91.3
+    },
+    "L": {
+     "dst": "10.0.0.23",
+     "port": 7003,
+     "sent": 15,
+     "received": 15,
+     "lost": 0,
+     "rtt_min": 60.727,
+     "rtt_median": 61.364,
+     "rtt_max": 61.91,
+     "rtt_mean": 61.317
+    }
+   },
+   "I_BA": {
+    "M": {
+     "dst": "10.0.0.23",
+     "port": 7001,
+     "sent": 15,
+     "received": 15,
+     "lost": 0,
+     "rtt_min": 20.621,
+     "rtt_median": 21.612,
+     "rtt_max": 22.651,
+     "rtt_mean": 21.618
+    },
+    "I": {
+     "dst": "10.0.0.23",
+     "port": 7002,
+     "sent": 15,
+     "received": 15,
+     "lost": 0,
+     "rtt_min": 90.534,
+     "rtt_median": 91.281,
+     "rtt_max": 92.0,
+     "rtt_mean": 91.318
+    },
+    "L": {
+     "dst": "10.0.0.23",
+     "port": 7003,
+     "sent": 15,
+     "received": 15,
+     "lost": 0,
+     "rtt_min": 60.75,
+     "rtt_median": 61.491,
+     "rtt_max": 62.383,
+     "rtt_mean": 61.49
+    }
+   },
+   "L_AB": {
+    "M": {
+     "dst": "10.0.0.23",
+     "port": 7001,
+     "sent": 15,
+     "received": 15,
+     "lost": 0,
+     "rtt_min": 20.58,
+     "rtt_median": 21.576,
+     "rtt_max": 22.538,
+     "rtt_mean": 21.487
+    },
+    "I": {
+     "dst": "10.0.0.23",
+     "port": 7002,
+     "sent": 15,
+     "received": 15,
+     "lost": 0,
+     "rtt_min": 40.576,
+     "rtt_median": 41.577,
+     "rtt_max": 42.853,
+     "rtt_mean": 41.576
+    },
+    "L": {
+     "dst": "10.0.0.23",
+     "port": 7003,
+     "sent": 15,
+     "received": 15,
+     "lost": 0,
+     "rtt_min": 110.766,
+     "rtt_median": 111.032,
+     "rtt_max": 111.853,
+     "rtt_mean": 111.161
+    }
+   },
+   "L_BA": {
+    "M": {
+     "dst": "10.0.0.23",
+     "port": 7001,
+     "sent": 15,
+     "received": 15,
+     "lost": 0,
+     "rtt_min": 20.989,
+     "rtt_median": 21.526,
+     "rtt_max": 22.086,
+     "rtt_mean": 21.469
+    },
+    "I": {
+     "dst": "10.0.0.23",
+     "port": 7002,
+     "sent": 15,
+     "received": 15,
+     "lost": 0,
+     "rtt_min": 40.585,
+     "rtt_median": 41.467,
+     "rtt_max": 42.271,
+     "rtt_mean": 41.434
+    },
+    "L": {
+     "dst": "10.0.0.23",
+     "port": 7003,
+     "sent": 15,
+     "received": 15,
+     "lost": 0,
+     "rtt_min": 110.564,
+     "rtt_median": 111.337,
+     "rtt_max": 112.284,
+     "rtt_mean": 111.335
+    }
+   }
+  },
+  "shaping": {
+   "M_AB": {
+    "goodput_mbit": 9.561458772003705,
+    "rate_mbit": 10.0,
+    "retransmits": 0,
+    "cpu_idle_pct": 98.4,
+    "cpu_steal_pct": 0.0,
+    "stage1_stats": "qdisc htb 1: root refcnt 129 r2q 10 default 0x10 direct_packets_stat 0 direct_qlen 1000\n Sent 7561682 bytes 5157 pkt (dropped 0, overlimits 2042 requeues 0) \n backlog 0b 0p requeues 0\nqdisc bfifo 10: parent 1:10 limit 25000b\n Sent 7561682 bytes 5157 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0"
+   },
+   "M_BA": {
+    "goodput_mbit": null,
+    "rate_mbit": 10.0,
+    "retransmits": null,
+    "cpu_idle_pct": 100.0,
+    "cpu_steal_pct": 0.0,
+    "stage1_stats": "qdisc htb 1: root refcnt 129 r2q 10 default 0x10 direct_packets_stat 0 direct_qlen 1000\n Sent 149783 bytes 2185 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc bfifo 10: parent 1:10 limit 25000b\n Sent 149783 bytes 2185 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0"
+   },
+   "I_AB": {
+    "goodput_mbit": 19.123180169640943,
+    "rate_mbit": 20.0,
+    "retransmits": 0,
+    "cpu_idle_pct": 97.6,
+    "cpu_steal_pct": 0.0,
+    "stage1_stats": "qdisc htb 1: root refcnt 129 r2q 10 default 0x10 direct_packets_stat 0 direct_qlen 1000\n Sent 14965035 bytes 10046 pkt (dropped 0, overlimits 2558 requeues 0) \n backlog 0b 0p requeues 0\nqdisc bfifo 10: parent 1:10 limit 250000b\n Sent 14965035 bytes 10046 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0"
+   },
+   "I_BA": {
+    "goodput_mbit": null,
+    "rate_mbit": 20.0,
+    "retransmits": null,
+    "cpu_idle_pct": 100.0,
+    "cpu_steal_pct": 0.0,
+    "stage1_stats": "qdisc htb 1: root refcnt 129 r2q 10 default 0x10 direct_packets_stat 0 direct_qlen 1000\n Sent 177877 bytes 2612 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc bfifo 10: parent 1:10 limit 250000b\n Sent 177877 bytes 2612 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0"
+   },
+   "L_AB": {
+    "goodput_mbit": 9.55957101775686,
+    "rate_mbit": 10.0,
+    "retransmits": 0,
+    "cpu_idle_pct": 89.8,
+    "cpu_steal_pct": 0.0,
+    "stage1_stats": "qdisc htb 1: root refcnt 129 r2q 10 default 0x10 direct_packets_stat 0 direct_qlen 1000\n Sent 7423865 bytes 5066 pkt (dropped 0, overlimits 2156 requeues 0) \n backlog 0b 0p requeues 0\nqdisc bfifo 10: parent 1:10 limit 250000b\n Sent 7423865 bytes 5066 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0"
+   },
+   "L_BA": {
+    "goodput_mbit": null,
+    "rate_mbit": 5.0,
+    "retransmits": null,
+    "cpu_idle_pct": 100.0,
+    "cpu_steal_pct": 0.0,
+    "stage1_stats": "qdisc htb 1: root refcnt 129 r2q 10 default 0x10 direct_packets_stat 0 direct_qlen 1000\n Sent 156909 bytes 2296 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0\nqdisc bfifo 10: parent 1:10 limit 125000b\n Sent 156909 bytes 2296 pkt (dropped 0, overlimits 0 requeues 0) \n backlog 0b 0p requeues 0"
+   }
+  },
+  "cross": {
+   "iperf3": {
+    "sent_mbit": 19.37899513633713,
+    "lost_percent": 0
+   },
+   "probes_nominal": {
+    "M": {
+     "dst": "10.0.0.23",
+     "port": 7001,
+     "sent": 20,
+     "received": 20,
+     "lost": 0,
+     "rtt_min": 21.05,
+     "rtt_median": 21.726,
+     "rtt_max": 22.856,
+     "rtt_mean": 21.731
+    },
+    "I": {
+     "dst": "10.0.0.23",
+     "port": 7002,
+     "sent": 20,
+     "received": 20,
+     "lost": 0,
+     "rtt_min": 40.686,
+     "rtt_median": 41.312,
+     "rtt_max": 41.979,
+     "rtt_mean": 41.332
+    },
+    "L": {
+     "dst": "10.0.0.23",
+     "port": 7003,
+     "sent": 20,
+     "received": 20,
+     "lost": 0,
+     "rtt_min": 60.599,
+     "rtt_median": 61.276,
+     "rtt_max": 62.257,
+     "rtt_mean": 61.27
+    }
+   },
+   "probes_during": {
+    "M": {
+     "dst": "10.0.0.23",
+     "port": 7001,
+     "sent": 40,
+     "received": 40,
+     "lost": 0,
+     "rtt_min": 20.394,
+     "rtt_median": 20.733,
+     "rtt_max": 43.036,
+     "rtt_mean": 21.562
+    },
+    "I": {
+     "dst": "10.0.0.23",
+     "port": 7002,
+     "sent": 40,
+     "received": 40,
+     "lost": 0,
+     "rtt_min": 67.358,
+     "rtt_median": 68.064,
+     "rtt_max": 69.094,
+     "rtt_mean": 68.12
+    },
+    "L": {
+     "dst": "10.0.0.23",
+     "port": 7003,
+     "sent": 40,
+     "received": 40,
+     "lost": 0,
+     "rtt_min": 60.2,
+     "rtt_median": 60.967,
+     "rtt_max": 62.093,
+     "rtt_mean": 61.03
+    }
+   },
+   "probes_after": {
+    "M": {
+     "dst": "10.0.0.23",
+     "port": 7001,
+     "sent": 20,
+     "received": 20,
+     "lost": 0,
+     "rtt_min": 20.766,
+     "rtt_median": 21.776,
+     "rtt_max": 23.88,
+     "rtt_mean": 21.804
+    },
+    "I": {
+     "dst": "10.0.0.23",
+     "port": 7002,
+     "sent": 20,
+     "received": 20,
+     "lost": 0,
+     "rtt_min": 40.789,
+     "rtt_median": 41.375,
+     "rtt_max": 42.61,
+     "rtt_mean": 41.497
+    },
+    "L": {
+     "dst": "10.0.0.23",
+     "port": 7003,
+     "sent": 20,
+     "received": 20,
+     "lost": 0,
+     "rtt_min": 60.644,
+     "rtt_median": 61.362,
+     "rtt_max": 61.91,
+     "rtt_mean": 61.395
+    }
+   },
+   "cross_rule_pkts": 24288
+  },
+  "noise": {
+   "packet_in": {
+    "total": 0,
+    "by_ethertype": {},
+    "by_switch": {}
+   },
+   "ipv6_drop_pkts": {
+    "sA": 50,
+    "sB": 63,
+    "uMa": 19,
+    "uMb": 24,
+    "uIa": 24,
+    "uIb": 28,
+    "uLa": 17,
+    "uLb": 23
+   },
+   "ipv4_mdns_drop_pkts": {
+    "sA": 0,
+    "sB": 0,
+    "uMa": 0,
+    "uMb": 0,
+    "uIa": 0,
+    "uIb": 0,
+    "uLa": 0,
+    "uLb": 0
+   },
+   "table_miss_pkts": {
+    "sA": 0,
+    "sB": 0,
+    "uMa": 0,
+    "uMb": 0,
+    "uIa": 0,
+    "uIb": 0,
+    "uLa": 0,
+    "uLb": 0
+   }
+  }
+ },
+ "final": {
+  "bridges after stop": "(none)",
+  "topology interfaces after stop": "(none)",
+  "leftover processes": "3356 bash --norc --noediting -is mininet:c0"
+ }
+}

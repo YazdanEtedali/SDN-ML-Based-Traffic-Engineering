@@ -1,0 +1,151 @@
+{
+ "run_dir": "S0-vM-bI-c2-r5-s1__a1",
+ "files": [
+  {
+   "file": "collector.log",
+   "bytes": 400,
+   "sha256": "9830fbad28e47e3de443e277fd12bc0767dbdf7c4bfe0852aae5f63239d3dcd8"
+  },
+  {
+   "file": "collector_status.json",
+   "bytes": 216,
+   "sha256": "e964fa2a7b500e2443e6b78ba606685d8158f0048061d761acd429d1aee242ec"
+  },
+  {
+   "file": "controller/policy_state.json",
+   "bytes": 95,
+   "sha256": "ce483a64546318eb28bde3acf8a2220a79d0a79289360218cf5365fe447c06c3"
+  },
+  {
+   "file": "controller/ryu.log",
+   "bytes": 11702,
+   "sha256": "ce2fabe908a948a5c50c7b1e1fe1d812490526abfcab19d5b626d6b37bffeb7b"
+  },
+  {
+   "file": "gt_app/bulk_rx.jsonl",
+   "bytes": 8922,
+   "sha256": "02498fc4e8b051a58897698816004e9e0e39ffd99122862856625896bf96e797"
+  },
+  {
+   "file": "gt_app/bulk_rx.jsonl.meta.json",
+   "bytes": 214,
+   "sha256": "be28555022350fd9ae2cdf66fe84f4c2741caf062d31c7212c0ede1152561222"
+  },
+  {
+   "file": "gt_app/bulk_sink.out",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "file": "gt_app/bulk_source.json",
+   "bytes": 217,
+   "sha256": "f50eb9f1ef96c6a898d245d4d84f57b85e1d702449030d846688ea71ccbccf77"
+  },
+  {
+   "file": "gt_app/bulk_source.out",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "file": "gt_app/voip_A.log.gz",
+   "bytes": 24738,
+   "sha256": "ad64b40208cfd016e3e79014ac983c762b73f4d05529e8cef6ca1fb4d40b9d64"
+  },
+  {
+   "file": "gt_app/voip_A.out",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "file": "gt_app/voip_B.log.gz",
+   "bytes": 24737,
+   "sha256": "d54ed8d8603779c482f0046320b93d24536e58c0cb53192d15fcabd7215bca9c"
+  },
+  {
+   "file": "gt_app/voip_B.out",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "file": "gt_app/voip_packets.jsonl.gz",
+   "bytes": 30763,
+   "sha256": "90fb15962cb57874583392aa036c373279e752ada2c5626bc21a8958d93a0c8d"
+  },
+  {
+   "file": "gt_app/voip_summary.json",
+   "bytes": 1332,
+   "sha256": "305a87d0be20a61c95d1ec39207e84a2aa960f61797b2e9a15b85b190df77663"
+  },
+  {
+   "file": "gt_scenario/actions.jsonl",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "file": "gt_scenario/schedule.json",
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+   "file": "meta.jsonl",
+   "bytes": 390,
+   "sha256": "fcf3f4fd75bec77e3ee35b43935edb87a5ab2598713fdfc1d57e45e30763c15a"
+  },
+  {
+   "file": "normalized/ground_truth.jsonl",
+   "bytes": 1326730,
+   "sha256": "5095a0ca90b4829a0444ab5577d3022f82bb1a485bfff928adb95c528696d5e5"
+  },
+  {
+   "file": "normalized/telemetry.jsonl",
+   "bytes": 1060751,
+   "sha256": "a18b40714b5b24c4ef32862fe5139c59c191313a8c956fcadfa4f4abe2bb8a08"
+  },
+  {
+   "file": "raw/agent.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "file": "raw/probe_packets.csv.gz",
+   "bytes": 23017,
+   "sha256": "c6be716cb9f4bbf0cdae9cd7081360d483f31633ff7f2a00e2c9cb322bedd9ca"
+  },
+  {
+   "file": "raw/probe_windows.jsonl",
+   "bytes": 38971,
+   "sha256": "f821802cb3b753a888df6d31f0ef99aaa3adf808ce4fb3096231bc4950e786cd"
+  },
+  {
+   "file": "raw/reflector.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "file": "raw/ryu_events.jsonl",
+   "bytes": 5365,
+   "sha256": "0ecba2da4ac8a2b35ba4023697ab3becd5eeac8daaa8d1e8c5bca8712cca2b92"
+  },
+  {
+   "file": "raw/ryu_stats.jsonl",
+   "bytes": 535368,
+   "sha256": "f3486959189227ef263e666840ce12d8b2b2b8cb2421ad159044ce28bd3f9c25"
+  },
+  {
+   "file": "run_config.json",
+   "bytes": 3678,
+   "sha256": "1e373ac619321f4a4e1827bc950d7ee6049ad1033cc85663791092a7cad53e79"
+  },
+  {
+   "file": "state.json",
+   "bytes": 28827,
+   "sha256": "318c0b791a177e448e17e5e6364a63a7fdfc7d1e893bcd41ea73bfde53ecf9fd"
+  },
+  {
+   "file": "storage_monitor.log",
+   "bytes": 2647,
+   "sha256": "48cc1596756ea47e7752afdc01aafc4b0d6c839c9cec0b16d4a56d78972bc003"
+  }
+ ],
+ "total_bytes": 3129082
+}

@@ -1,0 +1,120 @@
+{
+ "timestamp": "20261115_092244",
+ "kernel": "5.15.0-139-generic",
+ "mininet": "2.3.0.dev6",
+ "ovs": "ovs-vsctl (Open vSwitch) 2.13.8",
+ "iperf3": "iperf 3.7 (cJSON 1.5.2)",
+ "sysctl": {
+  "net.ipv4.tcp_limit_output_bytes": "1048576",
+  "net.core.wmem_default": "212992",
+  "net.core.wmem_max": "212992",
+  "net.ipv4.tcp_wmem": "4096\t16384\t4194304",
+  "net.ipv4.tcp_congestion_control": "cubic",
+  "net.core.default_qdisc": "fq_codel"
+ },
+ "nominal_profile": {
+  "M": {
+   "AB": {
+    "rate_mbit": 10.0,
+    "buffer_bytes": 25000,
+    "delay_ms": 10.0
+   },
+   "BA": {
+    "rate_mbit": 10.0,
+    "buffer_bytes": 25000,
+    "delay_ms": 10.0
+   }
+  },
+  "I": {
+   "AB": {
+    "rate_mbit": 20.0,
+    "buffer_bytes": 250000,
+    "delay_ms": 20.0
+   },
+   "BA": {
+    "rate_mbit": 20.0,
+    "buffer_bytes": 250000,
+    "delay_ms": 20.0
+   }
+  },
+  "L": {
+   "AB": {
+    "rate_mbit": 10.0,
+    "buffer_bytes": 250000,
+    "delay_ms": 30.0
+   },
+   "BA": {
+    "rate_mbit": 5.0,
+    "buffer_bytes": 125000,
+    "delay_ms": 30.0
+   }
+  }
+ },
+ "load_s": 6,
+ "omit_s": 1,
+ "probe_interval_s": 0.02,
+ "sample_s": 0.1,
+ "cross_levels_mbit": [
+  0,
+  5,
+  10,
+  15,
+  20,
+  25
+ ],
+ "sweep_factors": [
+  0.5,
+  0.9,
+  1.2
+ ],
+ "tc_P2": [
+  "tc qdisc add dev uMa-eth2 root handle 1: htb default 10",
+  "tc class add dev uMa-eth2 parent 1: classid 1:10 htb rate 10mbit ceil 10mbit quantum 1514 burst 15k cburst 15k",
+  "tc qdisc add dev uMa-eth2 parent 1:10 handle 10: bfifo limit 25000",
+  "tc qdisc add dev sA-eth11 root handle 1: netem delay 10ms  limit 1000",
+  "tc qdisc add dev uMb-eth2 root handle 1: htb default 10",
+  "tc class add dev uMb-eth2 parent 1: classid 1:10 htb rate 10mbit ceil 10mbit quantum 1514 burst 15k cburst 15k",
+  "tc qdisc add dev uMb-eth2 parent 1:10 handle 10: bfifo limit 25000",
+  "tc qdisc add dev sB-eth11 root handle 1: netem delay 10ms  limit 1000",
+  "tc qdisc add dev uIa-eth2 root handle 1: htb default 10",
+  "tc class add dev uIa-eth2 parent 1: classid 1:10 htb rate 20mbit ceil 20mbit quantum 1514 burst 15k cburst 15k",
+  "tc qdisc add dev uIa-eth2 parent 1:10 handle 10: bfifo limit 250000",
+  "tc qdisc add dev sA-eth12 root handle 1: netem delay 20ms  limit 1000",
+  "tc qdisc add dev uIb-eth2 root handle 1: htb default 10",
+  "tc class add dev uIb-eth2 parent 1: classid 1:10 htb rate 20mbit ceil 20mbit quantum 1514 burst 15k cburst 15k",
+  "tc qdisc add dev uIb-eth2 parent 1:10 handle 10: bfifo limit 250000",
+  "tc qdisc add dev sB-eth12 root handle 1: netem delay 20ms  limit 1000",
+  "tc qdisc add dev uLa-eth2 root handle 1: htb default 10",
+  "tc class add dev uLa-eth2 parent 1: classid 1:10 htb rate 10mbit ceil 10mbit quantum 1514 burst 15k cburst 15k",
+  "tc qdisc add dev uLa-eth2 parent 1:10 handle 10: bfifo limit 250000",
+  "tc qdisc add dev sA-eth13 root handle 1: netem delay 30ms  limit 1000",
+  "tc qdisc add dev uLb-eth2 root handle 1: htb default 10",
+  "tc class add dev uLb-eth2 parent 1: classid 1:10 htb rate 5mbit ceil 5mbit quantum 1514 burst 15k cburst 15k",
+  "tc qdisc add dev uLb-eth2 parent 1:10 handle 10: bfifo limit 125000",
+  "tc qdisc add dev sB-eth13 root handle 1: netem delay 30ms  limit 1000",
+  {
+   "xIa-eth0": "qdisc netem 8001: root refcnt 129 limit 1000 delay 1.0ms",
+   "xIb-eth0": "qdisc netem 8002: root refcnt 129 limit 1000 delay 1.0ms"
+  },
+  {
+   "sA-eth11": "qdisc netem 1: root refcnt 129 limit 1000 delay 10.0ms",
+   "sA-eth12": "qdisc netem 1: root refcnt 129 limit 1000 delay 20.0ms",
+   "sA-eth13": "qdisc netem 1: root refcnt 129 limit 1000 delay 30.0ms",
+   "sB-eth11": "qdisc netem 1: root refcnt 129 limit 1000 delay 10.0ms",
+   "sB-eth12": "qdisc netem 1: root refcnt 129 limit 1000 delay 20.0ms",
+   "sB-eth13": "qdisc netem 1: root refcnt 129 limit 1000 delay 30.0ms",
+   "uIa-eth2": "qdisc htb 1: root refcnt 129 r2q 10 default 0x10 direct_packets_stat 0 direct_qlen 1000\nqdisc bfifo 10: parent 1:10 limit 250000b",
+   "uIb-eth2": "qdisc htb 1: root refcnt 129 r2q 10 default 0x10 direct_packets_stat 0 direct_qlen 1000\nqdisc bfifo 10: parent 1:10 limit 250000b",
+   "uLa-eth2": "qdisc htb 1: root refcnt 129 r2q 10 default 0x10 direct_packets_stat 0 direct_qlen 1000\nqdisc bfifo 10: parent 1:10 limit 250000b",
+   "uLb-eth2": "qdisc htb 1: root refcnt 129 r2q 10 default 0x10 direct_packets_stat 0 direct_qlen 1000\nqdisc bfifo 10: parent 1:10 limit 125000b",
+   "uMa-eth2": "qdisc htb 1: root refcnt 129 r2q 10 default 0x10 direct_packets_stat 0 direct_qlen 1000\nqdisc bfifo 10: parent 1:10 limit 25000b",
+   "uMb-eth2": "qdisc htb 1: root refcnt 129 r2q 10 default 0x10 direct_packets_stat 0 direct_qlen 1000\nqdisc bfifo 10: parent 1:10 limit 25000b"
+  }
+ ],
+ "status": "complete",
+ "cases": 57,
+ "cleanup": {
+  "bridges": "(none)",
+  "processes": "(none)"
+ }
+}

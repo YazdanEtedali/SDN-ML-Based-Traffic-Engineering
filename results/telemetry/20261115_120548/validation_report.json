@@ -1,0 +1,569 @@
+{
+ "marks": {
+  "start": {
+   "t": 1794731773.9601378
+  },
+  "T1_idle_start": {
+   "t": 1794731773.960235
+  },
+  "T1_idle_end": {
+   "t": 1794731795.9834206
+  },
+  "T2_M": {
+   "t": 1794731808.375254
+  },
+  "T2_I": {
+   "t": 1794731821.4499888
+  },
+  "T2_L": {
+   "t": 1794731834.71111
+  },
+  "T3_impair_start": {
+   "t": 1794731837.2358341
+  },
+  "T3_impair_end": {
+   "t": 1794731845.2549536
+  },
+  "T4_loss_start": {
+   "t": 1794731849.2568464
+  },
+  "T4_loss_end": {
+   "t": 1794731861.2848797
+  },
+  "T5_blackhole_start": {
+   "t": 1794731865.2894824
+  },
+  "T5_blackhole_end": {
+   "t": 1794731867.8079882
+  },
+  "T6_start": {
+   "t": 1794731872.8132334
+  },
+  "T6_end": {
+   "t": 1794731880.3878033
+  },
+  "T7_disconnect": {
+   "t": 1794731883.3915799
+  },
+  "T7_reconnect": {
+   "t": 1794731888.4237478
+  },
+  "T8_pause": {
+   "t": 1794731894.512746
+  },
+  "T8_resume": {
+   "t": 1794731899.5194144
+  },
+  "T9_kill": {
+   "t": 1794731903.5239513
+  },
+  "T9_restart": {
+   "t": 1794731908.5339081
+  },
+  "T10_on_idle": {
+   "t": 1794731929.145441,
+   "busy": 1.33,
+   "goodput": null
+  },
+  "T10_on_loaded": {
+   "t": 1794731944.7744188,
+   "busy": 4.69,
+   "goodput": 9.26730385030991
+  },
+  "T10_off_idle": {
+   "t": 1794731960.0106335,
+   "busy": 0.17,
+   "goodput": null
+  },
+  "T10_off_loaded": {
+   "t": 1794731975.599508,
+   "busy": 2.44,
+   "goodput": 9.252268844509095
+  },
+  "end": {
+   "t": 1794731975.6005125
+  }
+ },
+ "extra": {
+  "T2": {
+   "M": {
+    "ws": 1794731801.0082505,
+    "we": 1794731806.0133486,
+    "sysfs_rx_bps": 5151339.586518358
+   },
+   "I": {
+    "ws": 1794731813.9077811,
+    "we": 1794731818.912168,
+    "sysfs_rx_bps": 5149766.495960728
+   },
+   "L": {
+    "ws": 1794731826.9840982,
+    "we": 1794731831.9888384,
+    "sysfs_rx_bps": 5151707.935460432
+   }
+  },
+  "T7_ping": {
+   "tx": 120,
+   "rx": 120
+  },
+  "T10": {
+   "on_idle": {
+    "t0": 1794731916.0680997,
+    "t1": 1794731929.1454308,
+    "vm_cpu_busy_pct": 1.33,
+    "vm_cpu_steal_pct": 0.0,
+    "bulk_goodput_mbit": null,
+    "policy_changes": [
+     {
+      "duration_ms": 517.768,
+      "barrier_egress_ms": 0.637,
+      "barrier_switchover_ms": 0.527
+     },
+     {
+      "duration_ms": 518.929,
+      "barrier_egress_ms": 1.663,
+      "barrier_switchover_ms": 0.583
+     }
+    ],
+    "rest_latency_ms_median": 1.1129379272460938
+   },
+   "on_loaded": {
+    "t0": 1794731929.1456578,
+    "t1": 1794731944.7743938,
+    "vm_cpu_busy_pct": 4.69,
+    "vm_cpu_steal_pct": 0.0,
+    "bulk_goodput_mbit": 9.26730385030991,
+    "policy_changes": [
+     {
+      "duration_ms": 522.638,
+      "barrier_egress_ms": 0.746,
+      "barrier_switchover_ms": 0.639
+     },
+     {
+      "duration_ms": 520.562,
+      "barrier_egress_ms": 0.973,
+      "barrier_switchover_ms": 0.937
+     }
+    ],
+    "rest_latency_ms_median": 1.2965202331542969
+   },
+   "off_idle": {
+    "t0": 1794731946.9287431,
+    "t1": 1794731960.0106115,
+    "vm_cpu_busy_pct": 0.17,
+    "vm_cpu_steal_pct": 0.0,
+    "bulk_goodput_mbit": null,
+    "policy_changes": [
+     {
+      "duration_ms": 519.35,
+      "barrier_egress_ms": 1.085,
+      "barrier_switchover_ms": 0.68
+     },
+     {
+      "duration_ms": 522.3,
+      "barrier_egress_ms": 1.228,
+      "barrier_switchover_ms": 0.63
+     }
+    ],
+    "rest_latency_ms_median": 0.8802413940429688
+   },
+   "off_loaded": {
+    "t0": 1794731960.0108151,
+    "t1": 1794731975.5994978,
+    "vm_cpu_busy_pct": 2.44,
+    "vm_cpu_steal_pct": 0.0,
+    "bulk_goodput_mbit": 9.252268844509095,
+    "policy_changes": [
+     {
+      "duration_ms": 515.378,
+      "barrier_egress_ms": 0.696,
+      "barrier_switchover_ms": 0.585
+     },
+     {
+      "duration_ms": 523.913,
+      "barrier_egress_ms": 0.645,
+      "barrier_switchover_ms": 0.539
+     }
+    ],
+    "rest_latency_ms_median": 0.9195804595947266
+   }
+  },
+  "cleanup": {
+   "bridges": "(none)",
+   "processes": "(none)"
+  },
+  "T10_components": {
+   "on_idle": {
+    "ryu": {
+     "cpu_pct_median": 1.0,
+     "cpu_pct_max": 2.99,
+     "rss_mb": 53.2,
+     "n": 13
+    },
+    "collector": {
+     "cpu_pct_median": 1.0,
+     "cpu_pct_max": 3.0,
+     "rss_mb": 18.3,
+     "n": 13
+    },
+    "probe_agent": {
+     "cpu_pct_median": 2.99,
+     "cpu_pct_max": 3.0,
+     "rss_mb": 13.8,
+     "n": 13
+    },
+    "probe_reflector": {
+     "cpu_pct_median": 1.0,
+     "cpu_pct_max": 1.99,
+     "rss_mb": 12.4,
+     "n": 13
+    }
+   },
+   "on_loaded": {
+    "ryu": {
+     "cpu_pct_median": 1.0,
+     "cpu_pct_max": 4.0,
+     "rss_mb": 53.2,
+     "n": 16
+    },
+    "collector": {
+     "cpu_pct_median": 2.0,
+     "cpu_pct_max": 2.99,
+     "rss_mb": 18.3,
+     "n": 16
+    },
+    "probe_agent": {
+     "cpu_pct_median": 2.0,
+     "cpu_pct_max": 3.0,
+     "rss_mb": 14.1,
+     "n": 16
+    },
+    "probe_reflector": {
+     "cpu_pct_median": 1.0,
+     "cpu_pct_max": 1.0,
+     "rss_mb": 12.4,
+     "n": 16
+    }
+   }
+  }
+ },
+ "checks": [
+  {
+   "test": "T1",
+   "check": "probe windows M: one per second, valid, RTT ~20 ms, no loss",
+   "status": "PASS",
+   "detail": "18 windows in 19 s, median RTT 21.57 ms, lost 0"
+  },
+  {
+   "test": "T1",
+   "check": "probe windows I: one per second, valid, RTT ~40 ms, no loss",
+   "status": "PASS",
+   "detail": "18 windows in 19 s, median RTT 41.66 ms, lost 0"
+  },
+  {
+   "test": "T1",
+   "check": "probe windows L: one per second, valid, RTT ~60 ms, no loss",
+   "status": "PASS",
+   "detail": "18 windows in 19 s, median RTT 61.55 ms, lost 0"
+  },
+  {
+   "test": "T1",
+   "check": "OF flow stats every interval: sA",
+   "status": "PASS",
+   "detail": "19 samples in 19 s"
+  },
+  {
+   "test": "T1",
+   "check": "OF flow stats every interval: sB",
+   "status": "PASS",
+   "detail": "19 samples in 19 s"
+  },
+  {
+   "test": "T1",
+   "check": "OF flow stats every interval: uMa",
+   "status": "PASS",
+   "detail": "19 samples in 19 s"
+  },
+  {
+   "test": "T1",
+   "check": "OF flow stats every interval: uMb",
+   "status": "PASS",
+   "detail": "19 samples in 19 s"
+  },
+  {
+   "test": "T1",
+   "check": "OF flow stats every interval: uIa",
+   "status": "PASS",
+   "detail": "19 samples in 19 s"
+  },
+  {
+   "test": "T1",
+   "check": "OF flow stats every interval: uIb",
+   "status": "PASS",
+   "detail": "19 samples in 19 s"
+  },
+  {
+   "test": "T1",
+   "check": "OF flow stats every interval: uLa",
+   "status": "PASS",
+   "detail": "19 samples in 19 s"
+  },
+  {
+   "test": "T1",
+   "check": "OF flow stats every interval: uLb",
+   "status": "PASS",
+   "detail": "19 samples in 19 s"
+  },
+  {
+   "test": "T1",
+   "check": "no missing records during idle",
+   "status": "PASS",
+   "detail": "0 missing"
+  },
+  {
+   "test": "T2",
+   "check": "flow-counter rate vs sysfs ground truth (bulk via M)",
+   "status": "PASS",
+   "detail": "telemetry 5.157 Mbit/s over 5.0 s, sysfs 5.151 Mbit/s, error 0.11%"
+  },
+  {
+   "test": "T2",
+   "check": "port-counter rate vs sysfs (sA port 2, bulk via M)",
+   "status": "PASS",
+   "detail": "telemetry 5.150, sysfs 5.151 Mbit/s, error 0.02%"
+  },
+  {
+   "test": "T2",
+   "check": "flow-counter rate vs sysfs ground truth (bulk via I)",
+   "status": "PASS",
+   "detail": "telemetry 5.149 Mbit/s over 5.0 s, sysfs 5.150 Mbit/s, error 0.02%"
+  },
+  {
+   "test": "T2",
+   "check": "port-counter rate vs sysfs (sA port 2, bulk via I)",
+   "status": "PASS",
+   "detail": "telemetry 5.152, sysfs 5.150 Mbit/s, error 0.05%"
+  },
+  {
+   "test": "T2",
+   "check": "flow-counter rate vs sysfs ground truth (bulk via L)",
+   "status": "PASS",
+   "detail": "telemetry 5.155 Mbit/s over 5.0 s, sysfs 5.152 Mbit/s, error 0.05%"
+  },
+  {
+   "test": "T2",
+   "check": "port-counter rate vs sysfs (sA port 2, bulk via L)",
+   "status": "PASS",
+   "detail": "telemetry 5.150, sysfs 5.152 Mbit/s, error 0.03%"
+  },
+  {
+   "test": "T3",
+   "check": "+30 ms on I A->B: M RTT ~20 ms",
+   "status": "PASS",
+   "detail": "median of 7 windows 21.93 ms"
+  },
+  {
+   "test": "T3",
+   "check": "+30 ms on I A->B: I RTT ~70 ms",
+   "status": "PASS",
+   "detail": "median of 7 windows 71.28 ms"
+  },
+  {
+   "test": "T3",
+   "check": "+30 ms on I A->B: L RTT ~60 ms",
+   "status": "PASS",
+   "detail": "median of 7 windows 61.69 ms"
+  },
+  {
+   "test": "T3",
+   "check": "detection latency (impairment start -> record available)",
+   "status": "PASS",
+   "detail": "2.77 s (window 1 s + timeout 2 s + collection)"
+  },
+  {
+   "test": "T4",
+   "check": "forward loss attributed to forward direction (10% on I A->B)",
+   "status": "PASS",
+   "detail": "lost_fwd 27/220 = 12.3% (99% band 4.8-15.2%)"
+  },
+  {
+   "test": "T4",
+   "check": "no loss attributed to reverse direction",
+   "status": "PASS",
+   "detail": "lost_rev 0, unknown 0"
+  },
+  {
+   "test": "T4",
+   "check": "M and L unaffected",
+   "status": "PASS",
+   "detail": "lost 0"
+  },
+  {
+   "test": "T5",
+   "check": "windows without replies are invalid with null RTT (never zero)",
+   "status": "PASS",
+   "detail": "1 windows with n_rtt=0: [(20, 20, 0, False)]"
+  },
+  {
+   "test": "T5",
+   "check": "lost probes attributed to the reverse direction",
+   "status": "PASS",
+   "detail": "see above (sent, lost_rev, lost_fwd, valid)"
+  },
+  {
+   "test": "T6",
+   "check": "flow_removed events with final counters for migrated/cleared class rules",
+   "status": "PASS",
+   "detail": "12 flow_removed events; 12 normalized removed records; final bulk-M packets [21, 21, 21, 21]"
+  },
+  {
+   "test": "T6",
+   "check": "expired identities recorded",
+   "status": "PASS",
+   "detail": "12 expired records"
+  },
+  {
+   "test": "T6",
+   "check": "no negative counter deltas anywhere in the run",
+   "status": "PASS",
+   "detail": "0 negative deltas"
+  },
+  {
+   "test": "T7",
+   "check": "disconnect and reconnect events for sB",
+   "status": "PASS",
+   "detail": "['switch_disconnected', 'switch_connected', 'reconcile_result']"
+  },
+  {
+   "test": "T7",
+   "check": "sB samples marked missing (switch_disconnected / no_stats_reply), not zero",
+   "status": "PASS",
+   "detail": "6 missing records: ['switch_disconnected', 'switch_disconnected', 'switch_disconnected', 'switch_disconnected', 'switch_disconnected', 'no_stats_reply']"
+  },
+  {
+   "test": "T7",
+   "check": "class rules on sB survive a lost controller connection (no expiry)",
+   "status": "PASS",
+   "detail": "0 sB identities expired"
+  },
+  {
+   "test": "T7",
+   "check": "reconnect reconciled without re-installing rules (no counter resets)",
+   "status": "PASS",
+   "detail": "0 counter_reset records; reconcile [(True, 0, 0)]"
+  },
+  {
+   "test": "T7",
+   "check": "forwarding continued during controller disconnect",
+   "status": "PASS",
+   "detail": "{'tx': 120, 'rx': 120}"
+  },
+  {
+   "test": "T8/T9",
+   "check": "Ryu stats sequence contiguous, no duplicates (pause + restart)",
+   "status": "PASS",
+   "detail": "seqs 1..2824, duplicates 0, gaps []"
+  },
+  {
+   "test": "T8/T9",
+   "check": "probe windows contiguous across pause/restart (M)",
+   "status": "PASS",
+   "detail": "172 windows, holes [], missing records 0"
+  },
+  {
+   "test": "T8/T9",
+   "check": "probe windows contiguous across pause/restart (I)",
+   "status": "PASS",
+   "detail": "172 windows, holes [], missing records 0"
+  },
+  {
+   "test": "T8/T9",
+   "check": "probe windows contiguous across pause/restart (L)",
+   "status": "PASS",
+   "detail": "172 windows, holes [], missing records 0"
+  },
+  {
+   "test": "T8",
+   "check": "records from the paused period keep measurement timestamps",
+   "status": "PASS",
+   "detail": "78 records with t_end inside pause; processing lag 1.5-3.5 s"
+  },
+  {
+   "test": "T9",
+   "check": "collector restart recorded and resumed from checkpoint",
+   "status": "PASS",
+   "detail": "2 meta entries, last restart=True"
+  },
+  {
+   "test": "T9",
+   "check": "first counter deltas after restart use the persisted state (no first_sample)",
+   "status": "PASS",
+   "detail": "13 identities, reasons ['None'], gap-flagged 0"
+  },
+  {
+   "test": "ALL",
+   "check": "missing records carry no numeric placeholders",
+   "status": "PASS",
+   "detail": "0 offending"
+  },
+  {
+   "test": "ALL",
+   "check": "feature file contains no ground-truth tier",
+   "status": "PASS",
+   "detail": "tiers in telemetry.jsonl: ['C', 'E', 'O', 'P']"
+  },
+  {
+   "test": "ALL",
+   "check": "ground-truth file contains only tier G",
+   "status": "PASS",
+   "detail": "11896 records"
+  },
+  {
+   "test": "T10",
+   "check": "bulk goodput unaffected by telemetry (loaded: on vs off)",
+   "status": "PASS",
+   "detail": "on 9.267, off 9.252 Mbit/s"
+  },
+  {
+   "test": "T10",
+   "check": "Ryu event loop not blocked (policy change & barrier latency, telemetry on vs off)",
+   "status": "PASS",
+   "detail": "policy change ms on [517.768, 518.929, 522.638, 520.562] off [519.35, 522.3, 515.378, 523.913]; switchover barrier ms on [0.527, 0.583, 0.639, 0.937]"
+  },
+  {
+   "test": "T10",
+   "check": "overhead measured (VM CPU busy %, component CPU/RSS)",
+   "status": "PASS",
+   "detail": "VM busy on/off idle 1.33/0.17 %, loaded 4.69/2.44 %; components {'on_idle': {'ryu': {'cpu_pct_median': 1.0, 'cpu_pct_max': 2.99, 'rss_mb': 53.2, 'n': 13}, 'collector': {'cpu_pct_median': 1.0, 'cpu_pct_max': 3.0, 'rss_mb': 18.3, 'n': 13}, 'probe_agent': {'cpu_pct_median': 2.99, 'cpu_pct_max': 3.0, 'rss_mb': 13.8, 'n': 13}, 'probe_reflector': {'cpu_pct_median': 1.0, 'cpu_pct_max': 1.99, 'rss_mb': 12.4, 'n': 13}}, 'on_loaded': {'ryu': {'cpu_pct_median': 1.0, 'cpu_pct_max': 4.0, 'rss_mb': 53.2, 'n': 16}, 'collector': {'cpu_pct_median': 2.0, 'cpu_pct_max': 2.99, 'rss_mb': 18.3, 'n': 16}, 'probe_agent': {'cpu_pct_median': 2.0, 'cpu_pct_max': 3.0, 'rss_mb': 14.1, 'n': 16}, 'probe_reflector': {'cpu_pct_median': 1.0, 'cpu_pct_max': 1.0, 'rss_mb': 12.4, 'n': 16}}}"
+  },
+  {
+   "test": "ALL",
+   "check": "cleanup",
+   "status": "PASS",
+   "detail": {
+    "bridges": "(none)",
+    "processes": "(none)"
+   }
+  }
+ ],
+ "counts": {
+  "telemetry_records": 9175,
+  "ground_truth_records": 11896,
+  "raw_stats": 2824,
+  "events": 101
+ },
+ "file_sizes": {
+  "collector.log": 0,
+  "state.json": 30384,
+  "meta.jsonl": 701,
+  "normalized/telemetry.jsonl": 7167833,
+  "normalized/ground_truth.jsonl": 8878838,
+  "raw/probe_packets.csv.gz": 193251,
+  "raw/ryu_stats.jsonl": 3598185,
+  "raw/agent.log": 0,
+  "raw/reflector.log": 0,
+  "raw/probe_windows.jsonl": 311359,
+  "raw/ryu_events.jsonl": 28884
+ },
+ "duration_s": 201.64037466049194
+}

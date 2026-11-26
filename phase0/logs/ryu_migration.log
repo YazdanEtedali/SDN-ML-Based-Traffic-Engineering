@@ -1,0 +1,100 @@
+loading app /home/yazdan/Downloads/mpls/phase0/path_migration_app.py
+loading app ryu.controller.ofp_handler
+creating context wsgi
+instantiating app /home/yazdan/Downloads/mpls/phase0/path_migration_app.py of Phase0PathMigration
+instantiating app ryu.controller.ofp_handler of OFPHandler
+(6722) wsgi starting up on http://127.0.0.1:8080
+(6722) accepted ('127.0.0.1', 47854)
+127.0.0.1 - - [14/Nov/2026 01:44:00] "GET /phase0/state HTTP/1.1" 200 197 0.000771
+(6722) accepted ('127.0.0.1', 47866)
+127.0.0.1 - - [14/Nov/2026 01:44:00] "GET /phase0/state HTTP/1.1" 200 216 0.000356
+SWITCH FEATURES     dpid=1 OF version=0x04
+SWITCH CONNECTED    dpid=1
+SWITCH FEATURES     dpid=2 OF version=0x04
+SWITCH CONNECTED    dpid=2
+(6722) accepted ('127.0.0.1', 49226)
+127.0.0.1 - - [14/Nov/2026 01:44:09] "GET /phase0/state HTTP/1.1" 200 221 0.000294
+(6722) accepted ('127.0.0.1', 49238)
+CLEANUP deleted cookies ['0xb011', '0xb012', '0xb021', '0xb022'] (barrier 0.905 ms)
+127.0.0.1 - - [14/Nov/2026 01:44:09] "POST /phase0/cleanup HTTP/1.1" 200 221 0.001840
+(6722) accepted ('127.0.0.1', 49240)
+SETUP all flows on path 1 (barrier 0.906/0.828 ms)
+127.0.0.1 - - [14/Nov/2026 01:44:09] "POST /phase0/setup HTTP/1.1" 200 231 0.004202
+(6722) accepted ('127.0.0.1', 47870)
+MIGRATE flow 1 path 1 -> 2 (mbb) in 504.0 ms, barriers_ok=True
+127.0.0.1 - - [14/Nov/2026 01:44:14] "POST /phase0/migrate/1 HTTP/1.1" 200 581 0.504592
+(6722) accepted ('127.0.0.1', 47872)
+MIGRATE flow 1 path 2 -> 1 (mbb) in 505.6 ms, barriers_ok=True
+127.0.0.1 - - [14/Nov/2026 01:44:18] "POST /phase0/migrate/1 HTTP/1.1" 200 581 0.506094
+(6722) accepted ('127.0.0.1', 37540)
+MIGRATE flow 1 path 1 -> 2 (bbm) in 104.3 ms, barriers_ok=True
+127.0.0.1 - - [14/Nov/2026 01:44:21] "POST /phase0/migrate/1 HTTP/1.1" 200 508 0.104783
+(6722) accepted ('127.0.0.1', 37556)
+CLEANUP deleted cookies ['0xb011', '0xb012', '0xb021', '0xb022'] (barrier 0.669 ms)
+127.0.0.1 - - [14/Nov/2026 01:44:27] "POST /phase0/cleanup HTTP/1.1" 200 221 0.001169
+(6722) accepted ('127.0.0.1', 37572)
+SETUP all flows on path 1 (barrier 2.121/0.764 ms)
+127.0.0.1 - - [14/Nov/2026 01:44:27] "POST /phase0/setup HTTP/1.1" 200 231 0.005254
+(6722) accepted ('127.0.0.1', 47970)
+MIGRATE flow 1 path 1 -> 2 (mbb) in 503.0 ms, barriers_ok=True
+127.0.0.1 - - [14/Nov/2026 01:44:32] "POST /phase0/migrate/1 HTTP/1.1" 200 577 0.503638
+(6722) accepted ('127.0.0.1', 47986)
+MIGRATE flow 1 path 2 -> 1 (mbb) in 504.9 ms, barriers_ok=True
+127.0.0.1 - - [14/Nov/2026 01:44:36] "POST /phase0/migrate/1 HTTP/1.1" 200 581 0.505685
+(6722) accepted ('127.0.0.1', 47996)
+MIGRATE flow 1 path 1 -> 2 (bbm) in 103.5 ms, barriers_ok=True
+127.0.0.1 - - [14/Nov/2026 01:44:39] "POST /phase0/migrate/1 HTTP/1.1" 200 507 0.104154
+(6722) accepted ('127.0.0.1', 53902)
+CLEANUP deleted cookies ['0xb011', '0xb012', '0xb021', '0xb022'] (barrier 2.504 ms)
+127.0.0.1 - - [14/Nov/2026 01:44:46] "POST /phase0/cleanup HTTP/1.1" 200 221 0.003194
+(6722) accepted ('127.0.0.1', 53910)
+127.0.0.1 - - [14/Nov/2026 01:44:46] "GET /phase0/state HTTP/1.1" 200 237 0.000241
+SWITCH DISCONNECTED dpid=1
+SWITCH DISCONNECTED dpid=2
+(6722) accepted ('127.0.0.1', 49730)
+127.0.0.1 - - [14/Nov/2026 01:46:17] "GET /phase0/state HTTP/1.1" 200 214 0.000323
+(6722) accepted ('127.0.0.1', 49734)
+127.0.0.1 - - [14/Nov/2026 01:46:17] "GET /phase0/state HTTP/1.1" 200 233 0.000261
+SWITCH FEATURES     dpid=1 OF version=0x04
+SWITCH CONNECTED    dpid=1
+SWITCH FEATURES     dpid=2 OF version=0x04
+SWITCH CONNECTED    dpid=2
+(6722) accepted ('127.0.0.1', 40626)
+127.0.0.1 - - [14/Nov/2026 01:46:26] "GET /phase0/state HTTP/1.1" 200 237 0.000232
+(6722) accepted ('127.0.0.1', 40628)
+CLEANUP deleted cookies ['0xb011', '0xb012', '0xb021', '0xb022'] (barrier 0.541 ms)
+127.0.0.1 - - [14/Nov/2026 01:46:27] "POST /phase0/cleanup HTTP/1.1" 200 221 0.001352
+(6722) accepted ('127.0.0.1', 40632)
+SETUP all flows on path 1 (barrier 1.764/0.652 ms)
+127.0.0.1 - - [14/Nov/2026 01:46:27] "POST /phase0/setup HTTP/1.1" 200 231 0.004864
+(6722) accepted ('127.0.0.1', 42772)
+MIGRATE flow 1 path 1 -> 2 (mbb) in 504.9 ms, barriers_ok=True
+127.0.0.1 - - [14/Nov/2026 01:46:32] "POST /phase0/migrate/1 HTTP/1.1" 200 580 0.505476
+(6722) accepted ('127.0.0.1', 42780)
+MIGRATE flow 1 path 2 -> 1 (mbb) in 504.7 ms, barriers_ok=True
+127.0.0.1 - - [14/Nov/2026 01:46:36] "POST /phase0/migrate/1 HTTP/1.1" 200 577 0.505360
+(6722) accepted ('127.0.0.1', 42782)
+MIGRATE flow 1 path 1 -> 2 (bbm) in 104.4 ms, barriers_ok=True
+127.0.0.1 - - [14/Nov/2026 01:46:40] "POST /phase0/migrate/1 HTTP/1.1" 200 508 0.105929
+(6722) accepted ('127.0.0.1', 46968)
+CLEANUP deleted cookies ['0xb011', '0xb012', '0xb021', '0xb022'] (barrier 1.913 ms)
+127.0.0.1 - - [14/Nov/2026 01:46:46] "POST /phase0/cleanup HTTP/1.1" 200 221 0.002869
+(6722) accepted ('127.0.0.1', 46982)
+SETUP all flows on path 1 (barrier 0.683/0.459 ms)
+127.0.0.1 - - [14/Nov/2026 01:46:46] "POST /phase0/setup HTTP/1.1" 200 231 0.002897
+(6722) accepted ('127.0.0.1', 53786)
+MIGRATE flow 1 path 1 -> 2 (mbb) in 504.3 ms, barriers_ok=True
+127.0.0.1 - - [14/Nov/2026 01:46:52] "POST /phase0/migrate/1 HTTP/1.1" 200 580 0.505165
+(6722) accepted ('127.0.0.1', 53796)
+MIGRATE flow 1 path 2 -> 1 (mbb) in 504.3 ms, barriers_ok=True
+127.0.0.1 - - [14/Nov/2026 01:46:56] "POST /phase0/migrate/1 HTTP/1.1" 200 576 0.505167
+(6722) accepted ('127.0.0.1', 53808)
+MIGRATE flow 1 path 1 -> 2 (bbm) in 104.3 ms, barriers_ok=True
+127.0.0.1 - - [14/Nov/2026 01:46:59] "POST /phase0/migrate/1 HTTP/1.1" 200 509 0.105383
+(6722) accepted ('127.0.0.1', 51374)
+CLEANUP deleted cookies ['0xb011', '0xb012', '0xb021', '0xb022'] (barrier 0.77 ms)
+127.0.0.1 - - [14/Nov/2026 01:47:05] "POST /phase0/cleanup HTTP/1.1" 200 220 0.001768
+(6722) accepted ('127.0.0.1', 51390)
+127.0.0.1 - - [14/Nov/2026 01:47:05] "GET /phase0/state HTTP/1.1" 200 237 0.000523
+SWITCH DISCONNECTED dpid=1
+SWITCH DISCONNECTED dpid=2

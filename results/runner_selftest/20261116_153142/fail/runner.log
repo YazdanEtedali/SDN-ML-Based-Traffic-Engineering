@@ -1,0 +1,19 @@
+15:35:13 plan pilot: 1 runs -> /home/yazdan/Downloads/mpls/results/runner_selftest/20261116_153142/fail
+15:35:13 === RUN S0-vM-bI-c2-r5-s1 attempt 1 -> /home/yazdan/Downloads/mpls/results/runner_selftest/20261116_153142/fail/S0-vM-bI-c2-r5-s1__a1
+15:35:13   [S0-vM-bI-c2-r5-s1__a1] start_ryu
+15:35:14   [S0-vM-bI-c2-r5-s1__a1] start_topology
+15:35:26   [S0-vM-bI-c2-r5-s1__a1] assign
+15:35:26   [S0-vM-bI-c2-r5-s1__a1] start_telemetry
+15:35:33   [S0-vM-bI-c2-r5-s1__a1] traffic
+15:35:48   [S0-vM-bI-c2-r5-s1__a1] teardown
+15:35:50 === S0-vM-bI-c2-r5-s1 FAILED: injected failure (test only); 11/20 checks ok; probe windows M (12 of 40 s); probe windows I (12 of 40 s); probe windows L (12 of 40 s); policy voip=M applied on both edges (14/14 records match); policy bulk=I applied on both edges (14/14 records match); voip AB sent >= 98% of 4000 (sent 1202); voip BA sent >= 98% of 4000 (sent 1202); bulk receiver samples cover the traffic period (121 samples, expected 400); bulk source ran the full period ({"event": "source_stop", "interrupted": true, "offered_mbit": 4.9936399276190375, "debt_dropped_bytes": 0}); run dir 3.08 MB; fs consumed 3.29 MB
+15:35:50 plan pilot: 1 runs -> /home/yazdan/Downloads/mpls/results/runner_selftest/20261116_153142/fail
+15:35:50 === RUN S0-vM-bI-c2-r5-s1 attempt 2 -> /home/yazdan/Downloads/mpls/results/runner_selftest/20261116_153142/fail/S0-vM-bI-c2-r5-s1__a2
+15:35:50   [S0-vM-bI-c2-r5-s1__a2] start_ryu
+15:35:51   [S0-vM-bI-c2-r5-s1__a2] start_topology
+15:36:02   [S0-vM-bI-c2-r5-s1__a2] assign
+15:36:02   [S0-vM-bI-c2-r5-s1__a2] start_telemetry
+15:36:08   [S0-vM-bI-c2-r5-s1__a2] traffic
+15:36:53   [S0-vM-bI-c2-r5-s1__a2] drain
+15:36:56   [S0-vM-bI-c2-r5-s1__a2] teardown
+15:36:59 === S0-vM-bI-c2-r5-s1 VALIDATED: no error; 20/20 checks ok; ; run dir 7.10 MB; fs consumed 7.31 MB

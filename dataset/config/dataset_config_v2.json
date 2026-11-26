@@ -1,0 +1,24 @@
+{
+ "version": "dataset-config-2",
+ "decision_step_s": 1.0,
+ "horizon_s": 5,
+ "horizons_supported_s": [
+  2,
+  5,
+  10
+ ],
+ "lookbacks_s": [
+  5,
+  10
+ ],
+ "warmup_s": 10,
+ "policy_stability_pre_s": 1.0,
+ "split_by_seed": {
+  "1": "train",
+  "2": "train",
+  "3": "validation",
+  "4": "test"
+ },
+ "held_out_families": [],
+ "storage_check_every_samples": 500
+}

@@ -1,0 +1,35 @@
+{"seq": 1, "t": 1794826389.874516, "type": "telemetry_config", "interval_s": 1.0}
+{"seq": 2, "t": 1794826399.197845, "type": "switch_connected", "switch": "sA"}
+{"seq": 3, "t": 1794826399.2160401, "type": "switch_connected", "switch": "sB"}
+{"seq": 4, "t": 1794826399.298045, "type": "switch_connected", "switch": "uIa"}
+{"seq": 5, "t": 1794826399.403161, "type": "switch_connected", "switch": "uIb"}
+{"seq": 6, "t": 1794826399.446309, "type": "switch_connected", "switch": "uLa"}
+{"seq": 7, "t": 1794826399.4481301, "type": "reconcile_result", "t_start": 1794826399.3992503, "desired": {}, "ok": true, "installed": 9, "removed": 0, "rules_before": 0, "rules_after": 9, "installed_kinds": ["noise", "probe", "table_miss"], "barrier_ms": [31.262, 0.0], "t_end": 1794826399.4481125, "duration_ms": 48.862, "switch": "sA"}
+{"seq": 8, "t": 1794826399.4564428, "type": "switch_connected", "switch": "uLb"}
+{"seq": 9, "t": 1794826399.552491, "type": "reconcile_result", "t_start": 1794826399.448537, "desired": {}, "ok": true, "installed": 9, "removed": 0, "rules_before": 0, "rules_after": 9, "installed_kinds": ["noise", "probe", "table_miss"], "barrier_ms": [51.482, 0.0], "t_end": 1794826399.5524738, "duration_ms": 103.937, "switch": "sB"}
+{"seq": 10, "t": 1794826399.6143982, "type": "switch_connected", "switch": "uMa"}
+{"seq": 11, "t": 1794826399.6439676, "type": "reconcile_result", "t_start": 1794826399.5528405, "desired": null, "ok": true, "installed": 7, "removed": 0, "rules_before": 0, "rules_after": 7, "installed_kinds": ["noise", "table_miss", "transit"], "barrier_ms": [20.649, 0.0], "t_end": 1794826399.64395, "duration_ms": 91.11, "switch": "uIa"}
+{"seq": 12, "t": 1794826399.6441703, "type": "switch_connected", "switch": "uMb"}
+{"seq": 13, "t": 1794826399.6513715, "type": "reconcile_result", "t_start": 1794826399.644307, "desired": null, "ok": true, "installed": 7, "removed": 0, "rules_before": 0, "rules_after": 7, "installed_kinds": ["noise", "table_miss", "transit"], "barrier_ms": [0.59, 0.0], "t_end": 1794826399.6513567, "duration_ms": 7.05, "switch": "uIb"}
+{"seq": 14, "t": 1794826399.6542826, "type": "reconcile_result", "t_start": 1794826399.6515546, "desired": null, "ok": true, "installed": 5, "removed": 0, "rules_before": 0, "rules_after": 5, "installed_kinds": ["noise", "table_miss", "transit"], "barrier_ms": [0.499, 0.0], "t_end": 1794826399.6542666, "duration_ms": 2.712, "switch": "uLa"}
+{"seq": 15, "t": 1794826399.6626618, "type": "reconcile_result", "t_start": 1794826399.6580884, "desired": null, "ok": true, "installed": 5, "removed": 0, "rules_before": 0, "rules_after": 5, "installed_kinds": ["noise", "table_miss", "transit"], "barrier_ms": [0.807, 0.0], "t_end": 1794826399.6626499, "duration_ms": 4.561, "switch": "uLb"}
+{"seq": 16, "t": 1794826399.8243525, "type": "reconcile_result", "t_start": 1794826399.8180337, "desired": null, "ok": true, "installed": 5, "removed": 0, "rules_before": 0, "rules_after": 5, "installed_kinds": ["noise", "table_miss", "transit"], "barrier_ms": [3.185, 0.0], "t_end": 1794826399.824338, "duration_ms": 6.304, "switch": "uMa"}
+{"seq": 17, "t": 1794826399.8507717, "type": "reconcile_result", "t_start": 1794826399.8455496, "desired": null, "ok": true, "installed": 5, "removed": 0, "rules_before": 0, "rules_after": 5, "installed_kinds": ["noise", "table_miss", "transit"], "barrier_ms": [0.553, 0.0], "t_end": 1794826399.8507586, "duration_ms": 5.209, "switch": "uMb"}
+{"seq": 18, "t": 1794826402.3335066, "type": "reconcile_result", "t_start": 1794826402.3301947, "desired": {"voip": "I"}, "ok": true, "installed": 0, "removed": 0, "rules_before": 11, "rules_after": 11, "installed_kinds": [], "barrier_ms": [0.379, 0.0], "t_end": 1794826402.3334973, "duration_ms": 3.303, "switch": "sA"}
+{"seq": 19, "t": 1794826402.3371074, "type": "reconcile_result", "t_start": 1794826402.3337483, "desired": {"voip": "I"}, "ok": true, "installed": 0, "removed": 0, "rules_before": 11, "rules_after": 11, "installed_kinds": [], "barrier_ms": [0.377, 0.0], "t_end": 1794826402.3370988, "duration_ms": 3.35, "switch": "sB"}
+{"seq": 20, "t": 1794826402.3371778, "type": "policy_change", "class": "voip", "from": null, "to": "I", "t_start": 1794826402.3274224, "barrier_egress_ms": 0.613, "barrier_switchover_ms": 0.384, "t_end": 1794826402.3371682, "barriers_ok": true, "changed": true, "applied": true, "duration_ms": 9.746}
+{"seq": 21, "t": 1794826402.3450415, "type": "reconcile_result", "t_start": 1794826402.3413887, "desired": {"voip": "I", "bulk": "L"}, "ok": true, "installed": 0, "removed": 0, "rules_before": 13, "rules_after": 13, "installed_kinds": [], "barrier_ms": [0.39, 0.0], "t_end": 1794826402.3450332, "duration_ms": 3.644, "switch": "sA"}
+{"seq": 22, "t": 1794826402.348844, "type": "reconcile_result", "t_start": 1794826402.3451252, "desired": {"voip": "I", "bulk": "L"}, "ok": true, "installed": 0, "removed": 0, "rules_before": 13, "rules_after": 13, "installed_kinds": [], "barrier_ms": [0.341, 0.0], "t_end": 1794826402.348836, "duration_ms": 3.711, "switch": "sB"}
+{"seq": 23, "t": 1794826402.3489118, "type": "policy_change", "class": "bulk", "from": null, "to": "L", "t_start": 1794826402.3385262, "barrier_egress_ms": 0.628, "barrier_switchover_ms": 0.437, "t_end": 1794826402.3489034, "barriers_ok": true, "changed": true, "applied": true, "duration_ms": 10.377}
+{"seq": 24, "t": 1794826403.980818, "type": "port_status", "switch": "uIb", "port_no": 3, "reason": 2, "state": 0}
+{"seq": 25, "t": 1794826403.9808347, "type": "port_status", "switch": "uIb", "port_no": 3, "reason": 1, "state": 0}
+{"seq": 26, "t": 1794826404.101814, "type": "port_status", "switch": "sB", "port_no": 1, "reason": 2, "state": 0}
+{"seq": 27, "t": 1794826404.101824, "type": "port_status", "switch": "sB", "port_no": 2, "reason": 2, "state": 0}
+{"seq": 28, "t": 1794826404.1018307, "type": "port_status", "switch": "sB", "port_no": 2, "reason": 1, "state": 0}
+{"seq": 29, "t": 1794826404.109289, "type": "port_status", "switch": "sB", "port_no": 1, "reason": 1, "state": 0}
+{"seq": 30, "t": 1794826404.1112063, "type": "port_status", "switch": "uIa", "port_no": 3, "reason": 2, "state": 0}
+{"seq": 31, "t": 1794826404.1112154, "type": "port_status", "switch": "uIa", "port_no": 3, "reason": 1, "state": 0}
+{"seq": 32, "t": 1794826404.111527, "type": "port_status", "switch": "sA", "port_no": 1, "reason": 2, "state": 0}
+{"seq": 33, "t": 1794826404.1115346, "type": "port_status", "switch": "sA", "port_no": 2, "reason": 2, "state": 0}
+{"seq": 34, "t": 1794826404.111541, "type": "port_status", "switch": "sA", "port_no": 1, "reason": 1, "state": 0}
+{"seq": 35, "t": 1794826404.1158397, "type": "port_status", "switch": "sA", "port_no": 2, "reason": 1, "state": 0}

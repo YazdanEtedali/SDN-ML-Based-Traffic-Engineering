@@ -1,0 +1,751 @@
+{
+ "version": "matrix-v2-1",
+ "calibration": true,
+ "runs": [
+  {
+   "run_id": "cal-v2-C-VI-IL-c6-r2-s4-k0",
+   "scenario_family": "congestion_capacity",
+   "scenario_type": "C",
+   "seed": 4,
+   "target": {
+    "class": "voip",
+    "underlay": "I"
+   },
+   "assignment": {
+    "voip": "I",
+    "bulk": "L"
+   },
+   "demand": {
+    "voip_calls": 6,
+    "bulk_mbit": 2
+   },
+   "duration_s": 90.0,
+   "matrix_version": "matrix-v2-1",
+   "schedule": [
+    [
+     20.0,
+     "cross_load",
+     {
+      "fraction": 0.682,
+      "rate_mbit": 13.64
+     }
+    ],
+    [
+     35.0,
+     "cross_load",
+     {
+      "fraction": 0.0,
+      "rate_mbit": 0.0
+     }
+    ],
+    [
+     35.0,
+     "nominal",
+     {
+      "underlay": "I"
+     }
+    ],
+    [
+     45.0,
+     "cross_load",
+     {
+      "fraction": 1.15,
+      "rate_mbit": 23.0
+     }
+    ],
+    [
+     60.0,
+     "cross_load",
+     {
+      "fraction": 0.0,
+      "rate_mbit": 0.0
+     }
+    ],
+    [
+     60.0,
+     "nominal",
+     {
+      "underlay": "I"
+     }
+    ],
+    [
+     70.0,
+     "cross_load",
+     {
+      "fraction": 1.15,
+      "rate_mbit": 23.0
+     }
+    ],
+    [
+     85.0,
+     "cross_load",
+     {
+      "fraction": 0.0,
+      "rate_mbit": 0.0
+     }
+    ],
+    [
+     85.0,
+     "nominal",
+     {
+      "underlay": "I"
+     }
+    ]
+   ],
+   "episodes": [
+    {
+     "k": 1,
+     "start_s": 20.0,
+     "end_s": 35.0,
+     "kind": "congestion_moderate",
+     "severity": "moderate"
+    },
+    {
+     "k": 2,
+     "start_s": 45.0,
+     "end_s": 60.0,
+     "kind": "congestion_severe",
+     "severity": "severe"
+    },
+    {
+     "k": 3,
+     "start_s": 70.0,
+     "end_s": 85.0,
+     "kind": "congestion_severe",
+     "severity": "severe"
+    }
+   ],
+   "calibration_of": "v2-C-VI-IL-c6-r2-s4-k0"
+  },
+  {
+   "run_id": "cal-v2-C-BL-IL-c6-r5-s2-k0",
+   "scenario_family": "congestion_capacity",
+   "scenario_type": "C",
+   "seed": 2,
+   "target": {
+    "class": "bulk",
+    "underlay": "L"
+   },
+   "assignment": {
+    "voip": "I",
+    "bulk": "L"
+   },
+   "demand": {
+    "voip_calls": 6,
+    "bulk_mbit": 5
+   },
+   "duration_s": 90.0,
+   "matrix_version": "matrix-v2-1",
+   "schedule": [
+    [
+     20.0,
+     "rate",
+     {
+      "underlay": "L",
+      "dir": "AB",
+      "rate_mbit": 3.0
+     }
+    ],
+    [
+     20.0,
+     "rate",
+     {
+      "underlay": "L",
+      "dir": "BA",
+      "rate_mbit": 1.5
+     }
+    ],
+    [
+     35.0,
+     "nominal",
+     {
+      "underlay": "L"
+     }
+    ],
+    [
+     45.0,
+     "rate",
+     {
+      "underlay": "L",
+      "dir": "AB",
+      "rate_mbit": 3.0
+     }
+    ],
+    [
+     45.0,
+     "rate",
+     {
+      "underlay": "L",
+      "dir": "BA",
+      "rate_mbit": 1.5
+     }
+    ],
+    [
+     60.0,
+     "nominal",
+     {
+      "underlay": "L"
+     }
+    ],
+    [
+     70.0,
+     "rate",
+     {
+      "underlay": "L",
+      "dir": "AB",
+      "rate_mbit": 6.0
+     }
+    ],
+    [
+     70.0,
+     "rate",
+     {
+      "underlay": "L",
+      "dir": "BA",
+      "rate_mbit": 3.0
+     }
+    ],
+    [
+     85.0,
+     "nominal",
+     {
+      "underlay": "L"
+     }
+    ]
+   ],
+   "episodes": [
+    {
+     "k": 1,
+     "start_s": 20.0,
+     "end_s": 35.0,
+     "kind": "congestion_severe",
+     "severity": "severe"
+    },
+    {
+     "k": 2,
+     "start_s": 45.0,
+     "end_s": 60.0,
+     "kind": "congestion_severe",
+     "severity": "severe"
+    },
+    {
+     "k": 3,
+     "start_s": 70.0,
+     "end_s": 85.0,
+     "kind": "congestion_moderate",
+     "severity": "moderate"
+    }
+   ],
+   "calibration_of": "v2-C-BL-IL-c6-r5-s2-k0"
+  },
+  {
+   "run_id": "cal-v2-L-VL-LM-c2-r8-s1-k0",
+   "scenario_family": "loss",
+   "scenario_type": "L",
+   "seed": 1,
+   "target": {
+    "class": "voip",
+    "underlay": "L"
+   },
+   "assignment": {
+    "voip": "L",
+    "bulk": "M"
+   },
+   "demand": {
+    "voip_calls": 2,
+    "bulk_mbit": 8
+   },
+   "duration_s": 90.0,
+   "matrix_version": "matrix-v2-1",
+   "schedule": [
+    [
+     20.0,
+     "loss",
+     {
+      "underlay": "L",
+      "dir": "BA",
+      "loss": 0.04
+     }
+    ],
+    [
+     35.0,
+     "nominal",
+     {
+      "underlay": "L"
+     }
+    ],
+    [
+     45.0,
+     "loss",
+     {
+      "underlay": "L",
+      "dir": "AB",
+      "loss": 0.003
+     }
+    ],
+    [
+     45.0,
+     "loss",
+     {
+      "underlay": "L",
+      "dir": "BA",
+      "loss": 0.003
+     }
+    ],
+    [
+     60.0,
+     "nominal",
+     {
+      "underlay": "L"
+     }
+    ],
+    [
+     70.0,
+     "loss",
+     {
+      "underlay": "L",
+      "dir": "AB",
+      "loss": 0.04
+     }
+    ],
+    [
+     70.0,
+     "loss",
+     {
+      "underlay": "L",
+      "dir": "BA",
+      "loss": 0.04
+     }
+    ],
+    [
+     85.0,
+     "nominal",
+     {
+      "underlay": "L"
+     }
+    ]
+   ],
+   "episodes": [
+    {
+     "k": 1,
+     "start_s": 20.0,
+     "end_s": 35.0,
+     "kind": "loss_severe_BA",
+     "severity": "severe"
+    },
+    {
+     "k": 2,
+     "start_s": 45.0,
+     "end_s": 60.0,
+     "kind": "loss_moderate_ABBA",
+     "severity": "moderate"
+    },
+    {
+     "k": 3,
+     "start_s": 70.0,
+     "end_s": 85.0,
+     "kind": "loss_severe_ABBA",
+     "severity": "severe"
+    }
+   ],
+   "calibration_of": "v2-L-VL-LM-c2-r8-s1-k0"
+  },
+  {
+   "run_id": "cal-v2-L-BM-LM-c2-r2-s3-k0",
+   "scenario_family": "loss",
+   "scenario_type": "L",
+   "seed": 3,
+   "target": {
+    "class": "bulk",
+    "underlay": "M"
+   },
+   "assignment": {
+    "voip": "L",
+    "bulk": "M"
+   },
+   "demand": {
+    "voip_calls": 2,
+    "bulk_mbit": 2
+   },
+   "duration_s": 90.0,
+   "matrix_version": "matrix-v2-1",
+   "schedule": [
+    [
+     20.0,
+     "loss",
+     {
+      "underlay": "M",
+      "dir": "BA",
+      "loss": 0.04
+     }
+    ],
+    [
+     35.0,
+     "nominal",
+     {
+      "underlay": "M"
+     }
+    ],
+    [
+     45.0,
+     "loss",
+     {
+      "underlay": "M",
+      "dir": "AB",
+      "loss": 0.04
+     }
+    ],
+    [
+     60.0,
+     "nominal",
+     {
+      "underlay": "M"
+     }
+    ],
+    [
+     70.0,
+     "loss",
+     {
+      "underlay": "M",
+      "dir": "AB",
+      "loss": 0.003
+     }
+    ],
+    [
+     70.0,
+     "loss",
+     {
+      "underlay": "M",
+      "dir": "BA",
+      "loss": 0.003
+     }
+    ],
+    [
+     85.0,
+     "nominal",
+     {
+      "underlay": "M"
+     }
+    ]
+   ],
+   "episodes": [
+    {
+     "k": 1,
+     "start_s": 20.0,
+     "end_s": 35.0,
+     "kind": "loss_severe_BA",
+     "severity": "severe"
+    },
+    {
+     "k": 2,
+     "start_s": 45.0,
+     "end_s": 60.0,
+     "kind": "loss_severe_AB",
+     "severity": "severe"
+    },
+    {
+     "k": 3,
+     "start_s": 70.0,
+     "end_s": 85.0,
+     "kind": "loss_moderate_ABBA",
+     "severity": "moderate"
+    }
+   ],
+   "calibration_of": "v2-L-BM-LM-c2-r2-s3-k0"
+  },
+  {
+   "run_id": "cal-v2-D-VM-MI-c6-r5-s4-k0",
+   "scenario_family": "delay",
+   "scenario_type": "D",
+   "seed": 4,
+   "target": {
+    "class": "voip",
+    "underlay": "M"
+   },
+   "assignment": {
+    "voip": "M",
+    "bulk": "I"
+   },
+   "demand": {
+    "voip_calls": 6,
+    "bulk_mbit": 5
+   },
+   "duration_s": 90.0,
+   "matrix_version": "matrix-v2-1",
+   "schedule": [
+    [
+     20.0,
+     "delay",
+     {
+      "underlay": "M",
+      "dir": "AB",
+      "extra_ms": 40.0
+     }
+    ],
+    [
+     20.0,
+     "delay",
+     {
+      "underlay": "M",
+      "dir": "BA",
+      "extra_ms": 40.0
+     }
+    ],
+    [
+     35.0,
+     "nominal",
+     {
+      "underlay": "M"
+     }
+    ],
+    [
+     45.0,
+     "delay",
+     {
+      "underlay": "M",
+      "dir": "AB",
+      "extra_ms": 100.0
+     }
+    ],
+    [
+     45.0,
+     "delay",
+     {
+      "underlay": "M",
+      "dir": "BA",
+      "extra_ms": 100.0
+     }
+    ],
+    [
+     60.0,
+     "nominal",
+     {
+      "underlay": "M"
+     }
+    ],
+    [
+     70.0,
+     "delay",
+     {
+      "underlay": "M",
+      "dir": "AB",
+      "extra_ms": 100.0
+     }
+    ],
+    [
+     70.0,
+     "delay",
+     {
+      "underlay": "M",
+      "dir": "BA",
+      "extra_ms": 100.0
+     }
+    ],
+    [
+     85.0,
+     "nominal",
+     {
+      "underlay": "M"
+     }
+    ]
+   ],
+   "episodes": [
+    {
+     "k": 1,
+     "start_s": 20.0,
+     "end_s": 35.0,
+     "kind": "delay_moderate",
+     "severity": "moderate"
+    },
+    {
+     "k": 2,
+     "start_s": 45.0,
+     "end_s": 60.0,
+     "kind": "delay_severe",
+     "severity": "severe"
+    },
+    {
+     "k": 3,
+     "start_s": 70.0,
+     "end_s": 85.0,
+     "kind": "delay_severe",
+     "severity": "severe"
+    }
+   ],
+   "calibration_of": "v2-D-VM-MI-c6-r5-s4-k0"
+  },
+  {
+   "run_id": "cal-v2-X-BI-MI-c2-r8-s1-k0",
+   "scenario_family": "combined_recovery",
+   "scenario_type": "X",
+   "seed": 1,
+   "target": {
+    "class": "bulk",
+    "underlay": "I"
+   },
+   "assignment": {
+    "voip": "M",
+    "bulk": "I"
+   },
+   "demand": {
+    "voip_calls": 2,
+    "bulk_mbit": 8
+   },
+   "duration_s": 90.0,
+   "matrix_version": "matrix-v2-1",
+   "schedule": [
+    [
+     20.0,
+     "delay",
+     {
+      "underlay": "I",
+      "dir": "AB",
+      "extra_ms": 30.0
+     }
+    ],
+    [
+     20.0,
+     "delay",
+     {
+      "underlay": "I",
+      "dir": "BA",
+      "extra_ms": 30.0
+     }
+    ],
+    [
+     20.0,
+     "loss",
+     {
+      "underlay": "I",
+      "dir": "AB",
+      "loss": 0.003
+     }
+    ],
+    [
+     20.0,
+     "loss",
+     {
+      "underlay": "I",
+      "dir": "BA",
+      "loss": 0.003
+     }
+    ],
+    [
+     35.0,
+     "nominal",
+     {
+      "underlay": "I"
+     }
+    ],
+    [
+     45.0,
+     "cross_load",
+     {
+      "fraction": 1.15,
+      "rate_mbit": 23.0
+     }
+    ],
+    [
+     45.0,
+     "delay",
+     {
+      "underlay": "I",
+      "dir": "AB",
+      "extra_ms": 30.0
+     }
+    ],
+    [
+     45.0,
+     "delay",
+     {
+      "underlay": "I",
+      "dir": "BA",
+      "extra_ms": 30.0
+     }
+    ],
+    [
+     60.0,
+     "cross_load",
+     {
+      "fraction": 0.0,
+      "rate_mbit": 0.0
+     }
+    ],
+    [
+     60.0,
+     "nominal",
+     {
+      "underlay": "I"
+     }
+    ],
+    [
+     70.0,
+     "delay",
+     {
+      "underlay": "I",
+      "dir": "AB",
+      "extra_ms": 90.0
+     }
+    ],
+    [
+     70.0,
+     "delay",
+     {
+      "underlay": "I",
+      "dir": "BA",
+      "extra_ms": 90.0
+     }
+    ],
+    [
+     70.0,
+     "loss",
+     {
+      "underlay": "I",
+      "dir": "AB",
+      "loss": 0.003
+     }
+    ],
+    [
+     70.0,
+     "loss",
+     {
+      "underlay": "I",
+      "dir": "BA",
+      "loss": 0.003
+     }
+    ],
+    [
+     85.0,
+     "nominal",
+     {
+      "underlay": "I"
+     }
+    ]
+   ],
+   "episodes": [
+    {
+     "k": 1,
+     "start_s": 20.0,
+     "end_s": 35.0,
+     "kind": "delay_moderate+loss_moderate",
+     "severity": "combined"
+    },
+    {
+     "k": 2,
+     "start_s": 45.0,
+     "end_s": 60.0,
+     "kind": "congestion_severe+delay_moderate",
+     "severity": "combined"
+    },
+    {
+     "k": 3,
+     "start_s": 70.0,
+     "end_s": 85.0,
+     "kind": "delay_severe+loss_moderate",
+     "severity": "combined"
+    }
+   ],
+   "calibration_of": "v2-X-BI-MI-c2-r8-s1-k0"
+  }
+ ]
+}

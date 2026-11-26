@@ -1,0 +1,690 @@
+loading app /home/yazdan/Downloads/mpls/controller/sdwan_controller.py
+loading app ryu.controller.ofp_handler
+creating context wsgi
+instantiating app /home/yazdan/Downloads/mpls/controller/sdwan_controller.py of SdwanController
+instantiating app ryu.controller.ofp_handler of OFPHandler
+(42424) wsgi starting up on http://127.0.0.1:8080
+(42424) accepted ('127.0.0.1', 34426)
+127.0.0.1 - - [16/Nov/2026 18:26:43] "GET /sdwan/state HTTP/1.1" 200 499 0.000890
+(42424) accepted ('127.0.0.1', 34440)
+127.0.0.1 - - [16/Nov/2026 18:26:43] "POST /telemetry/config HTTP/1.1" 200 146 0.000256
+FEATURES            sA (reconcile follows)
+SWITCH CONNECTED    sA (dpid 0x1)
+FEATURES            sB (reconcile follows)
+SWITCH CONNECTED    sB (dpid 0x2)
+FEATURES            uIa (reconcile follows)
+SWITCH CONNECTED    uIa (dpid 0x21)
+RECONCILE sA: installed 9, removed 0, verified True (30.5 ms)
+FEATURES            uIb (reconcile follows)
+SWITCH CONNECTED    uIb (dpid 0x22)
+FEATURES            uLa (reconcile follows)
+RECONCILE sB: installed 9, removed 0, verified True (106.5 ms)
+SWITCH CONNECTED    uLa (dpid 0x31)
+FEATURES            uLb (reconcile follows)
+SWITCH CONNECTED    uLb (dpid 0x32)
+RECONCILE uIa: installed 7, removed 0, verified True (18.3 ms)
+FEATURES            uMa (reconcile follows)
+SWITCH CONNECTED    uMa (dpid 0x11)
+FEATURES            uMb (reconcile follows)
+SWITCH CONNECTED    uMb (dpid 0x12)
+RECONCILE uIb: installed 7, removed 0, verified True (48.7 ms)
+RECONCILE uLa: installed 5, removed 0, verified True (3.4 ms)
+RECONCILE uLb: installed 5, removed 0, verified True (3.0 ms)
+RECONCILE uMa: installed 5, removed 0, verified True (17.5 ms)
+RECONCILE uMb: installed 5, removed 0, verified True (4.7 ms)
+(42424) accepted ('127.0.0.1', 37938)
+RECONCILE sA: installed 0, removed 0, verified True (3.3 ms)
+RECONCILE sB: installed 0, removed 0, verified True (3.4 ms)
+POLICY voip: None -> I (10.5 ms, barriers_ok=True, applied=True)
+127.0.0.1 - - [16/Nov/2026 18:26:54] "POST /sdwan/policy HTTP/1.1" 200 386 0.010807
+(42424) accepted ('127.0.0.1', 37952)
+RECONCILE sA: installed 0, removed 0, verified True (3.4 ms)
+RECONCILE sB: installed 0, removed 0, verified True (3.4 ms)
+POLICY bulk: None -> L (9.9 ms, barriers_ok=True, applied=True)
+127.0.0.1 - - [16/Nov/2026 18:26:54] "POST /sdwan/policy HTTP/1.1" 200 385 0.010264
+(42424) accepted ('127.0.0.1', 37966)
+127.0.0.1 - - [16/Nov/2026 18:26:54] "GET /sdwan/state HTTP/1.1" 200 688 0.000271
+(42424) accepted ('127.0.0.1', 37974)
+127.0.0.1 - - [16/Nov/2026 18:26:54] "GET /sdwan/state HTTP/1.1" 200 688 0.000178
+(42424) accepted ('127.0.0.1', 37978)
+127.0.0.1 - - [16/Nov/2026 18:26:54] "GET /telemetry/stats?since=0 HTTP/1.1" 200 89597 0.001544
+(42424) accepted ('127.0.0.1', 37986)
+127.0.0.1 - - [16/Nov/2026 18:26:54] "GET /telemetry/events?since=0 HTTP/1.1" 200 5568 0.000259
+(42424) accepted ('127.0.0.1', 38000)
+127.0.0.1 - - [16/Nov/2026 18:26:55] "GET /sdwan/state HTTP/1.1" 200 688 0.000299
+(42424) accepted ('127.0.0.1', 38012)
+127.0.0.1 - - [16/Nov/2026 18:26:55] "GET /telemetry/stats?since=80 HTTP/1.1" 200 20211 0.000612
+(42424) accepted ('127.0.0.1', 38028)
+127.0.0.1 - - [16/Nov/2026 18:26:55] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000178
+(42424) accepted ('127.0.0.1', 38036)
+127.0.0.1 - - [16/Nov/2026 18:26:56] "GET /sdwan/state HTTP/1.1" 200 688 0.000228
+(42424) accepted ('127.0.0.1', 38046)
+127.0.0.1 - - [16/Nov/2026 18:26:56] "GET /telemetry/stats?since=96 HTTP/1.1" 200 20276 0.000392
+(42424) accepted ('127.0.0.1', 38054)
+127.0.0.1 - - [16/Nov/2026 18:26:56] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000202
+(42424) accepted ('127.0.0.1', 38056)
+127.0.0.1 - - [16/Nov/2026 18:26:57] "GET /sdwan/state HTTP/1.1" 200 689 0.000227
+(42424) accepted ('127.0.0.1', 38064)
+127.0.0.1 - - [16/Nov/2026 18:26:57] "GET /telemetry/stats?since=112 HTTP/1.1" 200 20287 0.000460
+(42424) accepted ('127.0.0.1', 38076)
+127.0.0.1 - - [16/Nov/2026 18:26:57] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000152
+(42424) accepted ('127.0.0.1', 38084)
+127.0.0.1 - - [16/Nov/2026 18:26:58] "GET /sdwan/state HTTP/1.1" 200 689 0.000302
+(42424) accepted ('127.0.0.1', 38086)
+127.0.0.1 - - [16/Nov/2026 18:26:58] "GET /telemetry/stats?since=128 HTTP/1.1" 200 20289 0.000751
+(42424) accepted ('127.0.0.1', 38088)
+127.0.0.1 - - [16/Nov/2026 18:26:58] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000147
+(42424) accepted ('127.0.0.1', 38092)
+127.0.0.1 - - [16/Nov/2026 18:26:59] "GET /sdwan/state HTTP/1.1" 200 689 0.000222
+(42424) accepted ('127.0.0.1', 38102)
+127.0.0.1 - - [16/Nov/2026 18:26:59] "GET /telemetry/stats?since=144 HTTP/1.1" 200 20361 0.000438
+(42424) accepted ('127.0.0.1', 38118)
+127.0.0.1 - - [16/Nov/2026 18:26:59] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000141
+(42424) accepted ('127.0.0.1', 38126)
+127.0.0.1 - - [16/Nov/2026 18:27:00] "GET /sdwan/state HTTP/1.1" 200 688 0.000261
+(42424) accepted ('127.0.0.1', 38142)
+127.0.0.1 - - [16/Nov/2026 18:27:00] "GET /telemetry/stats?since=160 HTTP/1.1" 200 20475 0.000783
+(42424) accepted ('127.0.0.1', 38148)
+127.0.0.1 - - [16/Nov/2026 18:27:00] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000185
+(42424) accepted ('127.0.0.1', 38158)
+127.0.0.1 - - [16/Nov/2026 18:27:01] "GET /sdwan/state HTTP/1.1" 200 689 0.000298
+(42424) accepted ('127.0.0.1', 38172)
+127.0.0.1 - - [16/Nov/2026 18:27:01] "GET /telemetry/stats?since=176 HTTP/1.1" 200 20497 0.000771
+(42424) accepted ('127.0.0.1', 38188)
+127.0.0.1 - - [16/Nov/2026 18:27:01] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000181
+(42424) accepted ('127.0.0.1', 50086)
+127.0.0.1 - - [16/Nov/2026 18:27:02] "GET /sdwan/state HTTP/1.1" 200 689 0.000290
+(42424) accepted ('127.0.0.1', 50098)
+127.0.0.1 - - [16/Nov/2026 18:27:02] "GET /telemetry/stats?since=192 HTTP/1.1" 200 20501 0.000766
+(42424) accepted ('127.0.0.1', 50114)
+127.0.0.1 - - [16/Nov/2026 18:27:02] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000185
+(42424) accepted ('127.0.0.1', 50122)
+127.0.0.1 - - [16/Nov/2026 18:27:03] "GET /sdwan/state HTTP/1.1" 200 689 0.000282
+(42424) accepted ('127.0.0.1', 50132)
+127.0.0.1 - - [16/Nov/2026 18:27:03] "GET /telemetry/stats?since=208 HTTP/1.1" 200 20498 0.000757
+(42424) accepted ('127.0.0.1', 50136)
+127.0.0.1 - - [16/Nov/2026 18:27:03] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000158
+(42424) accepted ('127.0.0.1', 50146)
+127.0.0.1 - - [16/Nov/2026 18:27:04] "GET /sdwan/state HTTP/1.1" 200 689 0.000365
+(42424) accepted ('127.0.0.1', 50160)
+127.0.0.1 - - [16/Nov/2026 18:27:04] "GET /telemetry/stats?since=224 HTTP/1.1" 200 20534 0.000871
+(42424) accepted ('127.0.0.1', 50174)
+127.0.0.1 - - [16/Nov/2026 18:27:04] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000147
+(42424) accepted ('127.0.0.1', 50178)
+127.0.0.1 - - [16/Nov/2026 18:27:05] "GET /sdwan/state HTTP/1.1" 200 689 0.000214
+(42424) accepted ('127.0.0.1', 50180)
+127.0.0.1 - - [16/Nov/2026 18:27:05] "GET /telemetry/stats?since=240 HTTP/1.1" 200 20593 0.000510
+(42424) accepted ('127.0.0.1', 50196)
+127.0.0.1 - - [16/Nov/2026 18:27:05] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000155
+(42424) accepted ('127.0.0.1', 50202)
+127.0.0.1 - - [16/Nov/2026 18:27:06] "GET /sdwan/state HTTP/1.1" 200 689 0.000312
+(42424) accepted ('127.0.0.1', 50204)
+127.0.0.1 - - [16/Nov/2026 18:27:06] "GET /telemetry/stats?since=256 HTTP/1.1" 200 20619 0.000740
+(42424) accepted ('127.0.0.1', 50214)
+127.0.0.1 - - [16/Nov/2026 18:27:06] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000162
+(42424) accepted ('127.0.0.1', 50228)
+127.0.0.1 - - [16/Nov/2026 18:27:07] "GET /sdwan/state HTTP/1.1" 200 689 0.000297
+(42424) accepted ('127.0.0.1', 50232)
+127.0.0.1 - - [16/Nov/2026 18:27:07] "GET /telemetry/stats?since=272 HTTP/1.1" 200 20638 0.000539
+(42424) accepted ('127.0.0.1', 50246)
+127.0.0.1 - - [16/Nov/2026 18:27:07] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000216
+(42424) accepted ('127.0.0.1', 50250)
+127.0.0.1 - - [16/Nov/2026 18:27:08] "GET /sdwan/state HTTP/1.1" 200 689 0.000318
+(42424) accepted ('127.0.0.1', 50256)
+127.0.0.1 - - [16/Nov/2026 18:27:08] "GET /telemetry/stats?since=288 HTTP/1.1" 200 20654 0.000497
+(42424) accepted ('127.0.0.1', 50260)
+127.0.0.1 - - [16/Nov/2026 18:27:08] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000189
+(42424) accepted ('127.0.0.1', 50274)
+127.0.0.1 - - [16/Nov/2026 18:27:09] "GET /sdwan/state HTTP/1.1" 200 688 0.000329
+(42424) accepted ('127.0.0.1', 50288)
+127.0.0.1 - - [16/Nov/2026 18:27:09] "GET /telemetry/stats?since=304 HTTP/1.1" 200 20664 0.000972
+(42424) accepted ('127.0.0.1', 50304)
+127.0.0.1 - - [16/Nov/2026 18:27:09] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000144
+(42424) accepted ('127.0.0.1', 50318)
+127.0.0.1 - - [16/Nov/2026 18:27:10] "GET /sdwan/state HTTP/1.1" 200 689 0.000233
+(42424) accepted ('127.0.0.1', 50334)
+127.0.0.1 - - [16/Nov/2026 18:27:10] "GET /telemetry/stats?since=320 HTTP/1.1" 200 20670 0.000492
+(42424) accepted ('127.0.0.1', 50336)
+127.0.0.1 - - [16/Nov/2026 18:27:10] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000142
+(42424) accepted ('127.0.0.1', 50346)
+127.0.0.1 - - [16/Nov/2026 18:27:11] "GET /sdwan/state HTTP/1.1" 200 689 0.000335
+(42424) accepted ('127.0.0.1', 50360)
+127.0.0.1 - - [16/Nov/2026 18:27:11] "GET /telemetry/stats?since=336 HTTP/1.1" 200 20677 0.000868
+(42424) accepted ('127.0.0.1', 50376)
+127.0.0.1 - - [16/Nov/2026 18:27:11] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000206
+(42424) accepted ('127.0.0.1', 43082)
+127.0.0.1 - - [16/Nov/2026 18:27:12] "GET /sdwan/state HTTP/1.1" 200 689 0.000291
+(42424) accepted ('127.0.0.1', 43092)
+127.0.0.1 - - [16/Nov/2026 18:27:12] "GET /telemetry/stats?since=352 HTTP/1.1" 200 20683 0.000514
+(42424) accepted ('127.0.0.1', 43108)
+127.0.0.1 - - [16/Nov/2026 18:27:12] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000207
+(42424) accepted ('127.0.0.1', 43116)
+127.0.0.1 - - [16/Nov/2026 18:27:13] "GET /sdwan/state HTTP/1.1" 200 689 0.000415
+(42424) accepted ('127.0.0.1', 43120)
+127.0.0.1 - - [16/Nov/2026 18:27:13] "GET /telemetry/stats?since=368 HTTP/1.1" 200 20684 0.000669
+(42424) accepted ('127.0.0.1', 43136)
+127.0.0.1 - - [16/Nov/2026 18:27:13] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000149
+(42424) accepted ('127.0.0.1', 43152)
+127.0.0.1 - - [16/Nov/2026 18:27:14] "GET /sdwan/state HTTP/1.1" 200 689 0.000258
+(42424) accepted ('127.0.0.1', 43160)
+127.0.0.1 - - [16/Nov/2026 18:27:14] "GET /telemetry/stats?since=384 HTTP/1.1" 200 20684 0.000615
+(42424) accepted ('127.0.0.1', 43162)
+127.0.0.1 - - [16/Nov/2026 18:27:14] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000191
+(42424) accepted ('127.0.0.1', 43176)
+127.0.0.1 - - [16/Nov/2026 18:27:15] "GET /sdwan/state HTTP/1.1" 200 689 0.000313
+(42424) accepted ('127.0.0.1', 43192)
+127.0.0.1 - - [16/Nov/2026 18:27:15] "GET /telemetry/stats?since=400 HTTP/1.1" 200 20676 0.000626
+(42424) accepted ('127.0.0.1', 43202)
+127.0.0.1 - - [16/Nov/2026 18:27:15] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000150
+(42424) accepted ('127.0.0.1', 43208)
+127.0.0.1 - - [16/Nov/2026 18:27:16] "GET /sdwan/state HTTP/1.1" 200 689 0.000353
+(42424) accepted ('127.0.0.1', 43222)
+127.0.0.1 - - [16/Nov/2026 18:27:16] "GET /telemetry/stats?since=416 HTTP/1.1" 200 20685 0.000558
+(42424) accepted ('127.0.0.1', 43224)
+127.0.0.1 - - [16/Nov/2026 18:27:16] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000294
+(42424) accepted ('127.0.0.1', 43238)
+127.0.0.1 - - [16/Nov/2026 18:27:17] "GET /sdwan/state HTTP/1.1" 200 689 0.000286
+(42424) accepted ('127.0.0.1', 43252)
+127.0.0.1 - - [16/Nov/2026 18:27:17] "GET /telemetry/stats?since=432 HTTP/1.1" 200 20690 0.000587
+(42424) accepted ('127.0.0.1', 43262)
+127.0.0.1 - - [16/Nov/2026 18:27:17] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000149
+(42424) accepted ('127.0.0.1', 43270)
+127.0.0.1 - - [16/Nov/2026 18:27:18] "GET /sdwan/state HTTP/1.1" 200 688 0.000432
+(42424) accepted ('127.0.0.1', 43272)
+127.0.0.1 - - [16/Nov/2026 18:27:18] "GET /telemetry/stats?since=448 HTTP/1.1" 200 20685 0.000543
+(42424) accepted ('127.0.0.1', 43278)
+127.0.0.1 - - [16/Nov/2026 18:27:18] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000198
+(42424) accepted ('127.0.0.1', 43288)
+127.0.0.1 - - [16/Nov/2026 18:27:19] "GET /sdwan/state HTTP/1.1" 200 689 0.000236
+(42424) accepted ('127.0.0.1', 43296)
+127.0.0.1 - - [16/Nov/2026 18:27:19] "GET /telemetry/stats?since=464 HTTP/1.1" 200 20700 0.000723
+(42424) accepted ('127.0.0.1', 43308)
+127.0.0.1 - - [16/Nov/2026 18:27:19] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000232
+(42424) accepted ('127.0.0.1', 43318)
+127.0.0.1 - - [16/Nov/2026 18:27:20] "GET /sdwan/state HTTP/1.1" 200 688 0.000399
+(42424) accepted ('127.0.0.1', 43328)
+127.0.0.1 - - [16/Nov/2026 18:27:20] "GET /telemetry/stats?since=480 HTTP/1.1" 200 20724 0.000892
+(42424) accepted ('127.0.0.1', 43332)
+127.0.0.1 - - [16/Nov/2026 18:27:20] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000162
+(42424) accepted ('127.0.0.1', 43348)
+127.0.0.1 - - [16/Nov/2026 18:27:21] "GET /sdwan/state HTTP/1.1" 200 689 0.000314
+(42424) accepted ('127.0.0.1', 43356)
+127.0.0.1 - - [16/Nov/2026 18:27:21] "GET /telemetry/stats?since=496 HTTP/1.1" 200 20726 0.000603
+(42424) accepted ('127.0.0.1', 43360)
+127.0.0.1 - - [16/Nov/2026 18:27:21] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000151
+(42424) accepted ('127.0.0.1', 53692)
+127.0.0.1 - - [16/Nov/2026 18:27:22] "GET /sdwan/state HTTP/1.1" 200 689 0.000365
+(42424) accepted ('127.0.0.1', 53698)
+127.0.0.1 - - [16/Nov/2026 18:27:22] "GET /telemetry/stats?since=512 HTTP/1.1" 200 20726 0.000894
+(42424) accepted ('127.0.0.1', 53712)
+127.0.0.1 - - [16/Nov/2026 18:27:22] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000154
+(42424) accepted ('127.0.0.1', 53718)
+127.0.0.1 - - [16/Nov/2026 18:27:23] "GET /sdwan/state HTTP/1.1" 200 689 0.000195
+(42424) accepted ('127.0.0.1', 53730)
+127.0.0.1 - - [16/Nov/2026 18:27:23] "GET /telemetry/stats?since=528 HTTP/1.1" 200 20726 0.000507
+(42424) accepted ('127.0.0.1', 53732)
+127.0.0.1 - - [16/Nov/2026 18:27:23] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000237
+(42424) accepted ('127.0.0.1', 53734)
+127.0.0.1 - - [16/Nov/2026 18:27:24] "GET /sdwan/state HTTP/1.1" 200 689 0.000214
+(42424) accepted ('127.0.0.1', 53738)
+127.0.0.1 - - [16/Nov/2026 18:27:24] "GET /telemetry/stats?since=544 HTTP/1.1" 200 20715 0.000525
+(42424) accepted ('127.0.0.1', 53744)
+127.0.0.1 - - [16/Nov/2026 18:27:24] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000150
+(42424) accepted ('127.0.0.1', 53752)
+127.0.0.1 - - [16/Nov/2026 18:27:25] "GET /sdwan/state HTTP/1.1" 200 689 0.000251
+(42424) accepted ('127.0.0.1', 53760)
+127.0.0.1 - - [16/Nov/2026 18:27:25] "GET /telemetry/stats?since=560 HTTP/1.1" 200 20709 0.000850
+(42424) accepted ('127.0.0.1', 53768)
+127.0.0.1 - - [16/Nov/2026 18:27:25] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000205
+(42424) accepted ('127.0.0.1', 53770)
+127.0.0.1 - - [16/Nov/2026 18:27:26] "GET /sdwan/state HTTP/1.1" 200 688 0.000268
+(42424) accepted ('127.0.0.1', 53784)
+127.0.0.1 - - [16/Nov/2026 18:27:26] "GET /telemetry/stats?since=576 HTTP/1.1" 200 20713 0.000618
+(42424) accepted ('127.0.0.1', 53788)
+127.0.0.1 - - [16/Nov/2026 18:27:26] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000204
+(42424) accepted ('127.0.0.1', 53804)
+127.0.0.1 - - [16/Nov/2026 18:27:27] "GET /sdwan/state HTTP/1.1" 200 688 0.000199
+(42424) accepted ('127.0.0.1', 53814)
+127.0.0.1 - - [16/Nov/2026 18:27:27] "GET /telemetry/stats?since=592 HTTP/1.1" 200 20715 0.000522
+(42424) accepted ('127.0.0.1', 53824)
+127.0.0.1 - - [16/Nov/2026 18:27:27] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000213
+(42424) accepted ('127.0.0.1', 53828)
+127.0.0.1 - - [16/Nov/2026 18:27:28] "GET /sdwan/state HTTP/1.1" 200 689 0.000390
+(42424) accepted ('127.0.0.1', 53834)
+127.0.0.1 - - [16/Nov/2026 18:27:28] "GET /telemetry/stats?since=608 HTTP/1.1" 200 20718 0.000597
+(42424) accepted ('127.0.0.1', 53836)
+127.0.0.1 - - [16/Nov/2026 18:27:28] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000150
+(42424) accepted ('127.0.0.1', 53850)
+127.0.0.1 - - [16/Nov/2026 18:27:29] "GET /sdwan/state HTTP/1.1" 200 689 0.000359
+(42424) accepted ('127.0.0.1', 53864)
+127.0.0.1 - - [16/Nov/2026 18:27:29] "GET /telemetry/stats?since=624 HTTP/1.1" 200 20715 0.001072
+(42424) accepted ('127.0.0.1', 53868)
+127.0.0.1 - - [16/Nov/2026 18:27:29] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000143
+(42424) accepted ('127.0.0.1', 53878)
+127.0.0.1 - - [16/Nov/2026 18:27:30] "GET /sdwan/state HTTP/1.1" 200 689 0.000311
+(42424) accepted ('127.0.0.1', 53886)
+127.0.0.1 - - [16/Nov/2026 18:27:30] "GET /telemetry/stats?since=640 HTTP/1.1" 200 20713 0.000981
+(42424) accepted ('127.0.0.1', 53888)
+127.0.0.1 - - [16/Nov/2026 18:27:30] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000149
+(42424) accepted ('127.0.0.1', 53894)
+127.0.0.1 - - [16/Nov/2026 18:27:31] "GET /sdwan/state HTTP/1.1" 200 689 0.000359
+(42424) accepted ('127.0.0.1', 53902)
+127.0.0.1 - - [16/Nov/2026 18:27:31] "GET /telemetry/stats?since=656 HTTP/1.1" 200 20714 0.000542
+(42424) accepted ('127.0.0.1', 53916)
+127.0.0.1 - - [16/Nov/2026 18:27:31] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000147
+(42424) accepted ('127.0.0.1', 34982)
+127.0.0.1 - - [16/Nov/2026 18:27:32] "GET /sdwan/state HTTP/1.1" 200 689 0.000300
+(42424) accepted ('127.0.0.1', 34996)
+127.0.0.1 - - [16/Nov/2026 18:27:32] "GET /telemetry/stats?since=672 HTTP/1.1" 200 20714 0.000576
+(42424) accepted ('127.0.0.1', 35006)
+127.0.0.1 - - [16/Nov/2026 18:27:32] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000216
+(42424) accepted ('127.0.0.1', 35010)
+127.0.0.1 - - [16/Nov/2026 18:27:33] "GET /sdwan/state HTTP/1.1" 200 689 0.000300
+(42424) accepted ('127.0.0.1', 35024)
+127.0.0.1 - - [16/Nov/2026 18:27:33] "GET /telemetry/stats?since=688 HTTP/1.1" 200 20711 0.000580
+(42424) accepted ('127.0.0.1', 35026)
+127.0.0.1 - - [16/Nov/2026 18:27:33] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000235
+(42424) accepted ('127.0.0.1', 35040)
+127.0.0.1 - - [16/Nov/2026 18:27:34] "GET /sdwan/state HTTP/1.1" 200 689 0.000293
+(42424) accepted ('127.0.0.1', 35056)
+127.0.0.1 - - [16/Nov/2026 18:27:34] "GET /telemetry/stats?since=704 HTTP/1.1" 200 20709 0.000924
+(42424) accepted ('127.0.0.1', 35068)
+127.0.0.1 - - [16/Nov/2026 18:27:34] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000199
+(42424) accepted ('127.0.0.1', 35074)
+127.0.0.1 - - [16/Nov/2026 18:27:35] "GET /sdwan/state HTTP/1.1" 200 689 0.000314
+(42424) accepted ('127.0.0.1', 35078)
+127.0.0.1 - - [16/Nov/2026 18:27:35] "GET /telemetry/stats?since=720 HTTP/1.1" 200 20735 0.001074
+(42424) accepted ('127.0.0.1', 35080)
+127.0.0.1 - - [16/Nov/2026 18:27:35] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000202
+(42424) accepted ('127.0.0.1', 35090)
+127.0.0.1 - - [16/Nov/2026 18:27:36] "GET /sdwan/state HTTP/1.1" 200 688 0.000205
+(42424) accepted ('127.0.0.1', 35094)
+127.0.0.1 - - [16/Nov/2026 18:27:36] "GET /telemetry/stats?since=736 HTTP/1.1" 200 20736 0.000941
+(42424) accepted ('127.0.0.1', 35096)
+127.0.0.1 - - [16/Nov/2026 18:27:36] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000138
+(42424) accepted ('127.0.0.1', 35102)
+127.0.0.1 - - [16/Nov/2026 18:27:37] "GET /sdwan/state HTTP/1.1" 200 688 0.000282
+(42424) accepted ('127.0.0.1', 35108)
+127.0.0.1 - - [16/Nov/2026 18:27:37] "GET /telemetry/stats?since=752 HTTP/1.1" 200 20741 0.000633
+(42424) accepted ('127.0.0.1', 35116)
+127.0.0.1 - - [16/Nov/2026 18:27:37] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000160
+(42424) accepted ('127.0.0.1', 35118)
+127.0.0.1 - - [16/Nov/2026 18:27:38] "GET /sdwan/state HTTP/1.1" 200 689 0.001267
+(42424) accepted ('127.0.0.1', 35120)
+127.0.0.1 - - [16/Nov/2026 18:27:38] "GET /telemetry/stats?since=768 HTTP/1.1" 200 20745 0.001058
+(42424) accepted ('127.0.0.1', 35122)
+127.0.0.1 - - [16/Nov/2026 18:27:38] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000213
+(42424) accepted ('127.0.0.1', 35136)
+127.0.0.1 - - [16/Nov/2026 18:27:39] "GET /sdwan/state HTTP/1.1" 200 689 0.000383
+(42424) accepted ('127.0.0.1', 35138)
+127.0.0.1 - - [16/Nov/2026 18:27:39] "GET /telemetry/stats?since=784 HTTP/1.1" 200 20740 0.000575
+(42424) accepted ('127.0.0.1', 35152)
+127.0.0.1 - - [16/Nov/2026 18:27:39] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000148
+(42424) accepted ('127.0.0.1', 35166)
+127.0.0.1 - - [16/Nov/2026 18:27:40] "GET /sdwan/state HTTP/1.1" 200 689 0.000281
+(42424) accepted ('127.0.0.1', 35180)
+127.0.0.1 - - [16/Nov/2026 18:27:40] "GET /telemetry/stats?since=800 HTTP/1.1" 200 20739 0.000733
+(42424) accepted ('127.0.0.1', 35186)
+127.0.0.1 - - [16/Nov/2026 18:27:40] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000334
+(42424) accepted ('127.0.0.1', 35192)
+127.0.0.1 - - [16/Nov/2026 18:27:41] "GET /sdwan/state HTTP/1.1" 200 689 0.000234
+(42424) accepted ('127.0.0.1', 35194)
+127.0.0.1 - - [16/Nov/2026 18:27:41] "GET /telemetry/stats?since=816 HTTP/1.1" 200 20746 0.000606
+(42424) accepted ('127.0.0.1', 35196)
+127.0.0.1 - - [16/Nov/2026 18:27:41] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000152
+(42424) accepted ('127.0.0.1', 42560)
+127.0.0.1 - - [16/Nov/2026 18:27:42] "GET /sdwan/state HTTP/1.1" 200 687 0.000232
+(42424) accepted ('127.0.0.1', 42572)
+127.0.0.1 - - [16/Nov/2026 18:27:42] "GET /telemetry/stats?since=832 HTTP/1.1" 200 20758 0.000620
+(42424) accepted ('127.0.0.1', 42586)
+127.0.0.1 - - [16/Nov/2026 18:27:42] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000144
+(42424) accepted ('127.0.0.1', 42590)
+127.0.0.1 - - [16/Nov/2026 18:27:43] "GET /sdwan/state HTTP/1.1" 200 688 0.000316
+(42424) accepted ('127.0.0.1', 42606)
+127.0.0.1 - - [16/Nov/2026 18:27:43] "GET /telemetry/stats?since=848 HTTP/1.1" 200 20765 0.001180
+(42424) accepted ('127.0.0.1', 42618)
+127.0.0.1 - - [16/Nov/2026 18:27:43] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000145
+(42424) accepted ('127.0.0.1', 42630)
+127.0.0.1 - - [16/Nov/2026 18:27:44] "GET /sdwan/state HTTP/1.1" 200 689 0.000301
+(42424) accepted ('127.0.0.1', 42634)
+127.0.0.1 - - [16/Nov/2026 18:27:44] "GET /telemetry/stats?since=864 HTTP/1.1" 200 20781 0.000613
+(42424) accepted ('127.0.0.1', 42650)
+127.0.0.1 - - [16/Nov/2026 18:27:44] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000213
+(42424) accepted ('127.0.0.1', 42666)
+127.0.0.1 - - [16/Nov/2026 18:27:45] "GET /sdwan/state HTTP/1.1" 200 689 0.000303
+(42424) accepted ('127.0.0.1', 42672)
+127.0.0.1 - - [16/Nov/2026 18:27:45] "GET /telemetry/stats?since=880 HTTP/1.1" 200 20800 0.000625
+(42424) accepted ('127.0.0.1', 42684)
+127.0.0.1 - - [16/Nov/2026 18:27:45] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000198
+(42424) accepted ('127.0.0.1', 42690)
+127.0.0.1 - - [16/Nov/2026 18:27:46] "GET /sdwan/state HTTP/1.1" 200 689 0.000301
+(42424) accepted ('127.0.0.1', 42696)
+127.0.0.1 - - [16/Nov/2026 18:27:46] "GET /telemetry/stats?since=896 HTTP/1.1" 200 20800 0.000653
+(42424) accepted ('127.0.0.1', 42704)
+127.0.0.1 - - [16/Nov/2026 18:27:46] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000200
+(42424) accepted ('127.0.0.1', 42718)
+127.0.0.1 - - [16/Nov/2026 18:27:47] "GET /sdwan/state HTTP/1.1" 200 689 0.000302
+(42424) accepted ('127.0.0.1', 42732)
+127.0.0.1 - - [16/Nov/2026 18:27:47] "GET /telemetry/stats?since=912 HTTP/1.1" 200 20799 0.000610
+(42424) accepted ('127.0.0.1', 42736)
+127.0.0.1 - - [16/Nov/2026 18:27:47] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000279
+(42424) accepted ('127.0.0.1', 42742)
+127.0.0.1 - - [16/Nov/2026 18:27:48] "GET /sdwan/state HTTP/1.1" 200 688 0.000297
+(42424) accepted ('127.0.0.1', 42748)
+127.0.0.1 - - [16/Nov/2026 18:27:48] "GET /telemetry/stats?since=928 HTTP/1.1" 200 20807 0.000749
+(42424) accepted ('127.0.0.1', 42752)
+127.0.0.1 - - [16/Nov/2026 18:27:48] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000148
+(42424) accepted ('127.0.0.1', 42756)
+127.0.0.1 - - [16/Nov/2026 18:27:49] "GET /sdwan/state HTTP/1.1" 200 689 0.000244
+(42424) accepted ('127.0.0.1', 42764)
+127.0.0.1 - - [16/Nov/2026 18:27:49] "GET /telemetry/stats?since=944 HTTP/1.1" 200 20808 0.000632
+(42424) accepted ('127.0.0.1', 42778)
+127.0.0.1 - - [16/Nov/2026 18:27:49] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000159
+(42424) accepted ('127.0.0.1', 42792)
+127.0.0.1 - - [16/Nov/2026 18:27:50] "GET /sdwan/state HTTP/1.1" 200 689 0.000326
+(42424) accepted ('127.0.0.1', 42798)
+127.0.0.1 - - [16/Nov/2026 18:27:50] "GET /telemetry/stats?since=960 HTTP/1.1" 200 20804 0.000599
+(42424) accepted ('127.0.0.1', 42806)
+127.0.0.1 - - [16/Nov/2026 18:27:50] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000143
+(42424) accepted ('127.0.0.1', 42808)
+127.0.0.1 - - [16/Nov/2026 18:27:51] "GET /sdwan/state HTTP/1.1" 200 689 0.000321
+(42424) accepted ('127.0.0.1', 42820)
+127.0.0.1 - - [16/Nov/2026 18:27:51] "GET /telemetry/stats?since=976 HTTP/1.1" 200 20803 0.000623
+(42424) accepted ('127.0.0.1', 42836)
+127.0.0.1 - - [16/Nov/2026 18:27:51] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000141
+(42424) accepted ('127.0.0.1', 51280)
+127.0.0.1 - - [16/Nov/2026 18:27:52] "GET /sdwan/state HTTP/1.1" 200 689 0.000252
+(42424) accepted ('127.0.0.1', 51294)
+127.0.0.1 - - [16/Nov/2026 18:27:52] "GET /telemetry/stats?since=992 HTTP/1.1" 200 20820 0.000669
+(42424) accepted ('127.0.0.1', 51310)
+127.0.0.1 - - [16/Nov/2026 18:27:52] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000253
+(42424) accepted ('127.0.0.1', 51322)
+127.0.0.1 - - [16/Nov/2026 18:27:53] "GET /sdwan/state HTTP/1.1" 200 690 0.000482
+(42424) accepted ('127.0.0.1', 51330)
+127.0.0.1 - - [16/Nov/2026 18:27:53] "GET /telemetry/stats?since=1008 HTTP/1.1" 200 20830 0.001017
+(42424) accepted ('127.0.0.1', 51340)
+127.0.0.1 - - [16/Nov/2026 18:27:53] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000230
+(42424) accepted ('127.0.0.1', 51350)
+127.0.0.1 - - [16/Nov/2026 18:27:54] "GET /sdwan/state HTTP/1.1" 200 690 0.000218
+(42424) accepted ('127.0.0.1', 51358)
+127.0.0.1 - - [16/Nov/2026 18:27:54] "GET /telemetry/stats?since=1024 HTTP/1.1" 200 20829 0.000774
+(42424) accepted ('127.0.0.1', 51374)
+127.0.0.1 - - [16/Nov/2026 18:27:54] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000153
+(42424) accepted ('127.0.0.1', 51382)
+127.0.0.1 - - [16/Nov/2026 18:27:55] "GET /sdwan/state HTTP/1.1" 200 690 0.000308
+(42424) accepted ('127.0.0.1', 51392)
+127.0.0.1 - - [16/Nov/2026 18:27:55] "GET /telemetry/stats?since=1040 HTTP/1.1" 200 20829 0.001061
+(42424) accepted ('127.0.0.1', 51408)
+127.0.0.1 - - [16/Nov/2026 18:27:55] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000151
+(42424) accepted ('127.0.0.1', 51414)
+127.0.0.1 - - [16/Nov/2026 18:27:56] "GET /sdwan/state HTTP/1.1" 200 690 0.000241
+(42424) accepted ('127.0.0.1', 51430)
+127.0.0.1 - - [16/Nov/2026 18:27:56] "GET /telemetry/stats?since=1056 HTTP/1.1" 200 20830 0.000709
+(42424) accepted ('127.0.0.1', 51436)
+127.0.0.1 - - [16/Nov/2026 18:27:56] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000164
+(42424) accepted ('127.0.0.1', 51444)
+127.0.0.1 - - [16/Nov/2026 18:27:57] "GET /sdwan/state HTTP/1.1" 200 689 0.000335
+(42424) accepted ('127.0.0.1', 51452)
+127.0.0.1 - - [16/Nov/2026 18:27:57] "GET /telemetry/stats?since=1072 HTTP/1.1" 200 20828 0.000855
+(42424) accepted ('127.0.0.1', 51462)
+127.0.0.1 - - [16/Nov/2026 18:27:57] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000216
+(42424) accepted ('127.0.0.1', 51468)
+127.0.0.1 - - [16/Nov/2026 18:27:58] "GET /sdwan/state HTTP/1.1" 200 690 0.000205
+(42424) accepted ('127.0.0.1', 51472)
+127.0.0.1 - - [16/Nov/2026 18:27:58] "GET /telemetry/stats?since=1088 HTTP/1.1" 200 20825 0.000668
+(42424) accepted ('127.0.0.1', 51482)
+127.0.0.1 - - [16/Nov/2026 18:27:58] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000214
+(42424) accepted ('127.0.0.1', 51492)
+127.0.0.1 - - [16/Nov/2026 18:27:59] "GET /sdwan/state HTTP/1.1" 200 690 0.000252
+(42424) accepted ('127.0.0.1', 51500)
+127.0.0.1 - - [16/Nov/2026 18:27:59] "GET /telemetry/stats?since=1104 HTTP/1.1" 200 20826 0.000774
+(42424) accepted ('127.0.0.1', 51502)
+127.0.0.1 - - [16/Nov/2026 18:27:59] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000199
+(42424) accepted ('127.0.0.1', 51516)
+127.0.0.1 - - [16/Nov/2026 18:28:00] "GET /sdwan/state HTTP/1.1" 200 690 0.000204
+(42424) accepted ('127.0.0.1', 51524)
+127.0.0.1 - - [16/Nov/2026 18:28:00] "GET /telemetry/stats?since=1120 HTTP/1.1" 200 20830 0.000999
+(42424) accepted ('127.0.0.1', 51540)
+127.0.0.1 - - [16/Nov/2026 18:28:00] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000149
+(42424) accepted ('127.0.0.1', 51548)
+127.0.0.1 - - [16/Nov/2026 18:28:01] "GET /sdwan/state HTTP/1.1" 200 690 0.000305
+(42424) accepted ('127.0.0.1', 51562)
+127.0.0.1 - - [16/Nov/2026 18:28:01] "GET /telemetry/stats?since=1136 HTTP/1.1" 200 20826 0.001050
+(42424) accepted ('127.0.0.1', 51578)
+127.0.0.1 - - [16/Nov/2026 18:28:01] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000314
+(42424) accepted ('127.0.0.1', 43858)
+127.0.0.1 - - [16/Nov/2026 18:28:02] "GET /sdwan/state HTTP/1.1" 200 690 0.000247
+(42424) accepted ('127.0.0.1', 43872)
+127.0.0.1 - - [16/Nov/2026 18:28:02] "GET /telemetry/stats?since=1152 HTTP/1.1" 200 20832 0.000803
+(42424) accepted ('127.0.0.1', 43886)
+127.0.0.1 - - [16/Nov/2026 18:28:02] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000171
+(42424) accepted ('127.0.0.1', 43890)
+127.0.0.1 - - [16/Nov/2026 18:28:03] "GET /sdwan/state HTTP/1.1" 200 690 0.000231
+(42424) accepted ('127.0.0.1', 43906)
+127.0.0.1 - - [16/Nov/2026 18:28:03] "GET /telemetry/stats?since=1168 HTTP/1.1" 200 20828 0.000779
+(42424) accepted ('127.0.0.1', 43918)
+127.0.0.1 - - [16/Nov/2026 18:28:03] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000141
+(42424) accepted ('127.0.0.1', 43924)
+127.0.0.1 - - [16/Nov/2026 18:28:04] "GET /sdwan/state HTTP/1.1" 200 688 0.000328
+(42424) accepted ('127.0.0.1', 43934)
+127.0.0.1 - - [16/Nov/2026 18:28:04] "GET /telemetry/stats?since=1184 HTTP/1.1" 200 20830 0.000716
+(42424) accepted ('127.0.0.1', 43942)
+127.0.0.1 - - [16/Nov/2026 18:28:04] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000144
+(42424) accepted ('127.0.0.1', 43950)
+127.0.0.1 - - [16/Nov/2026 18:28:05] "GET /sdwan/state HTTP/1.1" 200 689 0.000208
+(42424) accepted ('127.0.0.1', 43952)
+127.0.0.1 - - [16/Nov/2026 18:28:05] "GET /telemetry/stats?since=1200 HTTP/1.1" 200 20837 0.000866
+(42424) accepted ('127.0.0.1', 43956)
+127.0.0.1 - - [16/Nov/2026 18:28:05] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000145
+(42424) accepted ('127.0.0.1', 43964)
+127.0.0.1 - - [16/Nov/2026 18:28:06] "GET /sdwan/state HTTP/1.1" 200 689 0.000316
+(42424) accepted ('127.0.0.1', 43978)
+127.0.0.1 - - [16/Nov/2026 18:28:06] "GET /telemetry/stats?since=1216 HTTP/1.1" 200 20840 0.001070
+(42424) accepted ('127.0.0.1', 43980)
+127.0.0.1 - - [16/Nov/2026 18:28:06] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000296
+(42424) accepted ('127.0.0.1', 43984)
+127.0.0.1 - - [16/Nov/2026 18:28:07] "GET /sdwan/state HTTP/1.1" 200 690 0.000369
+(42424) accepted ('127.0.0.1', 43992)
+127.0.0.1 - - [16/Nov/2026 18:28:07] "GET /telemetry/stats?since=1232 HTTP/1.1" 200 20833 0.001080
+(42424) accepted ('127.0.0.1', 44006)
+127.0.0.1 - - [16/Nov/2026 18:28:07] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000223
+(42424) accepted ('127.0.0.1', 44008)
+127.0.0.1 - - [16/Nov/2026 18:28:08] "GET /sdwan/state HTTP/1.1" 200 690 0.000309
+(42424) accepted ('127.0.0.1', 44016)
+127.0.0.1 - - [16/Nov/2026 18:28:08] "GET /telemetry/stats?since=1248 HTTP/1.1" 200 20838 0.000915
+(42424) accepted ('127.0.0.1', 44030)
+127.0.0.1 - - [16/Nov/2026 18:28:08] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000231
+(42424) accepted ('127.0.0.1', 44046)
+127.0.0.1 - - [16/Nov/2026 18:28:09] "GET /sdwan/state HTTP/1.1" 200 690 0.000305
+(42424) accepted ('127.0.0.1', 44056)
+127.0.0.1 - - [16/Nov/2026 18:28:09] "GET /telemetry/stats?since=1264 HTTP/1.1" 200 20839 0.001030
+(42424) accepted ('127.0.0.1', 44058)
+127.0.0.1 - - [16/Nov/2026 18:28:09] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000272
+(42424) accepted ('127.0.0.1', 44060)
+127.0.0.1 - - [16/Nov/2026 18:28:10] "GET /sdwan/state HTTP/1.1" 200 690 0.000256
+(42424) accepted ('127.0.0.1', 44062)
+127.0.0.1 - - [16/Nov/2026 18:28:10] "GET /telemetry/stats?since=1280 HTTP/1.1" 200 20840 0.000761
+(42424) accepted ('127.0.0.1', 44076)
+127.0.0.1 - - [16/Nov/2026 18:28:10] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000171
+(42424) accepted ('127.0.0.1', 44086)
+127.0.0.1 - - [16/Nov/2026 18:28:11] "GET /sdwan/state HTTP/1.1" 200 690 0.000229
+(42424) accepted ('127.0.0.1', 44100)
+127.0.0.1 - - [16/Nov/2026 18:28:11] "GET /telemetry/stats?since=1296 HTTP/1.1" 200 20838 0.000701
+(42424) accepted ('127.0.0.1', 44114)
+127.0.0.1 - - [16/Nov/2026 18:28:11] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000155
+(42424) accepted ('127.0.0.1', 53932)
+127.0.0.1 - - [16/Nov/2026 18:28:12] "GET /sdwan/state HTTP/1.1" 200 690 0.000236
+(42424) accepted ('127.0.0.1', 53936)
+127.0.0.1 - - [16/Nov/2026 18:28:12] "GET /telemetry/stats?since=1312 HTTP/1.1" 200 20841 0.000683
+(42424) accepted ('127.0.0.1', 53948)
+127.0.0.1 - - [16/Nov/2026 18:28:12] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000192
+(42424) accepted ('127.0.0.1', 53956)
+127.0.0.1 - - [16/Nov/2026 18:28:13] "GET /sdwan/state HTTP/1.1" 200 690 0.000221
+(42424) accepted ('127.0.0.1', 53970)
+127.0.0.1 - - [16/Nov/2026 18:28:13] "GET /telemetry/stats?since=1328 HTTP/1.1" 200 20837 0.000832
+(42424) accepted ('127.0.0.1', 53984)
+127.0.0.1 - - [16/Nov/2026 18:28:13] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000214
+(42424) accepted ('127.0.0.1', 53986)
+127.0.0.1 - - [16/Nov/2026 18:28:14] "GET /sdwan/state HTTP/1.1" 200 690 0.000232
+(42424) accepted ('127.0.0.1', 53996)
+127.0.0.1 - - [16/Nov/2026 18:28:14] "GET /telemetry/stats?since=1344 HTTP/1.1" 200 20842 0.000750
+(42424) accepted ('127.0.0.1', 54010)
+127.0.0.1 - - [16/Nov/2026 18:28:14] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000185
+(42424) accepted ('127.0.0.1', 54020)
+127.0.0.1 - - [16/Nov/2026 18:28:15] "GET /sdwan/state HTTP/1.1" 200 690 0.000249
+(42424) accepted ('127.0.0.1', 54024)
+127.0.0.1 - - [16/Nov/2026 18:28:15] "GET /telemetry/stats?since=1360 HTTP/1.1" 200 20843 0.000724
+(42424) accepted ('127.0.0.1', 54026)
+127.0.0.1 - - [16/Nov/2026 18:28:15] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000177
+(42424) accepted ('127.0.0.1', 54030)
+127.0.0.1 - - [16/Nov/2026 18:28:16] "GET /sdwan/state HTTP/1.1" 200 688 0.000322
+(42424) accepted ('127.0.0.1', 54036)
+127.0.0.1 - - [16/Nov/2026 18:28:16] "GET /telemetry/stats?since=1376 HTTP/1.1" 200 20846 0.000724
+(42424) accepted ('127.0.0.1', 54050)
+127.0.0.1 - - [16/Nov/2026 18:28:16] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000595
+(42424) accepted ('127.0.0.1', 54060)
+127.0.0.1 - - [16/Nov/2026 18:28:17] "GET /sdwan/state HTTP/1.1" 200 690 0.000311
+(42424) accepted ('127.0.0.1', 54064)
+127.0.0.1 - - [16/Nov/2026 18:28:17] "GET /telemetry/stats?since=1392 HTTP/1.1" 200 20843 0.000760
+(42424) accepted ('127.0.0.1', 54074)
+127.0.0.1 - - [16/Nov/2026 18:28:17] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000172
+(42424) accepted ('127.0.0.1', 54078)
+127.0.0.1 - - [16/Nov/2026 18:28:18] "GET /sdwan/state HTTP/1.1" 200 689 0.000299
+(42424) accepted ('127.0.0.1', 54086)
+127.0.0.1 - - [16/Nov/2026 18:28:18] "GET /telemetry/stats?since=1408 HTTP/1.1" 200 20842 0.000709
+(42424) accepted ('127.0.0.1', 54090)
+127.0.0.1 - - [16/Nov/2026 18:28:18] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000150
+(42424) accepted ('127.0.0.1', 54096)
+127.0.0.1 - - [16/Nov/2026 18:28:19] "GET /sdwan/state HTTP/1.1" 200 690 0.000208
+(42424) accepted ('127.0.0.1', 54108)
+127.0.0.1 - - [16/Nov/2026 18:28:19] "GET /telemetry/stats?since=1424 HTTP/1.1" 200 20837 0.000701
+(42424) accepted ('127.0.0.1', 54118)
+127.0.0.1 - - [16/Nov/2026 18:28:19] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000283
+(42424) accepted ('127.0.0.1', 54120)
+127.0.0.1 - - [16/Nov/2026 18:28:20] "GET /sdwan/state HTTP/1.1" 200 690 0.000220
+(42424) accepted ('127.0.0.1', 54134)
+127.0.0.1 - - [16/Nov/2026 18:28:20] "GET /telemetry/stats?since=1440 HTTP/1.1" 200 20846 0.000657
+(42424) accepted ('127.0.0.1', 54150)
+127.0.0.1 - - [16/Nov/2026 18:28:20] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000371
+(42424) accepted ('127.0.0.1', 54152)
+127.0.0.1 - - [16/Nov/2026 18:28:21] "GET /sdwan/state HTTP/1.1" 200 689 0.000284
+(42424) accepted ('127.0.0.1', 54162)
+127.0.0.1 - - [16/Nov/2026 18:28:21] "GET /telemetry/stats?since=1456 HTTP/1.1" 200 20847 0.001121
+(42424) accepted ('127.0.0.1', 54174)
+127.0.0.1 - - [16/Nov/2026 18:28:21] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000146
+(42424) accepted ('127.0.0.1', 34334)
+127.0.0.1 - - [16/Nov/2026 18:28:22] "GET /sdwan/state HTTP/1.1" 200 690 0.000408
+(42424) accepted ('127.0.0.1', 34344)
+127.0.0.1 - - [16/Nov/2026 18:28:22] "GET /telemetry/stats?since=1472 HTTP/1.1" 200 20845 0.000726
+(42424) accepted ('127.0.0.1', 34346)
+127.0.0.1 - - [16/Nov/2026 18:28:22] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000176
+(42424) accepted ('127.0.0.1', 34356)
+127.0.0.1 - - [16/Nov/2026 18:28:23] "GET /sdwan/state HTTP/1.1" 200 689 0.000239
+(42424) accepted ('127.0.0.1', 34358)
+127.0.0.1 - - [16/Nov/2026 18:28:23] "GET /telemetry/stats?since=1488 HTTP/1.1" 200 20844 0.000786
+(42424) accepted ('127.0.0.1', 34366)
+127.0.0.1 - - [16/Nov/2026 18:28:23] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000190
+(42424) accepted ('127.0.0.1', 34376)
+127.0.0.1 - - [16/Nov/2026 18:28:24] "GET /sdwan/state HTTP/1.1" 200 690 0.000295
+(42424) accepted ('127.0.0.1', 34388)
+127.0.0.1 - - [16/Nov/2026 18:28:24] "GET /telemetry/stats?since=1504 HTTP/1.1" 200 20841 0.000986
+(42424) accepted ('127.0.0.1', 34398)
+127.0.0.1 - - [16/Nov/2026 18:28:24] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000207
+(42424) accepted ('127.0.0.1', 34414)
+127.0.0.1 - - [16/Nov/2026 18:28:25] "GET /sdwan/state HTTP/1.1" 200 690 0.000251
+(42424) accepted ('127.0.0.1', 34416)
+127.0.0.1 - - [16/Nov/2026 18:28:25] "GET /telemetry/stats?since=1520 HTTP/1.1" 200 20845 0.000722
+(42424) accepted ('127.0.0.1', 34428)
+127.0.0.1 - - [16/Nov/2026 18:28:25] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000171
+(42424) accepted ('127.0.0.1', 34440)
+127.0.0.1 - - [16/Nov/2026 18:28:26] "GET /sdwan/state HTTP/1.1" 200 690 0.000206
+(42424) accepted ('127.0.0.1', 34450)
+127.0.0.1 - - [16/Nov/2026 18:28:26] "GET /telemetry/stats?since=1536 HTTP/1.1" 200 20841 0.000674
+(42424) accepted ('127.0.0.1', 34460)
+127.0.0.1 - - [16/Nov/2026 18:28:26] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000153
+(42424) accepted ('127.0.0.1', 34472)
+127.0.0.1 - - [16/Nov/2026 18:28:27] "GET /sdwan/state HTTP/1.1" 200 688 0.000209
+(42424) accepted ('127.0.0.1', 34476)
+127.0.0.1 - - [16/Nov/2026 18:28:27] "GET /telemetry/stats?since=1552 HTTP/1.1" 200 20843 0.000662
+(42424) accepted ('127.0.0.1', 34492)
+127.0.0.1 - - [16/Nov/2026 18:28:27] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000146
+(42424) accepted ('127.0.0.1', 34494)
+127.0.0.1 - - [16/Nov/2026 18:28:28] "GET /sdwan/state HTTP/1.1" 200 690 0.000254
+(42424) accepted ('127.0.0.1', 34498)
+127.0.0.1 - - [16/Nov/2026 18:28:28] "GET /telemetry/stats?since=1568 HTTP/1.1" 200 20853 0.000747
+(42424) accepted ('127.0.0.1', 34502)
+127.0.0.1 - - [16/Nov/2026 18:28:28] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000174
+(42424) accepted ('127.0.0.1', 34518)
+127.0.0.1 - - [16/Nov/2026 18:28:29] "GET /sdwan/state HTTP/1.1" 200 690 0.000321
+(42424) accepted ('127.0.0.1', 34530)
+127.0.0.1 - - [16/Nov/2026 18:28:29] "GET /telemetry/stats?since=1584 HTTP/1.1" 200 20855 0.001102
+(42424) accepted ('127.0.0.1', 34538)
+127.0.0.1 - - [16/Nov/2026 18:28:29] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000313
+(42424) accepted ('127.0.0.1', 34554)
+127.0.0.1 - - [16/Nov/2026 18:28:30] "GET /sdwan/state HTTP/1.1" 200 690 0.000265
+(42424) accepted ('127.0.0.1', 34562)
+127.0.0.1 - - [16/Nov/2026 18:28:30] "GET /telemetry/stats?since=1600 HTTP/1.1" 200 20940 0.000714
+(42424) accepted ('127.0.0.1', 34572)
+127.0.0.1 - - [16/Nov/2026 18:28:30] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000163
+(42424) accepted ('127.0.0.1', 34588)
+127.0.0.1 - - [16/Nov/2026 18:28:31] "GET /sdwan/state HTTP/1.1" 200 689 0.000307
+(42424) accepted ('127.0.0.1', 34594)
+127.0.0.1 - - [16/Nov/2026 18:28:31] "GET /telemetry/stats?since=1616 HTTP/1.1" 200 20936 0.001009
+(42424) accepted ('127.0.0.1', 34608)
+127.0.0.1 - - [16/Nov/2026 18:28:31] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.001451
+(42424) accepted ('127.0.0.1', 59838)
+127.0.0.1 - - [16/Nov/2026 18:28:32] "GET /sdwan/state HTTP/1.1" 200 690 0.000225
+(42424) accepted ('127.0.0.1', 59842)
+127.0.0.1 - - [16/Nov/2026 18:28:32] "GET /telemetry/stats?since=1632 HTTP/1.1" 200 20939 0.000751
+(42424) accepted ('127.0.0.1', 59854)
+127.0.0.1 - - [16/Nov/2026 18:28:32] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000267
+(42424) accepted ('127.0.0.1', 59862)
+127.0.0.1 - - [16/Nov/2026 18:28:33] "GET /sdwan/state HTTP/1.1" 200 690 0.000225
+(42424) accepted ('127.0.0.1', 59868)
+127.0.0.1 - - [16/Nov/2026 18:28:33] "GET /telemetry/stats?since=1648 HTTP/1.1" 200 20941 0.000692
+(42424) accepted ('127.0.0.1', 59870)
+127.0.0.1 - - [16/Nov/2026 18:28:33] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000147
+(42424) accepted ('127.0.0.1', 59886)
+127.0.0.1 - - [16/Nov/2026 18:28:34] "GET /sdwan/state HTTP/1.1" 200 690 0.000208
+(42424) accepted ('127.0.0.1', 59898)
+127.0.0.1 - - [16/Nov/2026 18:28:34] "GET /telemetry/stats?since=1664 HTTP/1.1" 200 20934 0.000690
+(42424) accepted ('127.0.0.1', 59904)
+127.0.0.1 - - [16/Nov/2026 18:28:34] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000140
+(42424) accepted ('127.0.0.1', 59910)
+127.0.0.1 - - [16/Nov/2026 18:28:35] "GET /sdwan/state HTTP/1.1" 200 690 0.000357
+(42424) accepted ('127.0.0.1', 59924)
+127.0.0.1 - - [16/Nov/2026 18:28:35] "GET /telemetry/stats?since=1680 HTTP/1.1" 200 20947 0.000711
+(42424) accepted ('127.0.0.1', 59936)
+127.0.0.1 - - [16/Nov/2026 18:28:35] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000164
+(42424) accepted ('127.0.0.1', 59938)
+127.0.0.1 - - [16/Nov/2026 18:28:36] "GET /sdwan/state HTTP/1.1" 200 689 0.000211
+(42424) accepted ('127.0.0.1', 59940)
+127.0.0.1 - - [16/Nov/2026 18:28:36] "GET /telemetry/stats?since=1696 HTTP/1.1" 200 20942 0.000801
+(42424) accepted ('127.0.0.1', 59952)
+127.0.0.1 - - [16/Nov/2026 18:28:36] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000150
+(42424) accepted ('127.0.0.1', 59962)
+127.0.0.1 - - [16/Nov/2026 18:28:37] "GET /sdwan/state HTTP/1.1" 200 690 0.000308
+(42424) accepted ('127.0.0.1', 59966)
+127.0.0.1 - - [16/Nov/2026 18:28:37] "GET /telemetry/stats?since=1712 HTTP/1.1" 200 20946 0.000775
+(42424) accepted ('127.0.0.1', 59968)
+127.0.0.1 - - [16/Nov/2026 18:28:37] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000219
+(42424) accepted ('127.0.0.1', 59984)
+127.0.0.1 - - [16/Nov/2026 18:28:38] "GET /sdwan/state HTTP/1.1" 200 708 0.000319
+(42424) accepted ('127.0.0.1', 59986)
+127.0.0.1 - - [16/Nov/2026 18:28:38] "GET /telemetry/stats?since=1728 HTTP/1.1" 200 20947 0.001031
+(42424) accepted ('127.0.0.1', 60002)
+127.0.0.1 - - [16/Nov/2026 18:28:38] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000153
+(42424) accepted ('127.0.0.1', 60006)
+127.0.0.1 - - [16/Nov/2026 18:28:39] "GET /sdwan/state HTTP/1.1" 200 708 0.000214
+(42424) accepted ('127.0.0.1', 60018)
+127.0.0.1 - - [16/Nov/2026 18:28:39] "GET /telemetry/stats?since=1744 HTTP/1.1" 200 20945 0.000664
+(42424) accepted ('127.0.0.1', 60030)
+127.0.0.1 - - [16/Nov/2026 18:28:39] "GET /telemetry/events?since=23 HTTP/1.1" 200 175 0.000206
+SWITCH DISCONNECTED sB (dpid 0x2)
+SWITCH DISCONNECTED uMa (dpid 0x11)
+SWITCH DISCONNECTED uLb (dpid 0x32)
+SWITCH DISCONNECTED uLa (dpid 0x31)
+SWITCH DISCONNECTED uIa (dpid 0x21)
+SWITCH DISCONNECTED sA (dpid 0x1)
+SWITCH DISCONNECTED uIb (dpid 0x22)
+SWITCH DISCONNECTED uMb (dpid 0x12)

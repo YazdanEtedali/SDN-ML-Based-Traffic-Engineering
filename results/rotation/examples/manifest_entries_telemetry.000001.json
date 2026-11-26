@@ -1,0 +1,29 @@
+[
+ {
+  "event": "rotated",
+  "file": "telemetry.jsonl",
+  "segment": "telemetry.000001.jsonl",
+  "records": 3833,
+  "bytes": 3188049,
+  "t": 1794731444.2355485
+ },
+ {
+  "event": "compressed",
+  "segment": "telemetry.000001.jsonl",
+  "records": 3833,
+  "bytes": 3188049,
+  "gz_bytes": 143487,
+  "sha256": "ed2bb9c271838a1b3df1d315412ed428ee1bff12bedbf158ae06e57fec390afa",
+  "verified": true,
+  "ratio": 22.22,
+  "cpu_s": 0.087,
+  "wall_s": 0.068,
+  "t": 1794731444.3061328
+ },
+ {
+  "event": "plain_removed_after_verification",
+  "segment": "telemetry.000001.jsonl",
+  "sha256": "ed2bb9c271838a1b3df1d315412ed428ee1bff12bedbf158ae06e57fec390afa",
+  "t": 1794731444.3092062
+ }
+]

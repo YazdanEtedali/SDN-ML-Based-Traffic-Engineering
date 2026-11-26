@@ -1,0 +1,13 @@
+=== expanded v2 pipeline 20261116_153142 mode=all start 15:31:42; run deadline 19:11:40
+free bytes at start: 4655443968
+=== G1 runner integration (15:31:42)
+Report: /home/yazdan/Downloads/mpls/results/runner_selftest/20261116_153142/runner_integration_report.md
+Overall: 42/42 PASS
+=== G2 regression (15:37:33)
+Overall: 55/55 checks PASS
+Overall: 49/49 PASS
+Overall: 31/32 PASS
+  [FAIL] R7 telemetry shows policy applied again after reconcile: {'policy_underlay': 'I', 'applied_underlay_sA': None, 'applied_underlay_sB': None, 'policy_applied': False, 'seconds_since_policy_change': 11.440537214279175}
+Overall: 15/15 PASS
+Summary: /home/yazdan/Downloads/mpls/results/regression/20261116_153733/summary.txt
+=== end 15:46:57: G2 FAILED: missing 'Overall: 32/32 PASS'

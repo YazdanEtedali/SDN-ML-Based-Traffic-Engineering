@@ -1,0 +1,100 @@
+loading app /home/yazdan/Downloads/mpls/controller/sdwan_controller.py
+loading app ryu.controller.ofp_handler
+creating context wsgi
+instantiating app /home/yazdan/Downloads/mpls/controller/sdwan_controller.py of SdwanController
+instantiating app ryu.controller.ofp_handler of OFPHandler
+(24172) wsgi starting up on http://127.0.0.1:8080
+(24172) accepted ('127.0.0.1', 45070)
+127.0.0.1 - - [16/Nov/2026 17:55:09] "GET /sdwan/state HTTP/1.1" 200 480 0.001576
+(24172) accepted ('127.0.0.1', 45076)
+127.0.0.1 - - [16/Nov/2026 17:55:10] "GET /sdwan/state HTTP/1.1" 200 499 0.000287
+FEATURES            sA (reconcile follows)
+SWITCH CONNECTED    sA (dpid 0x1)
+FEATURES            sB (reconcile follows)
+SWITCH CONNECTED    sB (dpid 0x2)
+FEATURES            uIa (reconcile follows)
+SWITCH CONNECTED    uIa (dpid 0x21)
+FEATURES            uIb (reconcile follows)
+RECONCILE sA: installed 9, removed 0, verified True (19.4 ms)
+SWITCH CONNECTED    uIb (dpid 0x22)
+FEATURES            uLa (reconcile follows)
+RECONCILE sB: installed 9, removed 0, verified True (66.5 ms)
+SWITCH CONNECTED    uLa (dpid 0x31)
+FEATURES            uLb (reconcile follows)
+SWITCH CONNECTED    uLb (dpid 0x32)
+RECONCILE uIa: installed 7, removed 0, verified True (73.4 ms)
+FEATURES            uMa (reconcile follows)
+SWITCH CONNECTED    uMa (dpid 0x11)
+RECONCILE uIb: installed 7, removed 0, verified True (91.0 ms)
+FEATURES            uMb (reconcile follows)
+SWITCH CONNECTED    uMb (dpid 0x12)
+RECONCILE uLa: installed 5, removed 0, verified True (50.2 ms)
+RECONCILE uLb: installed 5, removed 0, verified True (3.7 ms)
+RECONCILE uMa: installed 5, removed 0, verified True (6.0 ms)
+RECONCILE uMb: installed 5, removed 0, verified True (4.0 ms)
+(24172) accepted ('127.0.0.1', 48514)
+127.0.0.1 - - [16/Nov/2026 17:55:24] "GET /sdwan/state HTTP/1.1" 200 569 0.000294
+(24172) accepted ('127.0.0.1', 52226)
+RECONCILE sA: installed 0, removed 0, verified True (4.7 ms)
+RECONCILE sB: installed 0, removed 0, verified True (5.1 ms)
+POLICY voip: None -> M (13.8 ms, barriers_ok=True, applied=True)
+127.0.0.1 - - [16/Nov/2026 17:55:39] "POST /sdwan/policy HTTP/1.1" 200 384 0.014371
+(24172) accepted ('127.0.0.1', 42880)
+RECONCILE sA: installed 0, removed 0, verified True (6.3 ms)
+RECONCILE sB: installed 0, removed 0, verified True (3.2 ms)
+POLICY voip: M -> I (516.4 ms, barriers_ok=True, applied=True)
+127.0.0.1 - - [16/Nov/2026 17:55:45] "POST /sdwan/policy HTTP/1.1" 200 414 0.516819
+(24172) accepted ('127.0.0.1', 42882)
+RECONCILE sA: installed 0, removed 0, verified True (4.2 ms)
+RECONCILE sB: installed 0, removed 0, verified True (4.4 ms)
+POLICY voip: I -> L (514.1 ms, barriers_ok=True, applied=True)
+127.0.0.1 - - [16/Nov/2026 17:55:51] "POST /sdwan/policy HTTP/1.1" 200 411 0.514577
+(24172) accepted ('127.0.0.1', 38238)
+RECONCILE sA: installed 0, removed 0, verified True (4.2 ms)
+RECONCILE sB: installed 0, removed 0, verified True (3.4 ms)
+POLICY bulk: None -> M (10.7 ms, barriers_ok=True, applied=True)
+127.0.0.1 - - [16/Nov/2026 17:55:56] "POST /sdwan/policy HTTP/1.1" 200 385 0.011022
+(24172) accepted ('127.0.0.1', 33086)
+RECONCILE sA: installed 0, removed 0, verified True (4.4 ms)
+RECONCILE sB: installed 0, removed 0, verified True (3.5 ms)
+POLICY bulk: M -> I (513.4 ms, barriers_ok=True, applied=True)
+127.0.0.1 - - [16/Nov/2026 17:56:03] "POST /sdwan/policy HTTP/1.1" 200 413 0.513801
+(24172) accepted ('127.0.0.1', 33094)
+RECONCILE sA: installed 0, removed 0, verified True (4.5 ms)
+RECONCILE sB: installed 0, removed 0, verified True (3.4 ms)
+POLICY bulk: I -> L (513.0 ms, barriers_ok=True, applied=True)
+127.0.0.1 - - [16/Nov/2026 17:56:09] "POST /sdwan/policy HTTP/1.1" 200 414 0.513363
+(24172) accepted ('127.0.0.1', 44250)
+RECONCILE sA: installed 0, removed 0, verified True (5.2 ms)
+RECONCILE sB: installed 0, removed 0, verified True (5.1 ms)
+POLICY bulk: L -> M (536.8 ms, barriers_ok=True, applied=True)
+127.0.0.1 - - [16/Nov/2026 17:56:29] "POST /sdwan/policy HTTP/1.1" 200 414 0.537223
+(24172) accepted ('127.0.0.1', 54536)
+RECONCILE sA: installed 0, removed 0, verified True (4.5 ms)
+RECONCILE sB: installed 0, removed 0, verified True (3.5 ms)
+POLICY bulk: M -> I (541.2 ms, barriers_ok=True, applied=True)
+127.0.0.1 - - [16/Nov/2026 17:56:43] "POST /sdwan/policy HTTP/1.1" 200 414 0.541619
+(24172) accepted ('127.0.0.1', 53866)
+RECONCILE sA: installed 0, removed 0, verified True (3.8 ms)
+RECONCILE sB: installed 0, removed 0, verified True (3.5 ms)
+POLICY bulk: I -> L (513.8 ms, barriers_ok=True, applied=True)
+127.0.0.1 - - [16/Nov/2026 17:56:58] "POST /sdwan/policy HTTP/1.1" 200 413 0.514143
+(24172) accepted ('127.0.0.1', 50000)
+127.0.0.1 - - [16/Nov/2026 17:57:13] "GET /sdwan/state HTTP/1.1" 200 690 0.000320
+(24172) accepted ('127.0.0.1', 53960)
+127.0.0.1 - - [16/Nov/2026 17:57:31] "GET /sdwan/state HTTP/1.1" 200 690 0.000224
+(24172) accepted ('127.0.0.1', 56390)
+127.0.0.1 - - [16/Nov/2026 17:57:34] "GET /sdwan/state HTTP/1.1" 200 690 0.000286
+(24172) accepted ('127.0.0.1', 56400)
+RECONCILE sA: installed 0, removed 0, verified True (2.6 ms)
+RECONCILE sB: installed 0, removed 0, verified True (4.2 ms)
+CLEARED class policies (barrier 1.682 ms)
+127.0.0.1 - - [16/Nov/2026 17:57:34] "POST /sdwan/clear_policies HTTP/1.1" 200 160 0.010703
+SWITCH DISCONNECTED sB (dpid 0x2)
+SWITCH DISCONNECTED uMa (dpid 0x11)
+SWITCH DISCONNECTED uLb (dpid 0x32)
+SWITCH DISCONNECTED uLa (dpid 0x31)
+SWITCH DISCONNECTED uIa (dpid 0x21)
+SWITCH DISCONNECTED sA (dpid 0x1)
+SWITCH DISCONNECTED uIb (dpid 0x22)
+SWITCH DISCONNECTED uMb (dpid 0x12)

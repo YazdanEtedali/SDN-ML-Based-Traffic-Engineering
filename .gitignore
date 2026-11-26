@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Raw run data and telemetry (large, regenerable, may hold per-run state)
+*.jsonl
+*.jsonl.gz
+*.jsonl.gz.tmp
+*.pcap
+*.pcapng
+*.log
+runs/
+**/raw/
+**/normalized/
+**/ground_truth*
+
+# Generated dataset tables (large; keep manifests/hashes instead)
+*.parquet
+*.csv.gz
+dataset/out/
+results/**/raw/
+
+# Editor / OS / local
+.vscode/
+.idea/
+*.swp
+.DS_Store
+.env
+*.pem
+*.key

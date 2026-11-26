@@ -1,0 +1,30 @@
+loading app /home/yazdan/Downloads/mpls/phase0/l2_learning_app.py
+loading app ryu.controller.ofp_handler
+instantiating app /home/yazdan/Downloads/mpls/phase0/l2_learning_app.py of Phase0L2LearningSwitch
+instantiating app ryu.controller.ofp_handler of OFPHandler
+SWITCH DISCONNECTED before handshake addr=('127.0.0.1', 34882)
+SWITCH FEATURES     dpid=0000000000000001 OpenFlow version=0x04 (OF1.3=0x04) n_tables=254
+FLOW-MOD table-miss dpid=0000000000000001 -> CONTROLLER
+SWITCH CONNECTED    dpid=0000000000000001 addr=('127.0.0.1', 34888)
+SWITCH FEATURES     dpid=0000000000000002 OpenFlow version=0x04 (OF1.3=0x04) n_tables=254
+FLOW-MOD table-miss dpid=0000000000000002 -> CONTROLLER
+SWITCH CONNECTED    dpid=0000000000000002 addr=('127.0.0.1', 34890)
+MAC LEARNED         dpid=0000000000000002 mac=f6:2e:7f:1c:da:43 port=2
+MAC LEARNED         dpid=0000000000000001 mac=26:29:a9:58:7c:3e port=2
+MAC LEARNED         dpid=0000000000000002 mac=00:00:00:00:00:02 port=1
+MAC LEARNED         dpid=0000000000000001 mac=00:00:00:00:00:02 port=2
+MAC LEARNED         dpid=0000000000000001 mac=00:00:00:00:00:01 port=1
+MAC LEARNED         dpid=0000000000000002 mac=00:00:00:00:00:01 port=2
+FLOW-MOD            dpid=0000000000000002 in_port=1 00:00:00:00:00:02 -> 00:00:00:00:00:01 out_port=2
+FLOW-MOD            dpid=0000000000000001 in_port=2 00:00:00:00:00:02 -> 00:00:00:00:00:01 out_port=1
+FLOW-MOD            dpid=0000000000000001 in_port=1 00:00:00:00:00:01 -> 00:00:00:00:00:02 out_port=2
+FLOW-MOD            dpid=0000000000000002 in_port=2 00:00:00:00:00:01 -> 00:00:00:00:00:02 out_port=1
+PORT STATUS         dpid=0000000000000001 port=1 name=s1-eth1 reason=MODIFY
+PORT STATUS         dpid=0000000000000001 port=1 name=s1-eth1 reason=DELETE
+PORT STATUS         dpid=0000000000000002 port=1 name=s2-eth1 reason=DELETE
+PORT STATUS         dpid=0000000000000001 port=2 name=s1-eth2 reason=MODIFY
+PORT STATUS         dpid=0000000000000001 port=2 name=s1-eth2 reason=DELETE
+PORT STATUS         dpid=0000000000000002 port=2 name=s2-eth2 reason=MODIFY
+PORT STATUS         dpid=0000000000000002 port=2 name=s2-eth2 reason=DELETE
+SWITCH DISCONNECTED dpid=0000000000000001
+SWITCH DISCONNECTED dpid=0000000000000002

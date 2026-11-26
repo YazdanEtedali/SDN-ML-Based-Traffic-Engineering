@@ -1,0 +1,53 @@
+$ /usr/bin/python3 -B /home/yazdan/Downloads/mpls/dataset/runner.py --plan pilot --out /home/yazdan/Downloads/mpls/results/runner_selftest/20261116_180928/fail --matrix /home/yazdan/Downloads/mpls/results/runner_selftest/20261116_180928/matrix_selftest.json --only S0-vM-bI-c2-r5-s1 --inject-failure-after 12
+18:12:59 plan pilot: 1 runs -> /home/yazdan/Downloads/mpls/results/runner_selftest/20261116_180928/fail
+STORAGE OK: 4.49 GB available of 24.65 GB (80.8% used) on /home/yazdan/Downloads/mpls/results/runner_selftest/20261116_180928/fail; run output - [experiment run S0-vM-bI-c2-r5-s1]
+18:12:59 === RUN S0-vM-bI-c2-r5-s1 attempt 1 -> /home/yazdan/Downloads/mpls/results/runner_selftest/20261116_180928/fail/S0-vM-bI-c2-r5-s1__a1
+18:12:59   [S0-vM-bI-c2-r5-s1__a1] start_ryu
+18:12:59   [S0-vM-bI-c2-r5-s1__a1] start_topology
+18:13:12   [S0-vM-bI-c2-r5-s1__a1] assign
+18:13:12   [S0-vM-bI-c2-r5-s1__a1] start_telemetry
+18:13:18   [S0-vM-bI-c2-r5-s1__a1] traffic
+STORAGE OK: 4.49 GB available of 24.65 GB (80.8% used) on /home/yazdan/Downloads/mpls/results/runner_selftest/20261116_180928/fail; run output 1.16 MB [run S0-vM-bI-c2-r5-s1]
+18:13:33   [S0-vM-bI-c2-r5-s1__a1] teardown
+18:13:36 === S0-vM-bI-c2-r5-s1 FAILED: injected failure (test only); 11/20 checks ok; probe windows M (13 of 40 s); probe windows I (13 of 40 s); probe windows L (13 of 40 s); policy voip=M applied on both edges (14/14 records match); policy bulk=I applied on both edges (14/14 records match); voip AB sent >= 98% of 4000 (sent 1202); voip BA sent >= 98% of 4000 (sent 1202); bulk receiver samples cover the traffic period (121 samples, expected 400); bulk source ran the full period ({"event": "source_stop", "interrupted": true, "offered_mbit": 4.9944880492755415, "debt_dropped_bytes": 0}); run dir 3.13 MB; fs consumed 3.33 MB
+[
+ {
+  "run_id": "S0-vM-bI-c2-r5-s1",
+  "status": "failed",
+  "failed_checks": [
+   "probe windows M",
+   "probe windows I",
+   "probe windows L",
+   "policy voip=M applied on both edges",
+   "policy bulk=I applied on both edges",
+   "voip AB sent >= 98% of 4000",
+   "voip BA sent >= 98% of 4000",
+   "bulk receiver samples cover the traffic period",
+   "bulk source ran the full period"
+  ],
+  "run_dir_bytes": 3129082
+ }
+]
+
+$ /usr/bin/python3 -B /home/yazdan/Downloads/mpls/dataset/runner.py --plan pilot --out /home/yazdan/Downloads/mpls/results/runner_selftest/20261116_180928/fail --matrix /home/yazdan/Downloads/mpls/results/runner_selftest/20261116_180928/matrix_selftest.json --only S0-vM-bI-c2-r5-s1
+18:13:36 plan pilot: 1 runs -> /home/yazdan/Downloads/mpls/results/runner_selftest/20261116_180928/fail
+STORAGE OK: 4.49 GB available of 24.65 GB (80.8% used) on /home/yazdan/Downloads/mpls/results/runner_selftest/20261116_180928/fail; run output - [experiment run S0-vM-bI-c2-r5-s1]
+18:13:36 === RUN S0-vM-bI-c2-r5-s1 attempt 2 -> /home/yazdan/Downloads/mpls/results/runner_selftest/20261116_180928/fail/S0-vM-bI-c2-r5-s1__a2
+18:13:36   [S0-vM-bI-c2-r5-s1__a2] start_ryu
+18:13:36   [S0-vM-bI-c2-r5-s1__a2] start_topology
+18:13:48   [S0-vM-bI-c2-r5-s1__a2] assign
+18:13:48   [S0-vM-bI-c2-r5-s1__a2] start_telemetry
+18:13:54   [S0-vM-bI-c2-r5-s1__a2] traffic
+STORAGE OK: 4.49 GB available of 24.65 GB (80.8% used) on /home/yazdan/Downloads/mpls/results/runner_selftest/20261116_180928/fail; run output 999.46 kB [run S0-vM-bI-c2-r5-s1]
+18:14:39   [S0-vM-bI-c2-r5-s1__a2] drain
+18:14:42   [S0-vM-bI-c2-r5-s1__a2] teardown
+18:14:45 === S0-vM-bI-c2-r5-s1 VALIDATED: no error; 20/20 checks ok; ; run dir 7.01 MB; fs consumed 7.22 MB
+[
+ {
+  "run_id": "S0-vM-bI-c2-r5-s1",
+  "status": "validated",
+  "failed_checks": [],
+  "run_dir_bytes": 7006376
+ }
+]
+

@@ -1,0 +1,583 @@
+{
+ "runs": [
+  {
+   "run_id": "S0-vM-bI-c2-r5-s1",
+   "dir": "dataset/raw/pilot/S0-vM-bI-c2-r5-s1__a1",
+   "attempt": 1,
+   "status": "validated",
+   "error": null,
+   "accepted": true,
+   "family": "S0",
+   "assignment": "MI",
+   "seed": 1,
+   "start": 1794755878.4888597,
+   "end": 1794756089.813626,
+   "traffic": [
+    1794755900.886,
+    1794756080.886
+   ],
+   "run_dir_bytes": 5061033,
+   "fs_consumed_bytes": 5357568,
+   "telemetry_lines": 10336,
+   "telemetry_unique": 10336,
+   "voip": {
+    "AB": {
+     "sent": 18000,
+     "received": 18000,
+     "lost": 0,
+     "duplicates": 0,
+     "reordered": 0,
+     "rtt_samples": 17992,
+     "rx_without_tx": 0,
+     "timestamp_mismatch": 0
+    },
+    "BA": {
+     "sent": 18000,
+     "received": 18000,
+     "lost": 0,
+     "duplicates": 0,
+     "reordered": 0,
+     "rtt_samples": 17992,
+     "rx_without_tx": 0,
+     "timestamp_mismatch": 0
+    }
+   },
+   "cleanup": true,
+   "manifest_sha256": "40d5e8d8aaf130748424ddb8191c8ca9166f71d70edf76759e14993197a69c18"
+  },
+  {
+   "run_id": "S0-vI-bL-c2-r5-s1",
+   "dir": "dataset/raw/pilot/S0-vI-bL-c2-r5-s1__a1",
+   "attempt": 1,
+   "status": "validated",
+   "error": null,
+   "accepted": true,
+   "family": "S0",
+   "assignment": "IL",
+   "seed": 1,
+   "start": 1794756090.0232828,
+   "end": 1794756301.3781986,
+   "traffic": [
+    1794756112.49,
+    1794756292.49
+   ],
+   "run_dir_bytes": 5008860,
+   "fs_consumed_bytes": 5263360,
+   "telemetry_lines": 10305,
+   "telemetry_unique": 10305,
+   "voip": {
+    "AB": {
+     "sent": 18000,
+     "received": 18000,
+     "lost": 0,
+     "duplicates": 0,
+     "reordered": 0,
+     "rtt_samples": 13837,
+     "rx_without_tx": 0,
+     "timestamp_mismatch": 0
+    },
+    "BA": {
+     "sent": 18000,
+     "received": 18000,
+     "lost": 0,
+     "duplicates": 0,
+     "reordered": 0,
+     "rtt_samples": 13911,
+     "rx_without_tx": 0,
+     "timestamp_mismatch": 0
+    }
+   },
+   "cleanup": true,
+   "manifest_sha256": "1c602489741abf8a3ae4427ac33174c21081e5eb599c83e7c21f4d1c15f086c7"
+  },
+  {
+   "run_id": "S0-vL-bM-c2-r5-s1",
+   "dir": "dataset/raw/pilot/S0-vL-bM-c2-r5-s1__a1",
+   "attempt": 1,
+   "status": "validated",
+   "error": null,
+   "accepted": true,
+   "family": "S0",
+   "assignment": "LM",
+   "seed": 1,
+   "start": 1794756301.572515,
+   "end": 1794756516.684824,
+   "traffic": [
+    1794756327.782,
+    1794756507.782
+   ],
+   "run_dir_bytes": 5071888,
+   "fs_consumed_bytes": 5332992,
+   "telemetry_lines": 10345,
+   "telemetry_unique": 10345,
+   "voip": {
+    "AB": {
+     "sent": 18000,
+     "received": 18000,
+     "lost": 0,
+     "duplicates": 0,
+     "reordered": 0,
+     "rtt_samples": 17996,
+     "rx_without_tx": 0,
+     "timestamp_mismatch": 0
+    },
+    "BA": {
+     "sent": 18000,
+     "received": 18000,
+     "lost": 0,
+     "duplicates": 0,
+     "reordered": 0,
+     "rtt_samples": 17996,
+     "rx_without_tx": 0,
+     "timestamp_mismatch": 0
+    }
+   },
+   "cleanup": true,
+   "manifest_sha256": "a35b27c6e86a7e1bbf98affcefc6e17497a9edc9a884a22b3ce7f7d44a546027"
+  },
+  {
+   "run_id": "S2-vM-bI-c2-r5-s1",
+   "dir": "dataset/raw/pilot/S2-vM-bI-c2-r5-s1__a1",
+   "attempt": 1,
+   "status": "validated",
+   "error": null,
+   "accepted": true,
+   "family": "S2",
+   "assignment": "MI",
+   "seed": 1,
+   "start": 1794756516.8428562,
+   "end": 1794756727.6844754,
+   "traffic": [
+    1794756538.763,
+    1794756718.763
+   ],
+   "run_dir_bytes": 5077092,
+   "fs_consumed_bytes": 5328896,
+   "telemetry_lines": 10313,
+   "telemetry_unique": 10313,
+   "voip": {
+    "AB": {
+     "sent": 18000,
+     "received": 18000,
+     "lost": 0,
+     "duplicates": 0,
+     "reordered": 0,
+     "rtt_samples": 17997,
+     "rx_without_tx": 0,
+     "timestamp_mismatch": 0
+    },
+    "BA": {
+     "sent": 18000,
+     "received": 18000,
+     "lost": 0,
+     "duplicates": 0,
+     "reordered": 0,
+     "rtt_samples": 17996,
+     "rx_without_tx": 0,
+     "timestamp_mismatch": 0
+    }
+   },
+   "cleanup": true,
+   "manifest_sha256": "5221a565647eefb1c1e7e2bb540bc93ed2ccf9f7f4d11b722ba9c67b31f24a6e"
+  },
+  {
+   "run_id": "S2-vI-bL-c2-r5-s1",
+   "dir": "dataset/raw/pilot/S2-vI-bL-c2-r5-s1__a1",
+   "attempt": 1,
+   "status": "validated",
+   "error": null,
+   "accepted": true,
+   "family": "S2",
+   "assignment": "IL",
+   "seed": 1,
+   "start": 1794756727.881223,
+   "end": 1794756938.842091,
+   "traffic": [
+    1794756749.392,
+    1794756929.392
+   ],
+   "run_dir_bytes": 5135386,
+   "fs_consumed_bytes": 5402624,
+   "telemetry_lines": 10304,
+   "telemetry_unique": 10304,
+   "voip": {
+    "AB": {
+     "sent": 18000,
+     "received": 18000,
+     "lost": 0,
+     "duplicates": 0,
+     "reordered": 6,
+     "rtt_samples": 13978,
+     "rx_without_tx": 0,
+     "timestamp_mismatch": 0
+    },
+    "BA": {
+     "sent": 18000,
+     "received": 18000,
+     "lost": 0,
+     "duplicates": 0,
+     "reordered": 0,
+     "rtt_samples": 14021,
+     "rx_without_tx": 0,
+     "timestamp_mismatch": 0
+    }
+   },
+   "cleanup": true,
+   "manifest_sha256": "cd9a3a94928d823f060567805f15ea6b1fe6e5682d7665320d8867638c5ccbde"
+  },
+  {
+   "run_id": "S2-vL-bM-c2-r5-s1",
+   "dir": "dataset/raw/pilot/S2-vL-bM-c2-r5-s1__a1",
+   "attempt": 1,
+   "status": "validated",
+   "error": null,
+   "accepted": true,
+   "family": "S2",
+   "assignment": "LM",
+   "seed": 1,
+   "start": 1794756939.0437343,
+   "end": 1794757149.6382303,
+   "traffic": [
+    1794756960.567,
+    1794757140.567
+   ],
+   "run_dir_bytes": 5114372,
+   "fs_consumed_bytes": 5378048,
+   "telemetry_lines": 10281,
+   "telemetry_unique": 10281,
+   "voip": {
+    "AB": {
+     "sent": 18000,
+     "received": 18000,
+     "lost": 0,
+     "duplicates": 0,
+     "reordered": 0,
+     "rtt_samples": 17996,
+     "rx_without_tx": 0,
+     "timestamp_mismatch": 0
+    },
+    "BA": {
+     "sent": 18000,
+     "received": 18000,
+     "lost": 0,
+     "duplicates": 0,
+     "reordered": 0,
+     "rtt_samples": 17996,
+     "rx_without_tx": 0,
+     "timestamp_mismatch": 0
+    }
+   },
+   "cleanup": true,
+   "manifest_sha256": "ba0711d65a825d823affe37a34383cb430ad1327ed401e05bbb7a7a8817a4da7"
+  },
+  {
+   "run_id": "S4-vM-bI-c2-r5-s1",
+   "dir": "dataset/raw/pilot/S4-vM-bI-c2-r5-s1__a1",
+   "attempt": 1,
+   "status": "validated",
+   "error": null,
+   "accepted": true,
+   "family": "S4",
+   "assignment": "MI",
+   "seed": 1,
+   "start": 1794757149.815327,
+   "end": 1794757366.3491948,
+   "traffic": [
+    1794757177.358,
+    1794757357.358
+   ],
+   "run_dir_bytes": 5099297,
+   "fs_consumed_bytes": 5361664,
+   "telemetry_lines": 10327,
+   "telemetry_unique": 10327,
+   "voip": {
+    "AB": {
+     "sent": 18000,
+     "received": 18000,
+     "lost": 0,
+     "duplicates": 0,
+     "reordered": 0,
+     "rtt_samples": 17998,
+     "rx_without_tx": 0,
+     "timestamp_mismatch": 0
+    },
+    "BA": {
+     "sent": 18000,
+     "received": 18000,
+     "lost": 0,
+     "duplicates": 0,
+     "reordered": 0,
+     "rtt_samples": 17998,
+     "rx_without_tx": 0,
+     "timestamp_mismatch": 0
+    }
+   },
+   "cleanup": true,
+   "manifest_sha256": "de5c654c684adf164322d5f12d461c0516f23e48df6a38f48ea348c058575105"
+  },
+  {
+   "run_id": "S4-vI-bL-c2-r5-s1",
+   "dir": "dataset/raw/pilot/S4-vI-bL-c2-r5-s1__a1",
+   "attempt": 1,
+   "status": "validated",
+   "error": null,
+   "accepted": true,
+   "family": "S4",
+   "assignment": "IL",
+   "seed": 1,
+   "start": 1794757366.5466485,
+   "end": 1794757577.2034779,
+   "traffic": [
+    1794757388.247,
+    1794757568.247
+   ],
+   "run_dir_bytes": 5082985,
+   "fs_consumed_bytes": 5357568,
+   "telemetry_lines": 10336,
+   "telemetry_unique": 10336,
+   "voip": {
+    "AB": {
+     "sent": 18000,
+     "received": 17998,
+     "lost": 2,
+     "duplicates": 0,
+     "reordered": 0,
+     "rtt_samples": 14608,
+     "rx_without_tx": 0,
+     "timestamp_mismatch": 0
+    },
+    "BA": {
+     "sent": 18000,
+     "received": 18000,
+     "lost": 0,
+     "duplicates": 0,
+     "reordered": 0,
+     "rtt_samples": 14434,
+     "rx_without_tx": 0,
+     "timestamp_mismatch": 0
+    }
+   },
+   "cleanup": true,
+   "manifest_sha256": "be89c63263a19743d52ca397ca119c225c23faa998bbe4e3fb95b41033281206"
+  },
+  {
+   "run_id": "S4-vL-bM-c2-r5-s1",
+   "dir": "dataset/raw/pilot/S4-vL-bM-c2-r5-s1__a1",
+   "attempt": 1,
+   "status": "validated",
+   "error": null,
+   "accepted": true,
+   "family": "S4",
+   "assignment": "LM",
+   "seed": 1,
+   "start": 1794757577.4016285,
+   "end": 1794757788.190949,
+   "traffic": [
+    1794757599.076,
+    1794757779.076
+   ],
+   "run_dir_bytes": 5116831,
+   "fs_consumed_bytes": 5394432,
+   "telemetry_lines": 10295,
+   "telemetry_unique": 10295,
+   "voip": {
+    "AB": {
+     "sent": 18000,
+     "received": 18000,
+     "lost": 0,
+     "duplicates": 0,
+     "reordered": 0,
+     "rtt_samples": 17996,
+     "rx_without_tx": 0,
+     "timestamp_mismatch": 0
+    },
+    "BA": {
+     "sent": 18000,
+     "received": 18000,
+     "lost": 0,
+     "duplicates": 0,
+     "reordered": 0,
+     "rtt_samples": 17996,
+     "rx_without_tx": 0,
+     "timestamp_mismatch": 0
+    }
+   },
+   "cleanup": true,
+   "manifest_sha256": "fd92116c1b9d73205d3e30e39dc8d1499f9f3c6676b94a590f143182b1c27efb"
+  },
+  {
+   "run_id": "S5-vM-bI-c2-r5-s1",
+   "dir": "dataset/raw/pilot/S5-vM-bI-c2-r5-s1__a1",
+   "attempt": 1,
+   "status": "validated",
+   "error": null,
+   "accepted": true,
+   "family": "S5",
+   "assignment": "MI",
+   "seed": 1,
+   "start": 1794757788.3706172,
+   "end": 1794758004.1941264,
+   "traffic": [
+    1794757815.606,
+    1794757995.606
+   ],
+   "run_dir_bytes": 5049851,
+   "fs_consumed_bytes": 5300224,
+   "telemetry_lines": 10345,
+   "telemetry_unique": 10345,
+   "voip": {
+    "AB": {
+     "sent": 18000,
+     "received": 18000,
+     "lost": 0,
+     "duplicates": 0,
+     "reordered": 0,
+     "rtt_samples": 17970,
+     "rx_without_tx": 0,
+     "timestamp_mismatch": 0
+    },
+    "BA": {
+     "sent": 18000,
+     "received": 18000,
+     "lost": 0,
+     "duplicates": 0,
+     "reordered": 0,
+     "rtt_samples": 17969,
+     "rx_without_tx": 0,
+     "timestamp_mismatch": 0
+    }
+   },
+   "cleanup": true,
+   "manifest_sha256": "d78ff21703278bd580ae926a9a56f3672de477905720fd003691ae33f5613f63"
+  },
+  {
+   "run_id": "S5-vI-bL-c2-r5-s1",
+   "dir": "dataset/raw/pilot/S5-vI-bL-c2-r5-s1__a1",
+   "attempt": 1,
+   "status": "validated",
+   "error": null,
+   "accepted": true,
+   "family": "S5",
+   "assignment": "IL",
+   "seed": 1,
+   "start": 1794758004.3634894,
+   "end": 1794758210.852194,
+   "traffic": [
+    1794758022.169,
+    1794758202.169
+   ],
+   "run_dir_bytes": 4983231,
+   "fs_consumed_bytes": 5230592,
+   "telemetry_lines": 10249,
+   "telemetry_unique": 10249,
+   "voip": {
+    "AB": {
+     "sent": 18000,
+     "received": 18000,
+     "lost": 0,
+     "duplicates": 0,
+     "reordered": 0,
+     "rtt_samples": 13461,
+     "rx_without_tx": 0,
+     "timestamp_mismatch": 0
+    },
+    "BA": {
+     "sent": 18000,
+     "received": 18000,
+     "lost": 0,
+     "duplicates": 0,
+     "reordered": 0,
+     "rtt_samples": 13416,
+     "rx_without_tx": 0,
+     "timestamp_mismatch": 0
+    }
+   },
+   "cleanup": true,
+   "manifest_sha256": "0ed49ef4ee04f34179e349ee4c8772a6be4e393ad93c6820a7e130e8dd2bba88"
+  },
+  {
+   "run_id": "S5-vL-bM-c2-r5-s1",
+   "dir": "dataset/raw/pilot/S5-vL-bM-c2-r5-s1__a1",
+   "attempt": 1,
+   "status": "validated",
+   "error": null,
+   "accepted": true,
+   "family": "S5",
+   "assignment": "LM",
+   "seed": 1,
+   "start": 1794758211.022825,
+   "end": 1794758420.8849554,
+   "traffic": [
+    1794758232.066,
+    1794758412.066
+   ],
+   "run_dir_bytes": 5034085,
+   "fs_consumed_bytes": 5300224,
+   "telemetry_lines": 10304,
+   "telemetry_unique": 10304,
+   "voip": {
+    "AB": {
+     "sent": 18000,
+     "received": 18000,
+     "lost": 0,
+     "duplicates": 0,
+     "reordered": 0,
+     "rtt_samples": 17991,
+     "rx_without_tx": 0,
+     "timestamp_mismatch": 0
+    },
+    "BA": {
+     "sent": 18000,
+     "received": 18000,
+     "lost": 0,
+     "duplicates": 0,
+     "reordered": 0,
+     "rtt_samples": 17993,
+     "rx_without_tx": 0,
+     "timestamp_mismatch": 0
+    }
+   },
+   "cleanup": true,
+   "manifest_sha256": "ed48dfa1baa43c416d5edce6c1a9474474a4fc488e7fcc0493fff8f89eab5823"
+  }
+ ],
+ "by_class_underlay": {
+  "voip|I": {
+   "n": 660,
+   "viol": 0,
+   "reasons": {}
+  },
+  "bulk|L": {
+   "n": 660,
+   "viol": 7,
+   "reasons": {
+    "goodput": 7
+   }
+  },
+  "voip|L": {
+   "n": 660,
+   "viol": 0,
+   "reasons": {}
+  },
+  "bulk|M": {
+   "n": 660,
+   "viol": 0,
+   "reasons": {}
+  },
+  "voip|M": {
+   "n": 660,
+   "viol": 0,
+   "reasons": {}
+  },
+  "bulk|I": {
+   "n": 660,
+   "viol": 56,
+   "reasons": {
+    "goodput": 56
+   }
+  }
+ },
+ "rejects": {},
+ "samples": 3960,
+ "violations": 63
+}

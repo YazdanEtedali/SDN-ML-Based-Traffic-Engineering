@@ -1,0 +1,35 @@
+  [PASS] R0 fresh controller: no desired policy, persistence file absent: absent
+  [PASS] R0 base rules reconciled on first connect (9 edge / 5 transit / 7 Internet transit): {'sA': 9, 'sB': 9, 'uMa': 5, 'uMb': 5, 'uIa': 7, 'uIb': 7, 'uLa': 5, 'uLb': 5}
+  [PASS] R0 policy voip->M applied (barriers + read-back): http 200 barriers_ok True applied True
+  [PASS] R0 policy bulk->I applied (barriers + read-back): http 200 barriers_ok True applied True
+  [PASS] R0 desired == applied on both edges; persisted: {'sA': {'voip': 'M', 'bulk': 'I'}, 'sB': {'voip': 'M', 'bulk': 'I'}} / file {'desired': {'voip': 'M', 'bulk': 'I'}, 'gen': {'voip': 0, 'bulk': 0}, 't': 1794736196.5249987}
+  [PASS] R0 make-before-break unchanged: loss-free moves M->L->M under ping: ping {'tx': 60, 'rx': 60, 'rtt_median': 22.0}; durations 518/522 ms
+  [PASS] R3 re-applying the installed policy is a verified no-op: changed=False applied=True installed=0 removed=0 over 1 re-apply + 3 full reconciles
+  [PASS] R3 no duplicate rules; class rule count unchanged (4 per edge): sA 4 sB 4 class rules
+  [PASS] R3 no rule (class or unrelated) reinstalled by repeated reconcile: 0 touched []
+  [PASS] R1 policy change refused while an edge switch is disconnected (desired unchanged): http 400 switches not connected: ['sB']
+  [PASS] R1 applied state of sB forgotten while disconnected; policy_consistent false: applied {'sA': {'voip': 'M', 'bulk': 'I'}} consistent False
+  [PASS] R1 forwarding continued during the outage (VoIP and Bulk): voip {'tx': 140, 'rx': 140, 'rtt_median': 21.5} bulk {'tx': 140, 'rx': 140, 'rtt_median': 41.4}
+  [PASS] R1 reconcile on reconnect: verified, nothing installed or removed: {'seq': 65, 't': 1794736206.6139932, 'type': 'reconcile_result', 't_start': 1794736206.6075995, 'desired': {'voip': 'M', 'bulk': 'I'}, 'ok': True, 'installed': 0, 'removed': 0, 'rules_before': 13, 'rules_after': 13, 'installed_kinds': [], 'barrier_ms': [0.618, 0.0], 't_end': 1794736206.613925, 'duration_ms': 6.325, 'switch': 'sB'}
+  [PASS] R1 applied state restored == latest desired: {'sA': {'voip': 'M', 'bulk': 'I'}, 'sB': {'voip': 'M', 'bulk': 'I'}}
+  [PASS] R1/R6 all rules (incl. unrelated base/probe/transit) kept, none reinstalled: 0 touched []
+  [PASS] R2 latest desired policy set (voip -> I): True
+  [PASS] R2 sB flow table empty after controller removal (precondition): 0 rules
+  [PASS] R2 missing rules restored (9 base + 4 class), verified: {'seq': 75, 't': 1794736211.9603107, 'type': 'reconcile_result', 't_start': 1794736211.9552956, 'desired': {'voip': 'I', 'bulk': 'I'}, 'ok': True, 'installed': 13, 'removed': 0, 'rules_before': 0, 'rules_after': 13, 'installed_kinds': ['egress', 'ingress', 'noise', 'probe', 'table_miss'], 'barrier_ms': [0.462, 0.0], 't_end': 1794736211.9603012, 'duration_ms': 5.006, 'switch': 'sB'}
+  [PASS] R2 restored class rules match the LATEST desired policy (both classes on I): underlay codes [2] applied {'sA': {'voip': 'I', 'bulk': 'I'}, 'sB': {'voip': 'I', 'bulk': 'I'}}
+  [PASS] R2 VoIP forwarding restored via Internet-like (RTT ~40 ms): {'tx': 20, 'rx': 20, 'rtt_median': 41.3}
+  [PASS] R2/R6 other switches untouched: 0 touched
+  [PASS] R4 policy restored on fresh switches without a new request: applied {'sA': {'voip': 'I', 'bulk': 'I'}, 'sB': {'voip': 'I', 'bulk': 'I'}}, class rules sA 4 sB 4
+  [PASS] R4 forwarding works on the restored policy (VoIP and Bulk via I): voip {'tx': 20, 'rx': 20, 'rtt_median': 41.2} bulk {'tx': 20, 'rx': 20, 'rtt_median': 41.5}
+  [PASS] R5 restarted controller reloaded desired policy from file: loaded {'voip': 'I', 'bulk': 'I'}
+  [PASS] R5 all 8 switches reconciled; nothing installed or removed: 8 verified switches, installed 0 removed 0
+  [PASS] R5 forwarding uninterrupted across the controller restart: {'tx': 200, 'rx': 200, 'rtt_median': 41.3}
+  [PASS] R5/R6 no rule reinstalled after controller restart (counters preserved): 0 touched []
+  [PASS] R7 telemetry shows sB not applied during the outage: 2 records
+  [PASS] R7 telemetry shows policy applied again after reconcile: {'policy_underlay': 'M', 'applied_underlay_sA': 'M', 'applied_underlay_sB': 'M', 'policy_applied': True, 'seconds_since_policy_change': 11.424906015396118}
+  [PASS] R7 reconcile events recorded in telemetry (incl. after Ryu restart): 62 reconcile events
+  [PASS] R7 collector detected the Ryu restart (event/stat sequence reset): 1 records
+  [PASS] ALL cleanup: (none)
+
+Report: /home/yazdan/Downloads/mpls/results/resync/20261115_131943/resync_report.md
+Overall: 32/32 PASS

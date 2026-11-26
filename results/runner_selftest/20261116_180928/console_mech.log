@@ -1,0 +1,82 @@
+$ /usr/bin/python3 -B /home/yazdan/Downloads/mpls/dataset/runner.py --plan pilot --out /home/yazdan/Downloads/mpls/results/runner_selftest/20261116_180928/mech --matrix /home/yazdan/Downloads/mpls/results/runner_selftest/20261116_180928/matrix_selftest.json --only S2-vM-bI-c2-r5-s1 S4-vI-bL-c2-r5-s1 S5-vL-bM-c2-r5-s1
+18:09:28 plan pilot: 3 runs -> /home/yazdan/Downloads/mpls/results/runner_selftest/20261116_180928/mech
+STORAGE OK: 4.52 GB available of 24.65 GB (80.7% used) on /home/yazdan/Downloads/mpls/results/runner_selftest/20261116_180928/mech; run output - [experiment run S2-vM-bI-c2-r5-s1]
+18:09:28 === RUN S2-vM-bI-c2-r5-s1 attempt 1 -> /home/yazdan/Downloads/mpls/results/runner_selftest/20261116_180928/mech/S2-vM-bI-c2-r5-s1__a1
+18:09:28   [S2-vM-bI-c2-r5-s1__a1] start_ryu
+18:09:29   [S2-vM-bI-c2-r5-s1__a1] start_topology
+18:09:40   [S2-vM-bI-c2-r5-s1__a1] assign
+18:09:40   [S2-vM-bI-c2-r5-s1__a1] start_telemetry
+18:09:46   [S2-vM-bI-c2-r5-s1__a1] traffic
+STORAGE OK: 4.52 GB available of 24.65 GB (80.7% used) on /home/yazdan/Downloads/mpls/results/runner_selftest/20261116_180928/mech; run output 913.84 kB [run S2-vM-bI-c2-r5-s1]
+18:10:31   [S2-vM-bI-c2-r5-s1__a1] drain
+18:10:34   [S2-vM-bI-c2-r5-s1__a1] teardown
+18:10:37 === S2-vM-bI-c2-r5-s1 VALIDATED: no error; 20/20 checks ok; ; run dir 6.92 MB; fs consumed 15.48 MB
+STORAGE OK: 4.50 GB available of 24.65 GB (80.7% used) on /home/yazdan/Downloads/mpls/results/runner_selftest/20261116_180928/mech; run output - [experiment run S4-vI-bL-c2-r5-s1]
+18:10:37 === RUN S4-vI-bL-c2-r5-s1 attempt 1 -> /home/yazdan/Downloads/mpls/results/runner_selftest/20261116_180928/mech/S4-vI-bL-c2-r5-s1__a1
+18:10:37   [S4-vI-bL-c2-r5-s1__a1] start_ryu
+18:10:37   [S4-vI-bL-c2-r5-s1__a1] start_topology
+18:10:51   [S4-vI-bL-c2-r5-s1__a1] assign
+18:10:51   [S4-vI-bL-c2-r5-s1__a1] start_telemetry
+18:10:57   [S4-vI-bL-c2-r5-s1__a1] traffic
+STORAGE OK: 4.50 GB available of 24.65 GB (80.7% used) on /home/yazdan/Downloads/mpls/results/runner_selftest/20261116_180928/mech; run output 1.08 MB [run S4-vI-bL-c2-r5-s1]
+18:11:42   [S4-vI-bL-c2-r5-s1__a1] drain
+18:11:45   [S4-vI-bL-c2-r5-s1__a1] teardown
+18:11:48 === S4-vI-bL-c2-r5-s1 VALIDATED: no error; 21/21 checks ok; ; run dir 7.09 MB; fs consumed 7.30 MB
+STORAGE OK: 4.50 GB available of 24.65 GB (80.8% used) on /home/yazdan/Downloads/mpls/results/runner_selftest/20261116_180928/mech; run output - [experiment run S5-vL-bM-c2-r5-s1]
+18:11:48 === RUN S5-vL-bM-c2-r5-s1 attempt 1 -> /home/yazdan/Downloads/mpls/results/runner_selftest/20261116_180928/mech/S5-vL-bM-c2-r5-s1__a1
+18:11:48   [S5-vL-bM-c2-r5-s1__a1] start_ryu
+18:11:48   [S5-vL-bM-c2-r5-s1__a1] start_topology
+18:12:01   [S5-vL-bM-c2-r5-s1__a1] assign
+18:12:01   [S5-vL-bM-c2-r5-s1__a1] start_telemetry
+18:12:07   [S5-vL-bM-c2-r5-s1__a1] traffic
+STORAGE OK: 4.50 GB available of 24.65 GB (80.8% used) on /home/yazdan/Downloads/mpls/results/runner_selftest/20261116_180928/mech; run output 1.26 MB [run S5-vL-bM-c2-r5-s1]
+18:12:52   [S5-vL-bM-c2-r5-s1__a1] drain
+18:12:55   [S5-vL-bM-c2-r5-s1__a1] teardown
+18:12:58 === S5-vL-bM-c2-r5-s1 VALIDATED: no error; 20/20 checks ok; ; run dir 7.27 MB; fs consumed 7.48 MB
+[
+ {
+  "run_id": "S2-vM-bI-c2-r5-s1",
+  "status": "validated",
+  "failed_checks": [],
+  "run_dir_bytes": 6917917
+ },
+ {
+  "run_id": "S4-vI-bL-c2-r5-s1",
+  "status": "validated",
+  "failed_checks": [],
+  "run_dir_bytes": 7086672
+ },
+ {
+  "run_id": "S5-vL-bM-c2-r5-s1",
+  "status": "validated",
+  "failed_checks": [],
+  "run_dir_bytes": 7271275
+ }
+]
+
+$ /usr/bin/python3 -B /home/yazdan/Downloads/mpls/dataset/runner.py --plan pilot --out /home/yazdan/Downloads/mpls/results/runner_selftest/20261116_180928/mech --matrix /home/yazdan/Downloads/mpls/results/runner_selftest/20261116_180928/matrix_selftest.json --only S2-vM-bI-c2-r5-s1 S4-vI-bL-c2-r5-s1 S5-vL-bM-c2-r5-s1
+18:12:59 plan pilot: 3 runs -> /home/yazdan/Downloads/mpls/results/runner_selftest/20261116_180928/mech
+18:12:59 SKIP S2-vM-bI-c2-r5-s1: already validated (S2-vM-bI-c2-r5-s1__a1)
+18:12:59 SKIP S4-vI-bL-c2-r5-s1: already validated (S4-vI-bL-c2-r5-s1__a1)
+18:12:59 SKIP S5-vL-bM-c2-r5-s1: already validated (S5-vL-bM-c2-r5-s1__a1)
+[
+ {
+  "run_id": "S2-vM-bI-c2-r5-s1",
+  "status": "skipped_validated",
+  "failed_checks": null,
+  "run_dir_bytes": null
+ },
+ {
+  "run_id": "S4-vI-bL-c2-r5-s1",
+  "status": "skipped_validated",
+  "failed_checks": null,
+  "run_dir_bytes": null
+ },
+ {
+  "run_id": "S5-vL-bM-c2-r5-s1",
+  "status": "skipped_validated",
+  "failed_checks": null,
+  "run_dir_bytes": null
+ }
+]
+

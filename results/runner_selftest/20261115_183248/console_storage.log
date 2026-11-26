@@ -1,0 +1,34 @@
+$ /usr/bin/python3 -B /home/yazdan/Downloads/mpls/dataset/runner.py --plan pilot --out /home/yazdan/Downloads/mpls/results/runner_selftest/20261115_183248/storage --matrix /home/yazdan/Downloads/mpls/results/runner_selftest/20261115_183248/matrix_selftest.json --only S0-vI-bL-c2-r5-s1 S0-vL-bM-c2-r5-s1 --inject-storage-critical-after 25
+18:38:07 plan pilot: 2 runs -> /home/yazdan/Downloads/mpls/results/runner_selftest/20261115_183248/storage
+STORAGE OK: 4.80 GB available of 24.65 GB (79.5% used) on /home/yazdan/Downloads/mpls/results/runner_selftest/20261115_183248/storage; run output - [experiment run S0-vI-bL-c2-r5-s1]
+18:38:07 === RUN S0-vI-bL-c2-r5-s1 attempt 1 -> /home/yazdan/Downloads/mpls/results/runner_selftest/20261115_183248/storage/S0-vI-bL-c2-r5-s1__a1
+18:38:07   [S0-vI-bL-c2-r5-s1__a1] start_ryu
+18:38:07   [S0-vI-bL-c2-r5-s1__a1] start_topology
+18:38:20   [S0-vI-bL-c2-r5-s1__a1] assign
+18:38:20   [S0-vI-bL-c2-r5-s1__a1] start_telemetry
+18:38:26   [S0-vI-bL-c2-r5-s1__a1] traffic
+STORAGE OK: 4.80 GB available of 24.65 GB (79.5% used) on /home/yazdan/Downloads/mpls/results/runner_selftest/20261115_183248/storage; run output 1.00 MB [run S0-vI-bL-c2-r5-s1]
+STORAGE CRITICAL: 500.00 MB available of 24.65 GB (97.4% used) on /home/yazdan/Downloads/mpls/results/runner_selftest/20261115_183248/storage; run output 1.00 MB [run S0-vI-bL-c2-r5-s1]
+18:38:37   [S0-vI-bL-c2-r5-s1__a1] teardown
+18:38:39 === S0-vI-bL-c2-r5-s1 INCOMPLETE_STORAGE: storage CRITICAL (0.50 GB free): run stopped safely; 10/20 checks ok; probe windows M (9 of 40 s); probe windows I (9 of 40 s); probe windows L (9 of 40 s); policy voip=I applied on both edges (10/10 records match); policy bulk=L applied on both edges (10/10 records match); voip AB sent >= 98% of 4000 (sent 756); voip BA sent >= 98% of 4000 (sent 756); bulk receiver samples cover the traffic period (76 samples, expected 400); bulk source ran the full period ({"event": "source_stop", "interrupted": true, "offered_mbit": 4.992980369989594, "debt_dropped_bytes": 0}); storage never critical ({"worst_level": "CRITICAL", "avail_start": 4802482176, "avail_end": 4999987; run dir 2.46 MB; fs consumed 4302.48 MB
+18:38:39 STORAGE: stopping the plan; no further runs are started
+[
+ {
+  "run_id": "S0-vI-bL-c2-r5-s1",
+  "status": "incomplete_storage",
+  "failed_checks": [
+   "probe windows M",
+   "probe windows I",
+   "probe windows L",
+   "policy voip=I applied on both edges",
+   "policy bulk=L applied on both edges",
+   "voip AB sent >= 98% of 4000",
+   "voip BA sent >= 98% of 4000",
+   "bulk receiver samples cover the traffic period",
+   "bulk source ran the full period",
+   "storage never critical"
+  ],
+  "run_dir_bytes": 2462207
+ }
+]
+

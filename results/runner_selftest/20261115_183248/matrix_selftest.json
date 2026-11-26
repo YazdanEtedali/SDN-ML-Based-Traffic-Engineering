@@ -1,0 +1,187 @@
+{
+ "version": "selftest-short",
+ "status": "PROPOSED",
+ "run_duration_s": 40,
+ "lead_in_s": 12,
+ "scenario_s": 16,
+ "tail_s": 12,
+ "assignments": [
+  [
+   "M",
+   "M"
+  ],
+  [
+   "M",
+   "I"
+  ],
+  [
+   "M",
+   "L"
+  ],
+  [
+   "I",
+   "M"
+  ],
+  [
+   "I",
+   "I"
+  ],
+  [
+   "I",
+   "L"
+  ],
+  [
+   "L",
+   "M"
+  ],
+  [
+   "L",
+   "I"
+  ],
+  [
+   "L",
+   "L"
+  ]
+ ],
+ "demand": {
+  "voip_calls": [
+   2,
+   6
+  ],
+  "bulk_mbit": [
+   2,
+   5,
+   8
+  ]
+ },
+ "seeds": [
+  1,
+  2,
+  3
+ ],
+ "families": {
+  "S0": {
+   "name": "normal"
+  },
+  "S1": {
+   "name": "gradual_degradation",
+   "delay_ramp_ms": [
+    0,
+    120
+   ],
+   "loss_ramp": [
+    0.0,
+    0.03
+   ],
+   "ramp_s": 60
+  },
+  "S2": {
+   "name": "sudden_degradation",
+   "delay_step_ms": 80,
+   "loss_step": 0.05,
+   "rate_step_fraction": 0.3,
+   "hold_s": [
+    6,
+    8
+   ]
+  },
+  "S3": {
+   "name": "recovery",
+   "base": "S2",
+   "recover_after_s": [
+    20,
+    40
+   ]
+  },
+  "S4": {
+   "name": "internet_congestion",
+   "cross_load_fraction": [
+    0.0,
+    1.25
+   ],
+   "step_s": [
+    3,
+    5
+   ]
+  },
+  "S5": {
+   "name": "lte_capacity_variation",
+   "rate_ab_mbit": [
+    3,
+    15
+   ],
+   "rate_ba_mbit": [
+    1.5,
+    7.5
+   ],
+   "step_s": [
+    2,
+    4
+   ]
+  },
+  "S6": {
+   "name": "loss_episodes",
+   "loss_on": [
+    0.02,
+    0.1
+   ],
+   "on_s": [
+    1,
+    5
+   ],
+   "off_s": [
+    5,
+    20
+   ]
+  },
+  "S7": {
+   "name": "outage",
+   "down_s": [
+    2,
+    5
+   ]
+  },
+  "S8": {
+   "name": "mixed",
+   "combine": [
+    "S2",
+    "S4"
+   ]
+  }
+ },
+ "pilot": {
+  "_note": "Pilot matrix set by the user 2026-11-15 (Option A): MI, IL, LM cover all six class/underlay combinations once. Demand = the documented pilot values (2 calls, 5 Mbit/s).",
+  "status": "APPROVED_FOR_PILOT",
+  "families": [
+   "S0",
+   "S2",
+   "S4",
+   "S5"
+  ],
+  "assignments": [
+   [
+    "M",
+    "I"
+   ],
+   [
+    "I",
+    "L"
+   ],
+   [
+    "L",
+    "M"
+   ]
+  ],
+  "demand": {
+   "voip_calls": [
+    2
+   ],
+   "bulk_mbit": [
+    5
+   ]
+  },
+  "seeds": [
+   1
+  ]
+ }
+}

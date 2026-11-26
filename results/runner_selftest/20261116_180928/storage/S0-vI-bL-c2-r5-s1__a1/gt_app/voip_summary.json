@@ -1,0 +1,78 @@
+{
+ "payload_bytes": null,
+ "directions": {
+  "AB": {
+   "sent": 754,
+   "received": 751,
+   "lost": 3,
+   "duplicates": 0,
+   "reordered": 0,
+   "rtt_samples": 559,
+   "rx_without_tx": 0,
+   "timestamp_mismatch": 0
+  },
+  "BA": {
+   "sent": 754,
+   "received": 751,
+   "lost": 3,
+   "duplicates": 0,
+   "reordered": 0,
+   "rtt_samples": 553,
+   "rx_without_tx": 0,
+   "timestamp_mismatch": 0
+  }
+ },
+ "meta": {
+  "A": [
+   {
+    "event": "start",
+    "role": "A",
+    "peer": "10.0.0.21",
+    "calls": 2,
+    "pps": 50,
+    "payload": 172,
+    "start_at": 1794840307.376,
+    "duration": 40.0,
+    "base_port": 16000,
+    "t": 1794840304.422763
+   },
+   {
+    "event": "stop",
+    "t": 1794840314.906304,
+    "tx": 754,
+    "rx": 751,
+    "rtt": 559,
+    "bad": 0,
+    "send_errors": 0,
+    "max_send_late_s": 0.004032,
+    "interrupted": true
+   }
+  ],
+  "B": [
+   {
+    "event": "start",
+    "role": "B",
+    "peer": "10.0.0.11",
+    "calls": 2,
+    "pps": 50,
+    "payload": 172,
+    "start_at": 1794840307.376,
+    "duration": 40.0,
+    "base_port": 16000,
+    "t": 1794840304.4200735
+   },
+   {
+    "event": "stop",
+    "t": 1794840314.9067748,
+    "tx": 754,
+    "rx": 751,
+    "rtt": 553,
+    "bad": 0,
+    "send_errors": 0,
+    "max_send_late_s": 0.003938,
+    "interrupted": true
+   }
+  ]
+ },
+ "records": 1508
+}

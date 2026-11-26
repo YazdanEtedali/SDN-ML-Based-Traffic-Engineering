@@ -1,0 +1,186 @@
+{
+ "run_dir": "v2-C-VI-IL-c2-r8-s3-k1__a1",
+ "files": [
+  {
+   "file": "collector.log",
+   "bytes": 355,
+   "sha256": "3216287f341f0916f1c5a57b416306ec41df26bf49c17cc66e9a9b18290b79be"
+  },
+  {
+   "file": "collector_status.json",
+   "bytes": 221,
+   "sha256": "912bcfd0a4228580a92bdb3d15500429670c3a5060973c2c34271d298defca55"
+  },
+  {
+   "file": "controller/policy_state.json",
+   "bytes": 95,
+   "sha256": "73dba5420c9beb717fde10163efb99a1d0eb0898dca874053c5ae7801513683f"
+  },
+  {
+   "file": "controller/ryu.log",
+   "bytes": 44120,
+   "sha256": "ef688ef96994a42dc0aeed29e6e719b7bcefaedb823ee5d9fc8047bd3c3ff8ce"
+  },
+  {
+   "file": "gt_app/bulk_rx.jsonl",
+   "bytes": 68852,
+   "sha256": "df148fee9f781697b708883b3dc94d304877759ece27f5a1159bd872e4fbaacc"
+  },
+  {
+   "file": "gt_app/bulk_rx.jsonl.meta.json",
+   "bytes": 229,
+   "sha256": "2e35eeb6da72b49d69f37581324f724c979d008e5af65ea7de39d68f2ccb8e33"
+  },
+  {
+   "file": "gt_app/bulk_sink.out",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "file": "gt_app/bulk_source.json",
+   "bytes": 221,
+   "sha256": "8798f1710d2d3d94004659b722630b9de44b208d36e841eb95c1a6967440f6b3"
+  },
+  {
+   "file": "gt_app/bulk_source.out",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "file": "gt_app/voip_A.log.gz",
+   "bytes": 185939,
+   "sha256": "7213562554e618b684362c8c6c00011caadd8faeb4aa2d2312cb05e7cda5a4ff"
+  },
+  {
+   "file": "gt_app/voip_A.out",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "file": "gt_app/voip_B.log.gz",
+   "bytes": 186886,
+   "sha256": "e3332de587a5b043b55806c8c10d1e7d267232bbf5a845c83d2dced52ebf444b"
+  },
+  {
+   "file": "gt_app/voip_B.out",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "file": "gt_app/voip_packets.jsonl.gz",
+   "bytes": 238852,
+   "sha256": "e1da90458e284072c6b650c88c2469eb6be785d9d997aee6bf94f3dc3f99532d"
+  },
+  {
+   "file": "gt_app/voip_summary.json",
+   "bytes": 1334,
+   "sha256": "5d6e108f7b9a5558def97f200dc88bc519e4aa69685c0ca3b75a01292077d897"
+  },
+  {
+   "file": "gt_scenario/actions.jsonl",
+   "bytes": 2207,
+   "sha256": "20b0c24d9242e2827082ff9c2046d906f4d578fd9c97bed3a9c28981ac6d7f57"
+  },
+  {
+   "file": "gt_scenario/cross_rx.json",
+   "bytes": 1163,
+   "sha256": "fe87da45df0fb1d97806e6fa40bf977743a1d6c61039187c45cfb9eb980e230c"
+  },
+  {
+   "file": "gt_scenario/cross_schedule.json",
+   "bytes": 192,
+   "sha256": "92053bfa3533df98193bfa181968bf79121a762fc045b6ed19c26233b4724161"
+  },
+  {
+   "file": "gt_scenario/cross_tx.jsonl",
+   "bytes": 892,
+   "sha256": "06f58905b39c771c4dd18db7fc318a8ccbafc1dbbf1fd5b515f414eb6e554add"
+  },
+  {
+   "file": "gt_scenario/schedule.json",
+   "bytes": 649,
+   "sha256": "9596cc13f63dc0d3191a84677772ea70dd08e12a7854146519ec73d04fb2b4a0"
+  },
+  {
+   "file": "meta.jsonl",
+   "bytes": 370,
+   "sha256": "14be82ceee044b46011c982237edc0830e8cde9fea9787a3fc574201f28c08ec"
+  },
+  {
+   "file": "normalized/ground_truth.000001.jsonl.gz",
+   "bytes": 183358,
+   "sha256": "b1b0672d52acdcfef3c22db99de3325b5b993c74d7cbc18d764d70895a9137db"
+  },
+  {
+   "file": "normalized/ground_truth.jsonl",
+   "bytes": 2342813,
+   "sha256": "f38fd4532e67e78dcdcf1761dc7ec8acbe8c9c4426ed61e2d5a78836cad14bb3"
+  },
+  {
+   "file": "normalized/telemetry.000001.jsonl.gz",
+   "bytes": 196725,
+   "sha256": "05fc9c719e98d8a28c0b2f00aed5b4d1fe7381f8294bbf9704516da4379ac409"
+  },
+  {
+   "file": "normalized/telemetry.jsonl",
+   "bytes": 1905780,
+   "sha256": "371e026796518da4ca2904924beae688489ab4f9a5ab21daa38e050781e23e5b"
+  },
+  {
+   "file": "raw/agent.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "file": "raw/probe_packets.csv.gz",
+   "bytes": 116975,
+   "sha256": "451119e60a93a6098666cefcbf67270e706e5c557612fda6c7eb059d7a0be7ad"
+  },
+  {
+   "file": "raw/probe_windows.jsonl",
+   "bytes": 186553,
+   "sha256": "5cb43c57dda7092fcc03e7123a870c4ffded7892edd0c6ca09aaa0b9cc71783b"
+  },
+  {
+   "file": "raw/reflector.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "file": "raw/ryu_events.jsonl",
+   "bytes": 5374,
+   "sha256": "968aebf6d9aeff093d4ad2002f81ad41703bd18a8f9ac0d5b17b4fe056ab4194"
+  },
+  {
+   "file": "raw/ryu_stats.000001.jsonl.gz",
+   "bytes": 80203,
+   "sha256": "27e2a4db312f61fd98efd554d0aa152fc57ef1bc82d78995e4276f8b6ea691a9"
+  },
+  {
+   "file": "raw/ryu_stats.jsonl",
+   "bytes": 926559,
+   "sha256": "3d1254e0eaa5ffd438fa77dd9532db893d69c7bf8661d510405c1991cea9db5d"
+  },
+  {
+   "file": "rotation_manifest.jsonl",
+   "bytes": 1860,
+   "sha256": "a805145070729c9ddfab92de34897b4e805107c618f6bca737a8f0e9cd54da5a"
+  },
+  {
+   "file": "run_config.json",
+   "bytes": 4057,
+   "sha256": "8dd34149a84aa6be26d5873e14db08d9cc421bbad97b5ae7a0740cfb3751994e"
+  },
+  {
+   "file": "state.json",
+   "bytes": 29161,
+   "sha256": "191b9b7247a1084d3c6f3671f75a43577104e2513798ca5f98b95c92a5f6feea"
+  },
+  {
+   "file": "storage_monitor.log",
+   "bytes": 9587,
+   "sha256": "5175b362229112d20cc73c9b326b7f2e4af7bb206f1eca49572a4b3bfc1b54c7"
+  }
+ ],
+ "total_bytes": 6721582
+}

@@ -1,0 +1,661 @@
+loading app /home/yazdan/Downloads/mpls/controller/sdwan_controller.py
+loading app ryu.controller.ofp_handler
+creating context wsgi
+instantiating app /home/yazdan/Downloads/mpls/controller/sdwan_controller.py of SdwanController
+instantiating app ryu.controller.ofp_handler of OFPHandler
+(3201) wsgi starting up on http://127.0.0.1:8080
+(3201) accepted ('127.0.0.1', 53210)
+127.0.0.1 - - [14/Nov/2026 23:03:22] "GET /sdwan/state HTTP/1.1" 200 235 0.000600
+(3201) accepted ('127.0.0.1', 42746)
+127.0.0.1 - - [14/Nov/2026 23:04:42] "GET /sdwan/state HTTP/1.1" 200 254 0.000206
+BASE RULES          sA installed
+SWITCH CONNECTED    sA (dpid 0x1)
+BASE RULES          sB installed
+SWITCH CONNECTED    sB (dpid 0x2)
+BASE RULES          uIa installed
+SWITCH CONNECTED    uIa (dpid 0x21)
+BASE RULES          uIb installed
+BASE RULES          uLa installed
+SWITCH CONNECTED    uIb (dpid 0x22)
+SWITCH CONNECTED    uLa (dpid 0x31)
+BASE RULES          uLb installed
+SWITCH CONNECTED    uLb (dpid 0x32)
+BASE RULES          uMa installed
+SWITCH CONNECTED    uMa (dpid 0x11)
+BASE RULES          uMb installed
+SWITCH CONNECTED    uMb (dpid 0x12)
+(3201) accepted ('127.0.0.1', 42414)
+127.0.0.1 - - [14/Nov/2026 23:04:58] "GET /sdwan/state HTTP/1.1" 200 306 0.000314
+(3201) accepted ('127.0.0.1', 38020)
+POLICY voip: None -> M (1.6 ms, barriers_ok=True)
+127.0.0.1 - - [14/Nov/2026 23:05:03] "POST /sdwan/policy HTTP/1.1" 200 367 0.002001
+(3201) accepted ('127.0.0.1', 38026)
+POLICY voip: M -> I (503.4 ms, barriers_ok=True)
+127.0.0.1 - - [14/Nov/2026 23:05:05] "POST /sdwan/policy HTTP/1.1" 200 397 0.504621
+(3201) accepted ('127.0.0.1', 38040)
+POLICY voip: I -> L (504.4 ms, barriers_ok=True)
+127.0.0.1 - - [14/Nov/2026 23:05:06] "POST /sdwan/policy HTTP/1.1" 200 393 0.504902
+(3201) accepted ('127.0.0.1', 38046)
+POLICY bulk: None -> M (1.7 ms, barriers_ok=True)
+127.0.0.1 - - [14/Nov/2026 23:05:08] "POST /sdwan/policy HTTP/1.1" 200 366 0.002077
+(3201) accepted ('127.0.0.1', 38058)
+POLICY bulk: M -> I (506.0 ms, barriers_ok=True)
+127.0.0.1 - - [14/Nov/2026 23:05:09] "POST /sdwan/policy HTTP/1.1" 200 395 0.506500
+(3201) accepted ('127.0.0.1', 38072)
+POLICY bulk: I -> L (505.4 ms, barriers_ok=True)
+127.0.0.1 - - [14/Nov/2026 23:05:11] "POST /sdwan/policy HTTP/1.1" 200 396 0.505766
+(3201) accepted ('127.0.0.1', 34006)
+POLICY bulk: L -> M (504.1 ms, barriers_ok=True)
+127.0.0.1 - - [14/Nov/2026 23:05:27] "POST /sdwan/policy HTTP/1.1" 200 396 0.504997
+(3201) accepted ('127.0.0.1', 58244)
+POLICY bulk: M -> I (504.4 ms, barriers_ok=True)
+127.0.0.1 - - [14/Nov/2026 23:05:35] "POST /sdwan/policy HTTP/1.1" 200 396 0.505067
+(3201) accepted ('127.0.0.1', 49154)
+POLICY bulk: I -> L (503.9 ms, barriers_ok=True)
+127.0.0.1 - - [14/Nov/2026 23:05:44] "POST /sdwan/policy HTTP/1.1" 200 397 0.504520
+(3201) accepted ('127.0.0.1', 49162)
+127.0.0.1 - - [14/Nov/2026 23:05:52] "GET /sdwan/state HTTP/1.1" 200 330 0.000236
+(3201) accepted ('127.0.0.1', 51230)
+127.0.0.1 - - [14/Nov/2026 23:06:10] "GET /sdwan/state HTTP/1.1" 200 330 0.000240
+(3201) accepted ('127.0.0.1', 49494)
+127.0.0.1 - - [14/Nov/2026 23:06:13] "GET /sdwan/state HTTP/1.1" 200 330 0.000286
+(3201) accepted ('127.0.0.1', 49510)
+CLEARED class policies (barrier 0.631 ms)
+127.0.0.1 - - [14/Nov/2026 23:06:13] "POST /sdwan/clear_policies HTTP/1.1" 200 160 0.002024
+SWITCH DISCONNECTED sB (dpid 0x2)
+SWITCH DISCONNECTED uLb (dpid 0x32)
+SWITCH DISCONNECTED uMa (dpid 0x11)
+SWITCH DISCONNECTED sA (dpid 0x1)
+SWITCH DISCONNECTED uIa (dpid 0x21)
+SWITCH DISCONNECTED uLa (dpid 0x31)
+SWITCH DISCONNECTED uIb (dpid 0x22)
+SWITCH DISCONNECTED uMb (dpid 0x12)
+(3201) accepted ('127.0.0.1', 46128)
+127.0.0.1 - - [14/Nov/2026 23:08:08] "GET /sdwan/state HTTP/1.1" 200 235 0.000284
+(3201) accepted ('127.0.0.1', 58786)
+127.0.0.1 - - [14/Nov/2026 23:17:02] "GET /sdwan/state HTTP/1.1" 200 254 0.000336
+BASE RULES          sA installed
+SWITCH CONNECTED    sA (dpid 0x1)
+BASE RULES          sB installed
+SWITCH CONNECTED    sB (dpid 0x2)
+BASE RULES          uIa installed
+SWITCH CONNECTED    uIa (dpid 0x21)
+BASE RULES          uIb installed
+SWITCH CONNECTED    uIb (dpid 0x22)
+BASE RULES          uLa installed
+SWITCH CONNECTED    uLa (dpid 0x31)
+BASE RULES          uLb installed
+SWITCH CONNECTED    uLb (dpid 0x32)
+BASE RULES          uMa installed
+SWITCH CONNECTED    uMa (dpid 0x11)
+BASE RULES          uMb installed
+SWITCH CONNECTED    uMb (dpid 0x12)
+(3201) accepted ('127.0.0.1', 60626)
+127.0.0.1 - - [14/Nov/2026 23:17:13] "GET /sdwan/state HTTP/1.1" 200 306 0.000458
+(3201) accepted ('127.0.0.1', 56584)
+POLICY voip: None -> M (1.9 ms, barriers_ok=True)
+127.0.0.1 - - [14/Nov/2026 23:17:27] "POST /sdwan/policy HTTP/1.1" 200 368 0.002223
+(3201) accepted ('127.0.0.1', 56596)
+POLICY voip: M -> I (504.2 ms, barriers_ok=True)
+127.0.0.1 - - [14/Nov/2026 23:17:33] "POST /sdwan/policy HTTP/1.1" 200 396 0.504790
+(3201) accepted ('127.0.0.1', 40594)
+POLICY voip: I -> L (505.6 ms, barriers_ok=True)
+127.0.0.1 - - [14/Nov/2026 23:17:39] "POST /sdwan/policy HTTP/1.1" 200 397 0.506100
+(3201) accepted ('127.0.0.1', 58644)
+POLICY bulk: None -> M (2.2 ms, barriers_ok=True)
+127.0.0.1 - - [14/Nov/2026 23:17:45] "POST /sdwan/policy HTTP/1.1" 200 368 0.002993
+(3201) accepted ('127.0.0.1', 58648)
+POLICY bulk: M -> I (504.1 ms, barriers_ok=True)
+127.0.0.1 - - [14/Nov/2026 23:17:51] "POST /sdwan/policy HTTP/1.1" 200 397 0.504675
+(3201) accepted ('127.0.0.1', 41980)
+POLICY bulk: I -> L (504.2 ms, barriers_ok=True)
+127.0.0.1 - - [14/Nov/2026 23:17:57] "POST /sdwan/policy HTTP/1.1" 200 394 0.504691
+(3201) accepted ('127.0.0.1', 59726)
+POLICY bulk: L -> M (504.7 ms, barriers_ok=True)
+127.0.0.1 - - [14/Nov/2026 23:18:18] "POST /sdwan/policy HTTP/1.1" 200 397 0.505271
+(3201) accepted ('127.0.0.1', 60696)
+POLICY bulk: M -> I (504.8 ms, barriers_ok=True)
+127.0.0.1 - - [14/Nov/2026 23:18:31] "POST /sdwan/policy HTTP/1.1" 200 396 0.505236
+(3201) accepted ('127.0.0.1', 42292)
+POLICY bulk: I -> L (504.9 ms, barriers_ok=True)
+127.0.0.1 - - [14/Nov/2026 23:18:46] "POST /sdwan/policy HTTP/1.1" 200 396 0.505488
+(3201) accepted ('127.0.0.1', 37230)
+127.0.0.1 - - [14/Nov/2026 23:19:00] "GET /sdwan/state HTTP/1.1" 200 331 0.000273
+(3201) accepted ('127.0.0.1', 35532)
+127.0.0.1 - - [14/Nov/2026 23:19:18] "GET /sdwan/state HTTP/1.1" 200 331 0.000253
+(3201) accepted ('127.0.0.1', 35546)
+127.0.0.1 - - [14/Nov/2026 23:19:21] "GET /sdwan/state HTTP/1.1" 200 331 0.000223
+(3201) accepted ('127.0.0.1', 35552)
+CLEARED class policies (barrier 0.965 ms)
+127.0.0.1 - - [14/Nov/2026 23:19:21] "POST /sdwan/clear_policies HTTP/1.1" 200 160 0.001923
+SWITCH DISCONNECTED sB (dpid 0x2)
+SWITCH DISCONNECTED uMa (dpid 0x11)
+SWITCH DISCONNECTED uLb (dpid 0x32)
+SWITCH DISCONNECTED uLa (dpid 0x31)
+SWITCH DISCONNECTED uIa (dpid 0x21)
+SWITCH DISCONNECTED sA (dpid 0x1)
+SWITCH DISCONNECTED uIb (dpid 0x22)
+SWITCH DISCONNECTED uMb (dpid 0x12)
+(3201) accepted ('127.0.0.1', 38280)
+127.0.0.1 - - [14/Nov/2026 23:20:18] "GET /sdwan/state HTTP/1.1" 200 236 0.000726
+(3201) accepted ('127.0.0.1', 59342)
+127.0.0.1 - - [14/Nov/2026 23:24:35] "GET /sdwan/state HTTP/1.1" 200 255 0.000307
+BASE RULES          sA installed
+SWITCH CONNECTED    sA (dpid 0x1)
+BASE RULES          sB installed
+SWITCH CONNECTED    sB (dpid 0x2)
+BASE RULES          uIa installed
+SWITCH CONNECTED    uIa (dpid 0x21)
+BASE RULES          uIb installed
+SWITCH CONNECTED    uIb (dpid 0x22)
+BASE RULES          uLa installed
+SWITCH CONNECTED    uLa (dpid 0x31)
+BASE RULES          uLb installed
+BASE RULES          uMa installed
+SWITCH CONNECTED    uLb (dpid 0x32)
+SWITCH CONNECTED    uMa (dpid 0x11)
+BASE RULES          uMb installed
+SWITCH CONNECTED    uMb (dpid 0x12)
+(3201) accepted ('127.0.0.1', 52064)
+127.0.0.1 - - [14/Nov/2026 23:24:45] "GET /sdwan/state HTTP/1.1" 200 307 0.000225
+(3201) accepted ('127.0.0.1', 47120)
+POLICY voip: None -> M (1.7 ms, barriers_ok=True)
+127.0.0.1 - - [14/Nov/2026 23:24:59] "POST /sdwan/policy HTTP/1.1" 200 366 0.002071
+(3201) accepted ('127.0.0.1', 48414)
+POLICY voip: M -> I (504.5 ms, barriers_ok=True)
+127.0.0.1 - - [14/Nov/2026 23:25:05] "POST /sdwan/policy HTTP/1.1" 200 395 0.505170
+(3201) accepted ('127.0.0.1', 48426)
+POLICY voip: I -> L (503.1 ms, barriers_ok=True)
+127.0.0.1 - - [14/Nov/2026 23:25:11] "POST /sdwan/policy HTTP/1.1" 200 396 0.503600
+(3201) accepted ('127.0.0.1', 47458)
+POLICY bulk: None -> M (2.9 ms, barriers_ok=True)
+127.0.0.1 - - [14/Nov/2026 23:25:17] "POST /sdwan/policy HTTP/1.1" 200 367 0.003248
+(3201) accepted ('127.0.0.1', 47472)
+POLICY bulk: M -> I (503.7 ms, barriers_ok=True)
+127.0.0.1 - - [14/Nov/2026 23:25:23] "POST /sdwan/policy HTTP/1.1" 200 396 0.504339
+(3201) accepted ('127.0.0.1', 37462)
+POLICY bulk: I -> L (505.5 ms, barriers_ok=True)
+127.0.0.1 - - [14/Nov/2026 23:25:29] "POST /sdwan/policy HTTP/1.1" 200 396 0.505942
+(3201) accepted ('127.0.0.1', 54282)
+POLICY bulk: L -> M (504.6 ms, barriers_ok=True)
+127.0.0.1 - - [14/Nov/2026 23:25:50] "POST /sdwan/policy HTTP/1.1" 200 397 0.505322
+(3201) accepted ('127.0.0.1', 40638)
+POLICY bulk: M -> I (504.7 ms, barriers_ok=True)
+127.0.0.1 - - [14/Nov/2026 23:26:04] "POST /sdwan/policy HTTP/1.1" 200 397 0.505282
+(3201) accepted ('127.0.0.1', 34294)
+POLICY bulk: I -> L (505.3 ms, barriers_ok=True)
+127.0.0.1 - - [14/Nov/2026 23:26:18] "POST /sdwan/policy HTTP/1.1" 200 396 0.505909
+(3201) accepted ('127.0.0.1', 48602)
+127.0.0.1 - - [14/Nov/2026 23:26:32] "GET /sdwan/state HTTP/1.1" 200 331 0.000253
+(3201) accepted ('127.0.0.1', 51078)
+127.0.0.1 - - [14/Nov/2026 23:26:50] "GET /sdwan/state HTTP/1.1" 200 331 0.000291
+(3201) accepted ('127.0.0.1', 51090)
+127.0.0.1 - - [14/Nov/2026 23:26:53] "GET /sdwan/state HTTP/1.1" 200 331 0.000963
+(3201) accepted ('127.0.0.1', 51092)
+CLEARED class policies (barrier 0.928 ms)
+127.0.0.1 - - [14/Nov/2026 23:26:53] "POST /sdwan/clear_policies HTTP/1.1" 200 160 0.001714
+SWITCH DISCONNECTED sB (dpid 0x2)
+SWITCH DISCONNECTED uMa (dpid 0x11)
+SWITCH DISCONNECTED uLb (dpid 0x32)
+SWITCH DISCONNECTED uLa (dpid 0x31)
+SWITCH DISCONNECTED uIa (dpid 0x21)
+SWITCH DISCONNECTED sA (dpid 0x1)
+SWITCH DISCONNECTED uIb (dpid 0x22)
+SWITCH DISCONNECTED uMb (dpid 0x12)
+(3201) accepted ('127.0.0.1', 45094)
+127.0.0.1 - - [14/Nov/2026 23:31:20] "GET /sdwan/state HTTP/1.1" 200 236 0.000272
+(3201) accepted ('127.0.0.1', 53912)
+127.0.0.1 - - [14/Nov/2026 23:32:11] "GET /sdwan/state HTTP/1.1" 200 255 0.000239
+BASE RULES          sA installed
+SWITCH CONNECTED    sA (dpid 0x1)
+BASE RULES          sB installed
+SWITCH CONNECTED    sB (dpid 0x2)
+BASE RULES          uIa installed
+SWITCH CONNECTED    uIa (dpid 0x21)
+BASE RULES          uIb installed
+SWITCH CONNECTED    uIb (dpid 0x22)
+BASE RULES          uLa installed
+SWITCH CONNECTED    uLa (dpid 0x31)
+BASE RULES          uLb installed
+SWITCH CONNECTED    uLb (dpid 0x32)
+BASE RULES          uMa installed
+SWITCH CONNECTED    uMa (dpid 0x11)
+BASE RULES          uMb installed
+SWITCH CONNECTED    uMb (dpid 0x12)
+(3201) accepted ('127.0.0.1', 34818)
+POLICY voip: None -> M (3.5 ms, barriers_ok=True)
+127.0.0.1 - - [14/Nov/2026 23:32:24] "POST /sdwan/policy HTTP/1.1" 200 366 0.004000
+(3201) accepted ('127.0.0.1', 34824)
+POLICY bulk: None -> M (2.1 ms, barriers_ok=True)
+127.0.0.1 - - [14/Nov/2026 23:32:24] "POST /sdwan/policy HTTP/1.1" 200 368 0.002509
+(3201) accepted ('127.0.0.1', 34830)
+127.0.0.1 - - [14/Nov/2026 23:32:26] "GET /sdwan/state HTTP/1.1" 200 331 0.000220
+(3201) accepted ('127.0.0.1', 43270)
+127.0.0.1 - - [14/Nov/2026 23:32:34] "GET /sdwan/state HTTP/1.1" 200 331 0.000282
+(3201) accepted ('127.0.0.1', 43286)
+127.0.0.1 - - [14/Nov/2026 23:32:38] "GET /sdwan/state HTTP/1.1" 200 331 0.000278
+(3201) accepted ('127.0.0.1', 47550)
+127.0.0.1 - - [14/Nov/2026 23:32:46] "GET /sdwan/state HTTP/1.1" 200 331 0.000247
+(3201) accepted ('127.0.0.1', 47556)
+127.0.0.1 - - [14/Nov/2026 23:32:49] "GET /sdwan/state HTTP/1.1" 200 331 0.000226
+(3201) accepted ('127.0.0.1', 49646)
+127.0.0.1 - - [14/Nov/2026 23:32:57] "GET /sdwan/state HTTP/1.1" 200 331 0.000238
+(3201) accepted ('127.0.0.1', 49656)
+127.0.0.1 - - [14/Nov/2026 23:33:01] "GET /sdwan/state HTTP/1.1" 200 331 0.000410
+(3201) accepted ('127.0.0.1', 56514)
+127.0.0.1 - - [14/Nov/2026 23:33:09] "GET /sdwan/state HTTP/1.1" 200 331 0.000334
+(3201) accepted ('127.0.0.1', 56520)
+127.0.0.1 - - [14/Nov/2026 23:33:13] "GET /sdwan/state HTTP/1.1" 200 331 0.000269
+(3201) accepted ('127.0.0.1', 38938)
+127.0.0.1 - - [14/Nov/2026 23:33:20] "GET /sdwan/state HTTP/1.1" 200 331 0.000228
+(3201) accepted ('127.0.0.1', 40398)
+127.0.0.1 - - [14/Nov/2026 23:33:24] "GET /sdwan/state HTTP/1.1" 200 331 0.000214
+(3201) accepted ('127.0.0.1', 40404)
+127.0.0.1 - - [14/Nov/2026 23:33:31] "GET /sdwan/state HTTP/1.1" 200 331 0.000428
+(3201) accepted ('127.0.0.1', 60560)
+127.0.0.1 - - [14/Nov/2026 23:33:35] "GET /sdwan/state HTTP/1.1" 200 331 0.000206
+(3201) accepted ('127.0.0.1', 60562)
+127.0.0.1 - - [14/Nov/2026 23:33:43] "GET /sdwan/state HTTP/1.1" 200 331 0.000485
+(3201) accepted ('127.0.0.1', 34296)
+127.0.0.1 - - [14/Nov/2026 23:33:46] "GET /sdwan/state HTTP/1.1" 200 331 0.000297
+(3201) accepted ('127.0.0.1', 58988)
+127.0.0.1 - - [14/Nov/2026 23:33:54] "GET /sdwan/state HTTP/1.1" 200 331 0.000212
+(3201) accepted ('127.0.0.1', 59002)
+127.0.0.1 - - [14/Nov/2026 23:33:58] "GET /sdwan/state HTTP/1.1" 200 331 0.000231
+(3201) accepted ('127.0.0.1', 50922)
+127.0.0.1 - - [14/Nov/2026 23:34:06] "GET /sdwan/state HTTP/1.1" 200 331 0.000264
+(3201) accepted ('127.0.0.1', 50932)
+127.0.0.1 - - [14/Nov/2026 23:34:10] "GET /sdwan/state HTTP/1.1" 200 331 0.000202
+(3201) accepted ('127.0.0.1', 35732)
+127.0.0.1 - - [14/Nov/2026 23:34:18] "GET /sdwan/state HTTP/1.1" 200 331 0.000232
+(3201) accepted ('127.0.0.1', 35746)
+127.0.0.1 - - [14/Nov/2026 23:34:21] "GET /sdwan/state HTTP/1.1" 200 331 0.000236
+(3201) accepted ('127.0.0.1', 40200)
+127.0.0.1 - - [14/Nov/2026 23:34:29] "GET /sdwan/state HTTP/1.1" 200 331 0.000225
+(3201) accepted ('127.0.0.1', 40202)
+127.0.0.1 - - [14/Nov/2026 23:34:33] "GET /sdwan/state HTTP/1.1" 200 331 0.000325
+(3201) accepted ('127.0.0.1', 53402)
+127.0.0.1 - - [14/Nov/2026 23:34:40] "GET /sdwan/state HTTP/1.1" 200 331 0.000285
+(3201) accepted ('127.0.0.1', 53416)
+POLICY bulk: M -> I (504.5 ms, barriers_ok=True)
+127.0.0.1 - - [14/Nov/2026 23:34:43] "POST /sdwan/policy HTTP/1.1" 200 395 0.505067
+(3201) accepted ('127.0.0.1', 53114)
+127.0.0.1 - - [14/Nov/2026 23:34:45] "GET /sdwan/state HTTP/1.1" 200 331 0.000611
+(3201) accepted ('127.0.0.1', 42468)
+127.0.0.1 - - [14/Nov/2026 23:34:53] "GET /sdwan/state HTTP/1.1" 200 331 0.000373
+(3201) accepted ('127.0.0.1', 42478)
+127.0.0.1 - - [14/Nov/2026 23:34:57] "GET /sdwan/state HTTP/1.1" 200 331 0.000359
+(3201) accepted ('127.0.0.1', 35778)
+127.0.0.1 - - [14/Nov/2026 23:35:05] "GET /sdwan/state HTTP/1.1" 200 331 0.000238
+(3201) accepted ('127.0.0.1', 35784)
+127.0.0.1 - - [14/Nov/2026 23:35:09] "GET /sdwan/state HTTP/1.1" 200 331 0.000355
+(3201) accepted ('127.0.0.1', 50130)
+127.0.0.1 - - [14/Nov/2026 23:35:17] "GET /sdwan/state HTTP/1.1" 200 331 0.000245
+(3201) accepted ('127.0.0.1', 50146)
+127.0.0.1 - - [14/Nov/2026 23:35:21] "GET /sdwan/state HTTP/1.1" 200 331 0.000262
+(3201) accepted ('127.0.0.1', 34346)
+127.0.0.1 - - [14/Nov/2026 23:35:29] "GET /sdwan/state HTTP/1.1" 200 331 0.000394
+(3201) accepted ('127.0.0.1', 34354)
+127.0.0.1 - - [14/Nov/2026 23:35:32] "GET /sdwan/state HTTP/1.1" 200 331 0.000295
+(3201) accepted ('127.0.0.1', 37962)
+127.0.0.1 - - [14/Nov/2026 23:35:40] "GET /sdwan/state HTTP/1.1" 200 331 0.000488
+(3201) accepted ('127.0.0.1', 38144)
+127.0.0.1 - - [14/Nov/2026 23:35:44] "GET /sdwan/state HTTP/1.1" 200 331 0.000251
+(3201) accepted ('127.0.0.1', 38146)
+127.0.0.1 - - [14/Nov/2026 23:35:51] "GET /sdwan/state HTTP/1.1" 200 331 0.000281
+(3201) accepted ('127.0.0.1', 54256)
+127.0.0.1 - - [14/Nov/2026 23:35:55] "GET /sdwan/state HTTP/1.1" 200 331 0.000241
+(3201) accepted ('127.0.0.1', 54258)
+127.0.0.1 - - [14/Nov/2026 23:36:03] "GET /sdwan/state HTTP/1.1" 200 331 0.000207
+(3201) accepted ('127.0.0.1', 53750)
+127.0.0.1 - - [14/Nov/2026 23:36:07] "GET /sdwan/state HTTP/1.1" 200 331 0.000228
+(3201) accepted ('127.0.0.1', 57668)
+127.0.0.1 - - [14/Nov/2026 23:36:15] "GET /sdwan/state HTTP/1.1" 200 331 0.000260
+(3201) accepted ('127.0.0.1', 57672)
+127.0.0.1 - - [14/Nov/2026 23:36:18] "GET /sdwan/state HTTP/1.1" 200 331 0.000455
+(3201) accepted ('127.0.0.1', 38162)
+127.0.0.1 - - [14/Nov/2026 23:36:27] "GET /sdwan/state HTTP/1.1" 200 331 0.000216
+(3201) accepted ('127.0.0.1', 38166)
+127.0.0.1 - - [14/Nov/2026 23:36:30] "GET /sdwan/state HTTP/1.1" 200 331 0.000218
+(3201) accepted ('127.0.0.1', 57566)
+127.0.0.1 - - [14/Nov/2026 23:36:39] "GET /sdwan/state HTTP/1.1" 200 331 0.000205
+(3201) accepted ('127.0.0.1', 57576)
+127.0.0.1 - - [14/Nov/2026 23:36:42] "GET /sdwan/state HTTP/1.1" 200 331 0.000226
+(3201) accepted ('127.0.0.1', 43598)
+127.0.0.1 - - [14/Nov/2026 23:36:50] "GET /sdwan/state HTTP/1.1" 200 331 0.000205
+(3201) accepted ('127.0.0.1', 50852)
+127.0.0.1 - - [14/Nov/2026 23:36:53] "GET /sdwan/state HTTP/1.1" 200 331 0.000327
+(3201) accepted ('127.0.0.1', 50858)
+127.0.0.1 - - [14/Nov/2026 23:37:01] "GET /sdwan/state HTTP/1.1" 200 331 0.000205
+(3201) accepted ('127.0.0.1', 48574)
+POLICY bulk: I -> L (504.0 ms, barriers_ok=True)
+127.0.0.1 - - [14/Nov/2026 23:37:04] "POST /sdwan/policy HTTP/1.1" 200 397 0.504443
+(3201) accepted ('127.0.0.1', 48590)
+127.0.0.1 - - [14/Nov/2026 23:37:06] "GET /sdwan/state HTTP/1.1" 200 331 0.000342
+(3201) accepted ('127.0.0.1', 47290)
+127.0.0.1 - - [14/Nov/2026 23:37:15] "GET /sdwan/state HTTP/1.1" 200 331 0.000249
+(3201) accepted ('127.0.0.1', 47292)
+127.0.0.1 - - [14/Nov/2026 23:37:18] "GET /sdwan/state HTTP/1.1" 200 331 0.000529
+(3201) accepted ('127.0.0.1', 55112)
+127.0.0.1 - - [14/Nov/2026 23:37:27] "GET /sdwan/state HTTP/1.1" 200 331 0.000206
+(3201) accepted ('127.0.0.1', 55114)
+127.0.0.1 - - [14/Nov/2026 23:37:30] "GET /sdwan/state HTTP/1.1" 200 331 0.000218
+(3201) accepted ('127.0.0.1', 48680)
+127.0.0.1 - - [14/Nov/2026 23:37:39] "GET /sdwan/state HTTP/1.1" 200 331 0.000214
+(3201) accepted ('127.0.0.1', 48692)
+127.0.0.1 - - [14/Nov/2026 23:37:42] "GET /sdwan/state HTTP/1.1" 200 331 0.000255
+(3201) accepted ('127.0.0.1', 38576)
+127.0.0.1 - - [14/Nov/2026 23:37:51] "GET /sdwan/state HTTP/1.1" 200 331 0.000239
+(3201) accepted ('127.0.0.1', 58088)
+127.0.0.1 - - [14/Nov/2026 23:37:55] "GET /sdwan/state HTTP/1.1" 200 331 0.000241
+(3201) accepted ('127.0.0.1', 58102)
+127.0.0.1 - - [14/Nov/2026 23:38:02] "GET /sdwan/state HTTP/1.1" 200 331 0.000389
+(3201) accepted ('127.0.0.1', 52910)
+127.0.0.1 - - [14/Nov/2026 23:38:06] "GET /sdwan/state HTTP/1.1" 200 331 0.000380
+(3201) accepted ('127.0.0.1', 54988)
+127.0.0.1 - - [14/Nov/2026 23:38:13] "GET /sdwan/state HTTP/1.1" 200 331 0.000226
+(3201) accepted ('127.0.0.1', 54998)
+127.0.0.1 - - [14/Nov/2026 23:38:17] "GET /sdwan/state HTTP/1.1" 200 331 0.000307
+(3201) accepted ('127.0.0.1', 58512)
+127.0.0.1 - - [14/Nov/2026 23:38:26] "GET /sdwan/state HTTP/1.1" 200 331 0.000207
+(3201) accepted ('127.0.0.1', 58524)
+127.0.0.1 - - [14/Nov/2026 23:38:29] "GET /sdwan/state HTTP/1.1" 200 331 0.000237
+(3201) accepted ('127.0.0.1', 54366)
+127.0.0.1 - - [14/Nov/2026 23:38:38] "GET /sdwan/state HTTP/1.1" 200 331 0.000279
+(3201) accepted ('127.0.0.1', 54368)
+127.0.0.1 - - [14/Nov/2026 23:38:41] "GET /sdwan/state HTTP/1.1" 200 331 0.000244
+(3201) accepted ('127.0.0.1', 43164)
+127.0.0.1 - - [14/Nov/2026 23:38:50] "GET /sdwan/state HTTP/1.1" 200 331 0.000242
+(3201) accepted ('127.0.0.1', 34792)
+127.0.0.1 - - [14/Nov/2026 23:38:54] "GET /sdwan/state HTTP/1.1" 200 331 0.000245
+(3201) accepted ('127.0.0.1', 34806)
+127.0.0.1 - - [14/Nov/2026 23:39:03] "GET /sdwan/state HTTP/1.1" 200 331 0.000224
+(3201) accepted ('127.0.0.1', 59854)
+127.0.0.1 - - [14/Nov/2026 23:39:07] "GET /sdwan/state HTTP/1.1" 200 331 0.000216
+(3201) accepted ('127.0.0.1', 56472)
+127.0.0.1 - - [14/Nov/2026 23:39:14] "GET /sdwan/state HTTP/1.1" 200 331 0.000228
+(3201) accepted ('127.0.0.1', 56480)
+127.0.0.1 - - [14/Nov/2026 23:39:18] "GET /sdwan/state HTTP/1.1" 200 331 0.000245
+(3201) accepted ('127.0.0.1', 59582)
+127.0.0.1 - - [14/Nov/2026 23:39:25] "GET /sdwan/state HTTP/1.1" 200 331 0.000221
+(3201) accepted ('127.0.0.1', 59594)
+POLICY bulk: L -> I (504.4 ms, barriers_ok=True)
+127.0.0.1 - - [14/Nov/2026 23:39:28] "POST /sdwan/policy HTTP/1.1" 200 396 0.504987
+(3201) accepted ('127.0.0.1', 59604)
+127.0.0.1 - - [14/Nov/2026 23:39:33] "GET /sdwan/state HTTP/1.1" 200 331 0.000377
+(3201) accepted ('127.0.0.1', 41870)
+127.0.0.1 - - [14/Nov/2026 23:39:41] "GET /sdwan/state HTTP/1.1" 200 331 0.000224
+(3201) accepted ('127.0.0.1', 33044)
+127.0.0.1 - - [14/Nov/2026 23:39:49] "GET /sdwan/state HTTP/1.1" 200 331 0.000252
+(3201) accepted ('127.0.0.1', 46582)
+127.0.0.1 - - [14/Nov/2026 23:39:57] "GET /sdwan/state HTTP/1.1" 200 331 0.000295
+(3201) accepted ('127.0.0.1', 40948)
+127.0.0.1 - - [14/Nov/2026 23:40:05] "GET /sdwan/state HTTP/1.1" 200 331 0.000243
+(3201) accepted ('127.0.0.1', 40960)
+127.0.0.1 - - [14/Nov/2026 23:40:13] "GET /sdwan/state HTTP/1.1" 200 331 0.000242
+(3201) accepted ('127.0.0.1', 36852)
+127.0.0.1 - - [14/Nov/2026 23:40:21] "GET /sdwan/state HTTP/1.1" 200 331 0.000209
+(3201) accepted ('127.0.0.1', 59192)
+127.0.0.1 - - [14/Nov/2026 23:40:29] "GET /sdwan/state HTTP/1.1" 200 331 0.000207
+(3201) accepted ('127.0.0.1', 46158)
+127.0.0.1 - - [14/Nov/2026 23:40:37] "GET /sdwan/state HTTP/1.1" 200 331 0.000205
+(3201) accepted ('127.0.0.1', 51760)
+127.0.0.1 - - [14/Nov/2026 23:40:45] "GET /sdwan/state HTTP/1.1" 200 331 0.000205
+(3201) accepted ('127.0.0.1', 51772)
+127.0.0.1 - - [14/Nov/2026 23:40:53] "GET /sdwan/state HTTP/1.1" 200 331 0.000206
+(3201) accepted ('127.0.0.1', 56708)
+127.0.0.1 - - [14/Nov/2026 23:41:01] "GET /sdwan/state HTTP/1.1" 200 331 0.000365
+(3201) accepted ('127.0.0.1', 60776)
+127.0.0.1 - - [14/Nov/2026 23:41:09] "GET /sdwan/state HTTP/1.1" 200 331 0.000204
+(3201) accepted ('127.0.0.1', 60086)
+127.0.0.1 - - [14/Nov/2026 23:41:17] "GET /sdwan/state HTTP/1.1" 200 331 0.000226
+(3201) accepted ('127.0.0.1', 47180)
+127.0.0.1 - - [14/Nov/2026 23:41:25] "GET /sdwan/state HTTP/1.1" 200 331 0.000245
+(3201) accepted ('127.0.0.1', 47184)
+127.0.0.1 - - [14/Nov/2026 23:41:33] "GET /sdwan/state HTTP/1.1" 200 331 0.000516
+(3201) accepted ('127.0.0.1', 47408)
+127.0.0.1 - - [14/Nov/2026 23:41:41] "GET /sdwan/state HTTP/1.1" 200 331 0.000279
+(3201) accepted ('127.0.0.1', 59908)
+127.0.0.1 - - [14/Nov/2026 23:41:49] "GET /sdwan/state HTTP/1.1" 200 331 0.000220
+(3201) accepted ('127.0.0.1', 34318)
+127.0.0.1 - - [14/Nov/2026 23:41:57] "GET /sdwan/state HTTP/1.1" 200 331 0.000413
+(3201) accepted ('127.0.0.1', 52228)
+127.0.0.1 - - [14/Nov/2026 23:42:05] "GET /sdwan/state HTTP/1.1" 200 331 0.000223
+(3201) accepted ('127.0.0.1', 52234)
+127.0.0.1 - - [14/Nov/2026 23:42:13] "GET /sdwan/state HTTP/1.1" 200 331 0.000203
+(3201) accepted ('127.0.0.1', 38566)
+127.0.0.1 - - [14/Nov/2026 23:42:21] "GET /sdwan/state HTTP/1.1" 200 331 0.000205
+(3201) accepted ('127.0.0.1', 60250)
+127.0.0.1 - - [14/Nov/2026 23:42:29] "GET /sdwan/state HTTP/1.1" 200 331 0.000222
+(3201) accepted ('127.0.0.1', 56798)
+127.0.0.1 - - [14/Nov/2026 23:42:37] "GET /sdwan/state HTTP/1.1" 200 331 0.000204
+(3201) accepted ('127.0.0.1', 56812)
+POLICY bulk: I -> M (504.9 ms, barriers_ok=True)
+127.0.0.1 - - [14/Nov/2026 23:42:43] "POST /sdwan/policy HTTP/1.1" 200 395 0.505429
+(3201) accepted ('127.0.0.1', 34256)
+127.0.0.1 - - [14/Nov/2026 23:42:45] "GET /sdwan/state HTTP/1.1" 200 331 0.000293
+(3201) accepted ('127.0.0.1', 34272)
+127.0.0.1 - - [14/Nov/2026 23:42:52] "GET /sdwan/state HTTP/1.1" 200 331 0.000205
+(3201) accepted ('127.0.0.1', 37076)
+127.0.0.1 - - [14/Nov/2026 23:42:56] "GET /sdwan/state HTTP/1.1" 200 331 0.000208
+(3201) accepted ('127.0.0.1', 57146)
+127.0.0.1 - - [14/Nov/2026 23:43:03] "GET /sdwan/state HTTP/1.1" 200 331 0.000786
+(3201) accepted ('127.0.0.1', 57162)
+127.0.0.1 - - [14/Nov/2026 23:43:07] "GET /sdwan/state HTTP/1.1" 200 331 0.000224
+(3201) accepted ('127.0.0.1', 36778)
+127.0.0.1 - - [14/Nov/2026 23:43:14] "GET /sdwan/state HTTP/1.1" 200 331 0.000311
+(3201) accepted ('127.0.0.1', 36792)
+POLICY bulk: M -> I (504.3 ms, barriers_ok=True)
+127.0.0.1 - - [14/Nov/2026 23:43:17] "POST /sdwan/policy HTTP/1.1" 200 396 0.505155
+(3201) accepted ('127.0.0.1', 36800)
+127.0.0.1 - - [14/Nov/2026 23:43:20] "GET /sdwan/state HTTP/1.1" 200 331 0.000220
+(3201) accepted ('127.0.0.1', 43522)
+127.0.0.1 - - [14/Nov/2026 23:43:27] "GET /sdwan/state HTTP/1.1" 200 331 0.000225
+(3201) accepted ('127.0.0.1', 43532)
+127.0.0.1 - - [14/Nov/2026 23:43:31] "GET /sdwan/state HTTP/1.1" 200 331 0.000217
+(3201) accepted ('127.0.0.1', 44764)
+127.0.0.1 - - [14/Nov/2026 23:43:38] "GET /sdwan/state HTTP/1.1" 200 331 0.000200
+(3201) accepted ('127.0.0.1', 44772)
+127.0.0.1 - - [14/Nov/2026 23:43:42] "GET /sdwan/state HTTP/1.1" 200 331 0.000201
+(3201) accepted ('127.0.0.1', 54260)
+127.0.0.1 - - [14/Nov/2026 23:43:49] "GET /sdwan/state HTTP/1.1" 200 331 0.000199
+(3201) accepted ('127.0.0.1', 54266)
+POLICY bulk: I -> L (505.6 ms, barriers_ok=True)
+127.0.0.1 - - [14/Nov/2026 23:43:53] "POST /sdwan/policy HTTP/1.1" 200 397 0.506630
+(3201) accepted ('127.0.0.1', 53038)
+127.0.0.1 - - [14/Nov/2026 23:43:55] "GET /sdwan/state HTTP/1.1" 200 331 0.000224
+(3201) accepted ('127.0.0.1', 53042)
+127.0.0.1 - - [14/Nov/2026 23:44:02] "GET /sdwan/state HTTP/1.1" 200 331 0.000203
+(3201) accepted ('127.0.0.1', 52522)
+127.0.0.1 - - [14/Nov/2026 23:44:06] "GET /sdwan/state HTTP/1.1" 200 331 0.000379
+(3201) accepted ('127.0.0.1', 33390)
+127.0.0.1 - - [14/Nov/2026 23:44:13] "GET /sdwan/state HTTP/1.1" 200 331 0.000314
+(3201) accepted ('127.0.0.1', 33406)
+127.0.0.1 - - [14/Nov/2026 23:44:17] "GET /sdwan/state HTTP/1.1" 200 331 0.000482
+(3201) accepted ('127.0.0.1', 50886)
+127.0.0.1 - - [14/Nov/2026 23:44:25] "GET /sdwan/state HTTP/1.1" 200 331 0.000230
+(3201) accepted ('127.0.0.1', 50900)
+POLICY bulk: L -> M (504.4 ms, barriers_ok=True)
+127.0.0.1 - - [14/Nov/2026 23:44:28] "POST /sdwan/policy HTTP/1.1" 200 395 0.504857
+(3201) accepted ('127.0.0.1', 50912)
+127.0.0.1 - - [14/Nov/2026 23:44:30] "GET /sdwan/state HTTP/1.1" 200 331 0.000293
+(3201) accepted ('127.0.0.1', 58328)
+127.0.0.1 - - [14/Nov/2026 23:44:38] "GET /sdwan/state HTTP/1.1" 200 331 0.000205
+(3201) accepted ('127.0.0.1', 58342)
+127.0.0.1 - - [14/Nov/2026 23:44:42] "GET /sdwan/state HTTP/1.1" 200 331 0.000347
+(3201) accepted ('127.0.0.1', 47488)
+127.0.0.1 - - [14/Nov/2026 23:44:49] "GET /sdwan/state HTTP/1.1" 200 331 0.000217
+(3201) accepted ('127.0.0.1', 47504)
+127.0.0.1 - - [14/Nov/2026 23:44:53] "GET /sdwan/state HTTP/1.1" 200 331 0.000369
+(3201) accepted ('127.0.0.1', 35324)
+127.0.0.1 - - [14/Nov/2026 23:45:01] "GET /sdwan/state HTTP/1.1" 200 331 0.000265
+(3201) accepted ('127.0.0.1', 33780)
+127.0.0.1 - - [14/Nov/2026 23:45:04] "GET /sdwan/state HTTP/1.1" 200 331 0.000295
+(3201) accepted ('127.0.0.1', 33786)
+127.0.0.1 - - [14/Nov/2026 23:45:12] "GET /sdwan/state HTTP/1.1" 200 331 0.000232
+(3201) accepted ('127.0.0.1', 35394)
+127.0.0.1 - - [14/Nov/2026 23:45:15] "GET /sdwan/state HTTP/1.1" 200 331 0.000242
+(3201) accepted ('127.0.0.1', 40876)
+127.0.0.1 - - [14/Nov/2026 23:45:23] "GET /sdwan/state HTTP/1.1" 200 331 0.000202
+(3201) accepted ('127.0.0.1', 40878)
+127.0.0.1 - - [14/Nov/2026 23:45:27] "GET /sdwan/state HTTP/1.1" 200 331 0.000288
+(3201) accepted ('127.0.0.1', 35290)
+127.0.0.1 - - [14/Nov/2026 23:45:35] "GET /sdwan/state HTTP/1.1" 200 331 0.000231
+(3201) accepted ('127.0.0.1', 35304)
+127.0.0.1 - - [14/Nov/2026 23:45:38] "GET /sdwan/state HTTP/1.1" 200 331 0.000207
+(3201) accepted ('127.0.0.1', 32840)
+127.0.0.1 - - [14/Nov/2026 23:45:46] "GET /sdwan/state HTTP/1.1" 200 331 0.000203
+(3201) accepted ('127.0.0.1', 32854)
+127.0.0.1 - - [14/Nov/2026 23:45:50] "GET /sdwan/state HTTP/1.1" 200 331 0.000205
+(3201) accepted ('127.0.0.1', 47010)
+127.0.0.1 - - [14/Nov/2026 23:45:57] "GET /sdwan/state HTTP/1.1" 200 331 0.000305
+(3201) accepted ('127.0.0.1', 47024)
+POLICY bulk: M -> I (504.2 ms, barriers_ok=True)
+127.0.0.1 - - [14/Nov/2026 23:46:00] "POST /sdwan/policy HTTP/1.1" 200 395 0.504713
+(3201) accepted ('127.0.0.1', 47028)
+127.0.0.1 - - [14/Nov/2026 23:46:02] "GET /sdwan/state HTTP/1.1" 200 331 0.000250
+(3201) accepted ('127.0.0.1', 41634)
+127.0.0.1 - - [14/Nov/2026 23:46:10] "GET /sdwan/state HTTP/1.1" 200 331 0.000766
+(3201) accepted ('127.0.0.1', 41748)
+127.0.0.1 - - [14/Nov/2026 23:46:14] "GET /sdwan/state HTTP/1.1" 200 331 0.000206
+(3201) accepted ('127.0.0.1', 41758)
+127.0.0.1 - - [14/Nov/2026 23:46:22] "GET /sdwan/state HTTP/1.1" 200 331 0.000210
+(3201) accepted ('127.0.0.1', 55896)
+127.0.0.1 - - [14/Nov/2026 23:46:26] "GET /sdwan/state HTTP/1.1" 200 331 0.000207
+(3201) accepted ('127.0.0.1', 57394)
+127.0.0.1 - - [14/Nov/2026 23:46:35] "GET /sdwan/state HTTP/1.1" 200 331 0.000201
+(3201) accepted ('127.0.0.1', 57410)
+127.0.0.1 - - [14/Nov/2026 23:46:39] "GET /sdwan/state HTTP/1.1" 200 331 0.000204
+(3201) accepted ('127.0.0.1', 47284)
+127.0.0.1 - - [14/Nov/2026 23:46:49] "GET /sdwan/state HTTP/1.1" 200 331 0.000317
+(3201) accepted ('127.0.0.1', 47286)
+127.0.0.1 - - [14/Nov/2026 23:46:52] "GET /sdwan/state HTTP/1.1" 200 331 0.000206
+(3201) accepted ('127.0.0.1', 53008)
+127.0.0.1 - - [14/Nov/2026 23:47:01] "GET /sdwan/state HTTP/1.1" 200 331 0.000225
+(3201) accepted ('127.0.0.1', 32850)
+127.0.0.1 - - [14/Nov/2026 23:47:04] "GET /sdwan/state HTTP/1.1" 200 331 0.000206
+(3201) accepted ('127.0.0.1', 32860)
+127.0.0.1 - - [14/Nov/2026 23:47:13] "GET /sdwan/state HTTP/1.1" 200 331 0.000199
+(3201) accepted ('127.0.0.1', 45660)
+127.0.0.1 - - [14/Nov/2026 23:47:16] "GET /sdwan/state HTTP/1.1" 200 331 0.000204
+(3201) accepted ('127.0.0.1', 59368)
+127.0.0.1 - - [14/Nov/2026 23:47:26] "GET /sdwan/state HTTP/1.1" 200 331 0.000202
+(3201) accepted ('127.0.0.1', 59384)
+127.0.0.1 - - [14/Nov/2026 23:47:29] "GET /sdwan/state HTTP/1.1" 200 331 0.000221
+(3201) accepted ('127.0.0.1', 59676)
+127.0.0.1 - - [14/Nov/2026 23:47:39] "GET /sdwan/state HTTP/1.1" 200 331 0.000215
+(3201) accepted ('127.0.0.1', 59678)
+POLICY bulk: I -> L (505.3 ms, barriers_ok=True)
+127.0.0.1 - - [14/Nov/2026 23:47:42] "POST /sdwan/policy HTTP/1.1" 200 394 0.505920
+(3201) accepted ('127.0.0.1', 35916)
+127.0.0.1 - - [14/Nov/2026 23:47:44] "GET /sdwan/state HTTP/1.1" 200 331 0.000208
+(3201) accepted ('127.0.0.1', 35918)
+127.0.0.1 - - [14/Nov/2026 23:47:53] "GET /sdwan/state HTTP/1.1" 200 331 0.000302
+(3201) accepted ('127.0.0.1', 44848)
+127.0.0.1 - - [14/Nov/2026 23:47:56] "GET /sdwan/state HTTP/1.1" 200 331 0.000282
+(3201) accepted ('127.0.0.1', 58228)
+127.0.0.1 - - [14/Nov/2026 23:48:05] "GET /sdwan/state HTTP/1.1" 200 331 0.000301
+(3201) accepted ('127.0.0.1', 58244)
+127.0.0.1 - - [14/Nov/2026 23:48:09] "GET /sdwan/state HTTP/1.1" 200 331 0.000252
+(3201) accepted ('127.0.0.1', 35538)
+127.0.0.1 - - [14/Nov/2026 23:48:16] "GET /sdwan/state HTTP/1.1" 200 331 0.000228
+(3201) accepted ('127.0.0.1', 35544)
+127.0.0.1 - - [14/Nov/2026 23:48:20] "GET /sdwan/state HTTP/1.1" 200 331 0.000294
+(3201) accepted ('127.0.0.1', 48726)
+127.0.0.1 - - [14/Nov/2026 23:48:28] "GET /sdwan/state HTTP/1.1" 200 331 0.000211
+(3201) accepted ('127.0.0.1', 48730)
+127.0.0.1 - - [14/Nov/2026 23:48:31] "GET /sdwan/state HTTP/1.1" 200 331 0.000205
+(3201) accepted ('127.0.0.1', 54742)
+127.0.0.1 - - [14/Nov/2026 23:48:41] "GET /sdwan/state HTTP/1.1" 200 331 0.000209
+(3201) accepted ('127.0.0.1', 58210)
+127.0.0.1 - - [14/Nov/2026 23:48:44] "GET /sdwan/state HTTP/1.1" 200 331 0.000254
+(3201) accepted ('127.0.0.1', 59950)
+127.0.0.1 - - [14/Nov/2026 23:48:54] "GET /sdwan/state HTTP/1.1" 200 331 0.000416
+(3201) accepted ('127.0.0.1', 59964)
+127.0.0.1 - - [14/Nov/2026 23:48:58] "GET /sdwan/state HTTP/1.1" 200 331 0.000299
+(3201) accepted ('127.0.0.1', 60886)
+127.0.0.1 - - [14/Nov/2026 23:49:07] "GET /sdwan/state HTTP/1.1" 200 331 0.000232
+(3201) accepted ('127.0.0.1', 60888)
+127.0.0.1 - - [14/Nov/2026 23:49:11] "GET /sdwan/state HTTP/1.1" 200 331 0.000228
+(3201) accepted ('127.0.0.1', 49254)
+127.0.0.1 - - [14/Nov/2026 23:49:20] "GET /sdwan/state HTTP/1.1" 200 331 0.000216
+(3201) accepted ('127.0.0.1', 49270)
+POLICY bulk: L -> I (504.1 ms, barriers_ok=True)
+127.0.0.1 - - [14/Nov/2026 23:49:24] "POST /sdwan/policy HTTP/1.1" 200 395 0.504598
+(3201) accepted ('127.0.0.1', 49826)
+127.0.0.1 - - [14/Nov/2026 23:49:28] "GET /sdwan/state HTTP/1.1" 200 331 0.000211
+(3201) accepted ('127.0.0.1', 46854)
+127.0.0.1 - - [14/Nov/2026 23:49:36] "GET /sdwan/state HTTP/1.1" 200 331 0.000218
+(3201) accepted ('127.0.0.1', 57266)
+127.0.0.1 - - [14/Nov/2026 23:49:44] "GET /sdwan/state HTTP/1.1" 200 331 0.000278
+(3201) accepted ('127.0.0.1', 57270)
+127.0.0.1 - - [14/Nov/2026 23:49:52] "GET /sdwan/state HTTP/1.1" 200 331 0.000210
+(3201) accepted ('127.0.0.1', 49498)
+127.0.0.1 - - [14/Nov/2026 23:50:00] "GET /sdwan/state HTTP/1.1" 200 331 0.000206
+(3201) accepted ('127.0.0.1', 33858)
+127.0.0.1 - - [14/Nov/2026 23:50:08] "GET /sdwan/state HTTP/1.1" 200 331 0.000231
+(3201) accepted ('127.0.0.1', 58066)
+127.0.0.1 - - [14/Nov/2026 23:50:16] "GET /sdwan/state HTTP/1.1" 200 331 0.000248
+(3201) accepted ('127.0.0.1', 41796)
+127.0.0.1 - - [14/Nov/2026 23:50:25] "GET /sdwan/state HTTP/1.1" 200 331 0.000225
+(3201) accepted ('127.0.0.1', 41800)
+127.0.0.1 - - [14/Nov/2026 23:50:32] "GET /sdwan/state HTTP/1.1" 200 331 0.000220
+(3201) accepted ('127.0.0.1', 59368)
+127.0.0.1 - - [14/Nov/2026 23:50:41] "GET /sdwan/state HTTP/1.1" 200 331 0.000276
+(3201) accepted ('127.0.0.1', 42564)
+127.0.0.1 - - [14/Nov/2026 23:50:49] "GET /sdwan/state HTTP/1.1" 200 331 0.000237
+(3201) accepted ('127.0.0.1', 52514)
+127.0.0.1 - - [14/Nov/2026 23:50:57] "GET /sdwan/state HTTP/1.1" 200 331 0.000230
+(3201) accepted ('127.0.0.1', 52524)
+POLICY bulk: I -> M (503.7 ms, barriers_ok=True)
+127.0.0.1 - - [14/Nov/2026 23:51:02] "POST /sdwan/policy HTTP/1.1" 200 397 0.504483
+(3201) accepted ('127.0.0.1', 56320)
+127.0.0.1 - - [14/Nov/2026 23:51:04] "GET /sdwan/state HTTP/1.1" 200 331 0.000238
+(3201) accepted ('127.0.0.1', 56324)
+127.0.0.1 - - [14/Nov/2026 23:51:12] "GET /sdwan/state HTTP/1.1" 200 331 0.000228
+(3201) accepted ('127.0.0.1', 55126)
+127.0.0.1 - - [14/Nov/2026 23:51:15] "GET /sdwan/state HTTP/1.1" 200 331 0.000239
+(3201) accepted ('127.0.0.1', 55132)
+127.0.0.1 - - [14/Nov/2026 23:51:23] "GET /sdwan/state HTTP/1.1" 200 331 0.000362
+(3201) accepted ('127.0.0.1', 57926)
+127.0.0.1 - - [14/Nov/2026 23:51:26] "GET /sdwan/state HTTP/1.1" 200 331 0.000314
+(3201) accepted ('127.0.0.1', 41184)
+127.0.0.1 - - [14/Nov/2026 23:51:34] "GET /sdwan/state HTTP/1.1" 200 331 0.000214
+(3201) accepted ('127.0.0.1', 41198)
+POLICY bulk: M -> I (503.9 ms, barriers_ok=True)
+127.0.0.1 - - [14/Nov/2026 23:51:37] "POST /sdwan/policy HTTP/1.1" 200 397 0.504403
+(3201) accepted ('127.0.0.1', 41204)
+127.0.0.1 - - [14/Nov/2026 23:51:39] "GET /sdwan/state HTTP/1.1" 200 331 0.000189
+(3201) accepted ('127.0.0.1', 46438)
+127.0.0.1 - - [14/Nov/2026 23:51:47] "GET /sdwan/state HTTP/1.1" 200 331 0.000301
+(3201) accepted ('127.0.0.1', 46446)
+127.0.0.1 - - [14/Nov/2026 23:51:50] "GET /sdwan/state HTTP/1.1" 200 331 0.000207
+(3201) accepted ('127.0.0.1', 38718)
+127.0.0.1 - - [14/Nov/2026 23:51:58] "GET /sdwan/state HTTP/1.1" 200 331 0.000203
+(3201) accepted ('127.0.0.1', 38730)
+127.0.0.1 - - [14/Nov/2026 23:52:02] "GET /sdwan/state HTTP/1.1" 200 331 0.000208
+(3201) accepted ('127.0.0.1', 39784)
+127.0.0.1 - - [14/Nov/2026 23:52:11] "GET /sdwan/state HTTP/1.1" 200 331 0.000204
+(3201) accepted ('127.0.0.1', 37744)
+POLICY bulk: I -> L (503.7 ms, barriers_ok=True)
+127.0.0.1 - - [14/Nov/2026 23:52:14] "POST /sdwan/policy HTTP/1.1" 200 393 0.504252
+(3201) accepted ('127.0.0.1', 37758)
+127.0.0.1 - - [14/Nov/2026 23:52:16] "GET /sdwan/state HTTP/1.1" 200 331 0.000209
+(3201) accepted ('127.0.0.1', 45948)
+127.0.0.1 - - [14/Nov/2026 23:52:24] "GET /sdwan/state HTTP/1.1" 200 331 0.000207
+(3201) accepted ('127.0.0.1', 45956)
+127.0.0.1 - - [14/Nov/2026 23:52:27] "GET /sdwan/state HTTP/1.1" 200 331 0.000410
+(3201) accepted ('127.0.0.1', 59578)
+127.0.0.1 - - [14/Nov/2026 23:52:35] "GET /sdwan/state HTTP/1.1" 200 331 0.000253
+(3201) accepted ('127.0.0.1', 59580)
+127.0.0.1 - - [14/Nov/2026 23:52:39] "GET /sdwan/state HTTP/1.1" 200 331 0.000200
+(3201) accepted ('127.0.0.1', 36938)
+127.0.0.1 - - [14/Nov/2026 23:52:46] "GET /sdwan/state HTTP/1.1" 200 331 0.000205
+SWITCH DISCONNECTED sB (dpid 0x2)
+SWITCH DISCONNECTED uMa (dpid 0x11)
+SWITCH DISCONNECTED uLb (dpid 0x32)
+SWITCH DISCONNECTED uLa (dpid 0x31)
+SWITCH DISCONNECTED uIa (dpid 0x21)
+SWITCH DISCONNECTED sA (dpid 0x1)
+SWITCH DISCONNECTED uIb (dpid 0x22)
+SWITCH DISCONNECTED uMb (dpid 0x12)

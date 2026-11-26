@@ -1,0 +1,1126 @@
+{
+ "meta": {
+  "timestamp": "20261114_014617",
+  "mininet": "2.3.0.dev6",
+  "kernel": "5.15.0-139-generic",
+  "ovs": "ovs-vsctl (Open vSwitch) 2.13.8",
+  "config": {
+   "stream": "500 pkt/s, 64 B UDP, 14 s, F1 h1->h2:5001, F2 h3->h4:5002",
+   "events": "[(3.0, 'F1', 'to p2', 'mbb', {'grace_s': 0.5}), (7.0, 'F1', 'to p1', 'mbb', {'grace_s': 0.5}), (10.5, 'F1', 'to p2', 'bbm', {'bbm_gap_s': 0.1})]",
+   "event analysis window": "[op start - 0.2 s, op end + 0.5 s]",
+   "interruption": "largest receive gap in the window minus the 2 ms send interval",
+   "scenarios": "[{'name': 'equal_paths', 'path1_delay_ms': 0}, {'name': 'path1_slower_10ms', 'path1_delay_ms': 10}]"
+  }
+ },
+ "scenarios": [
+  {
+   "name": "equal_paths",
+   "path1_delay_ms": 0,
+   "checks": [
+    {
+     "check": "ping h1->h2 on path 1",
+     "pass": true,
+     "detail": "3 received"
+    },
+    {
+     "check": "ping h3->h4 on path 1",
+     "pass": true,
+     "detail": "3 received"
+    },
+    {
+     "check": "initial rules: F1 and F2 on path 1 only (4 rules each)",
+     "pass": true,
+     "detail": "F1P1=4 F2P1=4 F1P2=0"
+    },
+    {
+     "check": "A_initial: s1-eth2 carries ~1800 pkts",
+     "pass": true,
+     "detail": "tx delta 1802 (expected 1800)"
+    },
+    {
+     "check": "A_initial: s1-eth3 carries no stream traffic",
+     "pass": true,
+     "detail": "tx delta 2 (expected 0)"
+    },
+    {
+     "check": "A_initial: F1 rules with cookie 0xb011 match the stream",
+     "pass": true,
+     "detail": "+2004 packets"
+    },
+    {
+     "check": "mbb F1 p1->p2: barriers acknowledged, no OpenFlow errors",
+     "pass": true,
+     "detail": "duration 504.9 ms, errors 0"
+    },
+    {
+     "check": "mbb F1 p1->p2: new cookie 0xb012 has 4 rules, old cookie 0xb011 removed",
+     "pass": true,
+     "detail": "new=4 old=0"
+    },
+    {
+     "check": "B_after_mbb_to_p2: s1-eth2 carries ~999 pkts",
+     "pass": true,
+     "detail": "tx delta 1000 (expected 999)"
+    },
+    {
+     "check": "B_after_mbb_to_p2: s1-eth3 carries ~999 pkts",
+     "pass": true,
+     "detail": "tx delta 1001 (expected 999)"
+    },
+    {
+     "check": "B_after_mbb_to_p2: F1 rules with cookie 0xb012 match the stream",
+     "pass": true,
+     "detail": "+2001 packets"
+    },
+    {
+     "check": "mbb F1 p2->p1: barriers acknowledged, no OpenFlow errors",
+     "pass": true,
+     "detail": "duration 504.7 ms, errors 0"
+    },
+    {
+     "check": "mbb F1 p2->p1: new cookie 0xb011 has 4 rules, old cookie 0xb012 removed",
+     "pass": true,
+     "detail": "new=4 old=0"
+    },
+    {
+     "check": "C_after_mbb_back_to_p1: s1-eth2 carries ~1701 pkts",
+     "pass": true,
+     "detail": "tx delta 1703 (expected 1701)"
+    },
+    {
+     "check": "C_after_mbb_back_to_p1: s1-eth3 carries no stream traffic",
+     "pass": true,
+     "detail": "tx delta 0 (expected 0)"
+    },
+    {
+     "check": "C_after_mbb_back_to_p1: F1 rules with cookie 0xb011 match the stream",
+     "pass": true,
+     "detail": "+1753 packets"
+    },
+    {
+     "check": "bbm F1 p1->p2: barriers acknowledged, no OpenFlow errors",
+     "pass": true,
+     "detail": "duration 104.4 ms, errors 0"
+    },
+    {
+     "check": "bbm F1 p1->p2: new cookie 0xb012 has 4 rules, old cookie 0xb011 removed",
+     "pass": true,
+     "detail": "new=4 old=0"
+    },
+    {
+     "check": "D_after_bbm_to_p2: s1-eth2 carries ~749 pkts",
+     "pass": true,
+     "detail": "tx delta 753 (expected 749)"
+    },
+    {
+     "check": "D_after_bbm_to_p2: s1-eth3 carries ~749 pkts",
+     "pass": true,
+     "detail": "tx delta 750 (expected 749)"
+    },
+    {
+     "check": "D_after_bbm_to_p2: F1 rules with cookie 0xb012 match the stream",
+     "pass": true,
+     "detail": "+1504 packets"
+    },
+    {
+     "check": "F2 rules never reinstalled (4 rules, durations monotonic)",
+     "pass": true,
+     "detail": "4 rules, youngest 12.6s; 4 rules, youngest 13.0s; 4 rules, youngest 15.9s"
+    },
+    {
+     "check": "F1 mbb F1 p1->p2: zero loss",
+     "pass": true,
+     "detail": "0 lost"
+    },
+    {
+     "check": "F1 mbb F1 p2->p1: zero loss",
+     "pass": true,
+     "detail": "0 lost"
+    },
+    {
+     "check": "F1 bbm F1 p1->p2 (control): interruption detected",
+     "pass": true,
+     "detail": "52 lost, interruption 103.6 ms"
+    },
+    {
+     "check": "F2 (unrelated) stream: zero loss, zero reordering over whole run",
+     "pass": true,
+     "detail": "lost 0, reordered 0, sent 7001"
+    },
+    {
+     "check": "F2 during \"mbb F1 p1->p2\": no loss",
+     "pass": true,
+     "detail": "lost 0, max gap 4.08 ms"
+    },
+    {
+     "check": "F2 during \"mbb F1 p2->p1\": no loss",
+     "pass": true,
+     "detail": "lost 0, max gap 5.22 ms"
+    },
+    {
+     "check": "F2 during \"bbm F1 p1->p2\": no loss",
+     "pass": true,
+     "detail": "lost 0, max gap 4.28 ms"
+    }
+   ],
+   "qdisc": {
+    "s1-eth2": "qdisc noqueue 0: root refcnt 2",
+    "s2-eth2": "qdisc noqueue 0: root refcnt 2",
+    "s1-eth3": "qdisc noqueue 0: root refcnt 2",
+    "s2-eth3": "qdisc noqueue 0: root refcnt 2"
+   },
+   "setup": {
+    "ok": true,
+    "t_start": 1794608187.0416715,
+    "t_end": 1794608187.0460706,
+    "flow_path": {
+     "1": 1,
+     "2": 1
+    }
+   },
+   "dp_flows_right_after_setup": "recirc_id(0),in_port(6),eth(),eth_type(0x86dd),ipv6(frag=no), packets:1, bytes:86, used:0.656s, actions:userspace(pid=2828677876,controller(reason=6,dont_send=0,continuation=0,recirc_id=54,rule_cookie=0xb000,controller_id=0,max_len=65535))\nrecirc_id(0),in_port(8),eth(),eth_type(0x86dd),ipv6(frag=no), packets:6, bytes:819, used:0.048s, actions:userspace(pid=3698511582,controller(reason=6,dont_send=0,continuation=0,recirc_id=61,rule_cookie=0xb000,controller_id=0,max_len=65535))\nrecirc_id(0),in_port(3),eth(),eth_type(0x86dd),ipv6(frag=no), packets:1, bytes:86, used:0.332s, actions:userspace(pid=3302128250,controller(reason=6,dont_send=0,continuation=0,recirc_id=56,rule_cookie=0xb000,controller_id=0,max_len=65535))\nrecirc_id(0),in_port(7),eth(),eth_type(0x86dd),ipv6(frag=no), packets:1, bytes:90, used:0.752s, actions:userspace(pid=3053590703,controller(reason=6,dont_send=0,continuation=0,recirc_id=57,rule_cookie=0xb000,controller_id=0,max_len=65535))\nrecirc_id(0),in_port(4),eth(),eth_type(0x86dd),ipv6(frag=no), packets:6, bytes:658, used:0.060s, actions:userspace(pid=2614510777,controller(reason=6,dont_send=0,continuation=0,recirc_id=58,rule_cookie=0xb000,controller_id=0,max_len=65535))\nrecirc_id(0),in_port(9),eth(),eth_type(0x86dd),ipv6(frag=no), packets:0, bytes:0, used:never, actions:userspace(pid=2421177605,controller(reason=6,dont_send=0,continuation=0,recirc_id=59,rule_cookie=0xb000,controller_id=0,max_len=65535))\nrecirc_id(0),in_port(1),eth(),eth_type(0x86dd),ipv6(frag=no), packets:5, bytes:709, used:0.016s, actions:userspace(pid=2509460652,controller(reason=6,dont_send=0,continuation=0,recirc_id=60,rule_cookie=0xb000,controller_id=0,max_len=65535))\nrecirc_id(0),in_port(2),eth(),eth_type(0x86dd),ipv6(frag=no), packets:1, bytes:110, used:0.528s, actions:userspace(pid=2889400113,controller(reason=6,dont_send=0,continuation=0,recirc_id=55,rule_cookie=0xb000,controller_id=0,max_len=65535))",
+   "dp_ports": "system@ovs-system: hit:21 missed:12\n  s1:\n    s1 65534/5: (internal)\n    s1-eth1 1/2: (system)\n    s1-eth2 2/1: (system)\n    s1-eth3 3/4: (system)\n    s1-eth4 4/3: (system)\n  s2:\n    s2 65534/10: (internal)\n    s2-eth1 1/9: (system)\n    s2-eth2 2/8: (system)\n    s2-eth3 3/7: (system)\n    s2-eth4 4/6: (system)",
+   "dp_flows_after_settle": "recirc_id(0),in_port(6),eth(),eth_type(0x86dd),ipv6(frag=no), packets:4, bytes:336, used:0.200s, actions:userspace(pid=2828677876,controller(reason=6,dont_send=0,continuation=0,recirc_id=54,rule_cookie=0xb000,controller_id=0,max_len=65535))\nrecirc_id(0),in_port(8),eth(),eth_type(0x86dd),ipv6(frag=no), packets:9, bytes:1336, used:0.316s, actions:userspace(pid=3698511582,controller(reason=6,dont_send=0,continuation=0,recirc_id=61,rule_cookie=0xb000,controller_id=0,max_len=65535))\nrecirc_id(0),in_port(3),eth(),eth_type(0x86dd),ipv6(frag=no), packets:3, bytes:246, used:0.328s, actions:userspace(pid=3302128250,controller(reason=6,dont_send=0,continuation=0,recirc_id=56,rule_cookie=0xb000,controller_id=0,max_len=65535))\nrecirc_id(0),in_port(7),eth(),eth_type(0x86dd),ipv6(frag=no), packets:10, bytes:1369, used:0.020s, actions:userspace(pid=3053590703,controller(reason=6,dont_send=0,continuation=0,recirc_id=57,rule_cookie=0xb000,controller_id=0,max_len=65535))\nrecirc_id(0),in_port(4),eth(),eth_type(0x86dd),ipv6(frag=no), packets:11, bytes:1496, used:0.092s, actions:userspace(pid=2614510777,controller(reason=6,dont_send=0,continuation=0,recirc_id=58,rule_cookie=0xb000,controller_id=0,max_len=65535))\nrecirc_id(0),in_port(9),eth(),eth_type(0x86dd),ipv6(frag=no), packets:2, bytes:160, used:0.456s, actions:userspace(pid=2421177605,controller(reason=6,dont_send=0,continuation=0,recirc_id=59,rule_cookie=0xb000,controller_id=0,max_len=65535))\nrecirc_id(0),in_port(1),eth(),eth_type(0x86dd),ipv6(frag=no), packets:9, bytes:1336, used:0.316s, actions:userspace(pid=2509460652,controller(reason=6,dont_send=0,continuation=0,recirc_id=60,rule_cookie=0xb000,controller_id=0,max_len=65535))\nrecirc_id(0),in_port(2),eth(),eth_type(0x86dd),ipv6(frag=no), packets:4, bytes:360, used:0.392s, actions:userspace(pid=2889400113,controller(reason=6,dont_send=0,continuation=0,recirc_id=55,rule_cookie=0xb000,controller_id=0,max_len=65535))",
+   "ping_output": {
+    "h1->h2": "PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.\r\n64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=0.511 ms\r\n64 bytes from 10.0.0.2: icmp_seq=2 ttl=64 time=0.064 ms\r\n64 bytes from 10.0.0.2: icmp_seq=3 ttl=64 time=0.045 ms\r\n\r\n--- 10.0.0.2 ping statistics ---\r\n3 packets transmitted, 3 received, 0% packet loss, time 405ms\r\nrtt min/avg/max/mdev = 0.045/0.206/0.511/0.215 ms\r\n",
+    "h3->h4": "PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.\r\n64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=0.626 ms\r\n64 bytes from 10.0.0.4: icmp_seq=2 ttl=64 time=0.190 ms\r\n64 bytes from 10.0.0.4: icmp_seq=3 ttl=64 time=0.065 ms\r\n\r\n--- 10.0.0.4 ping statistics ---\r\n3 packets transmitted, 3 received, 0% packet loss, time 405ms\r\nrtt min/avg/max/mdev = 0.065/0.293/0.626/0.240 ms\r\n"
+   },
+   "flows_initial": {
+    "s1": [
+     {
+      "cookie": 45073,
+      "duration": 1.848,
+      "n_packets": 3,
+      "priority": 100,
+      "text": "cookie=0xb011, duration=1.848s, table=0, n_packets=3, n_bytes=294, priority=100,ip,in_port=2,nw_src=10.0.0.2,nw_dst=10.0.0.1 actions=output:1"
+     },
+     {
+      "cookie": 45089,
+      "duration": 1.848,
+      "n_packets": 1,
+      "priority": 100,
+      "text": "cookie=0xb021, duration=1.848s, table=0, n_packets=1, n_bytes=98, priority=100,ip,in_port=2,nw_src=10.0.0.4,nw_dst=10.0.0.3 actions=output:4"
+     },
+     {
+      "cookie": 45073,
+      "duration": 1.846,
+      "n_packets": 3,
+      "priority": 200,
+      "text": "cookie=0xb011, duration=1.846s, table=0, n_packets=3, n_bytes=294, priority=200,ip,in_port=1,nw_src=10.0.0.1,nw_dst=10.0.0.2 actions=output:2"
+     },
+     {
+      "cookie": 45089,
+      "duration": 1.846,
+      "n_packets": 1,
+      "priority": 200,
+      "text": "cookie=0xb021, duration=1.846s, table=0, n_packets=1, n_bytes=98, priority=200,ip,in_port=4,nw_src=10.0.0.3,nw_dst=10.0.0.4 actions=output:2"
+     },
+     {
+      "cookie": 45056,
+      "duration": 3.048,
+      "n_packets": 33,
+      "priority": 0,
+      "text": "cookie=0xb000, duration=3.048s, table=0, n_packets=33, n_bytes=4083, priority=0 actions=CONTROLLER:65535"
+     }
+    ],
+    "s2": [
+     {
+      "cookie": 45073,
+      "duration": 1.853,
+      "n_packets": 3,
+      "priority": 100,
+      "text": "cookie=0xb011, duration=1.853s, table=0, n_packets=3, n_bytes=294, priority=100,ip,in_port=2,nw_src=10.0.0.1,nw_dst=10.0.0.2 actions=output:1"
+     },
+     {
+      "cookie": 45089,
+      "duration": 1.853,
+      "n_packets": 1,
+      "priority": 100,
+      "text": "cookie=0xb021, duration=1.853s, table=0, n_packets=1, n_bytes=98, priority=100,ip,in_port=2,nw_src=10.0.0.3,nw_dst=10.0.0.4 actions=output:4"
+     },
+     {
+      "cookie": 45073,
+      "duration": 1.85,
+      "n_packets": 3,
+      "priority": 200,
+      "text": "cookie=0xb011, duration=1.850s, table=0, n_packets=3, n_bytes=294, priority=200,ip,in_port=1,nw_src=10.0.0.2,nw_dst=10.0.0.1 actions=output:2"
+     },
+     {
+      "cookie": 45089,
+      "duration": 1.85,
+      "n_packets": 1,
+      "priority": 200,
+      "text": "cookie=0xb021, duration=1.850s, table=0, n_packets=1, n_bytes=98, priority=200,ip,in_port=4,nw_src=10.0.0.4,nw_dst=10.0.0.3 actions=output:2"
+     },
+     {
+      "cookie": 45056,
+      "duration": 2.975,
+      "n_packets": 35,
+      "priority": 0,
+      "text": "cookie=0xb000, duration=2.975s, table=0, n_packets=35, n_bytes=4259, priority=0 actions=CONTROLLER:65535"
+     }
+    ]
+   },
+   "events": [
+    {
+     "flow_id": 1,
+     "from": 1,
+     "to": 2,
+     "mode": "mbb",
+     "old_cookie": "0xb011",
+     "new_cookie": "0xb012",
+     "t_start": 1794608192.409198,
+     "barrier_new_egress_ms": 1.261,
+     "t_new_egress_ready": 1794608192.4109933,
+     "barrier_switchover_ms": 1.188,
+     "t_switchover_acked": 1794608192.4126184,
+     "grace_s": 0.5,
+     "barrier_delete_old_ms": 0.981,
+     "t_old_deleted": 1794608192.9140475,
+     "barriers_ok": true,
+     "t_end": 1794608192.9140487,
+     "duration_ms": 504.851,
+     "ofp_errors": [],
+     "label": "mbb F1 p1->p2"
+    },
+    {
+     "flow_id": 1,
+     "from": 2,
+     "to": 1,
+     "mode": "mbb",
+     "old_cookie": "0xb012",
+     "new_cookie": "0xb011",
+     "t_start": 1794608196.4082255,
+     "barrier_new_egress_ms": 1.051,
+     "t_new_egress_ready": 1794608196.40963,
+     "barrier_switchover_ms": 0.684,
+     "t_switchover_acked": 1794608196.4112158,
+     "grace_s": 0.5,
+     "barrier_delete_old_ms": 0.842,
+     "t_old_deleted": 1794608196.912903,
+     "barriers_ok": true,
+     "t_end": 1794608196.912904,
+     "duration_ms": 504.678,
+     "ofp_errors": [],
+     "label": "mbb F1 p2->p1"
+    },
+    {
+     "flow_id": 1,
+     "from": 1,
+     "to": 2,
+     "mode": "bbm",
+     "old_cookie": "0xb011",
+     "new_cookie": "0xb012",
+     "t_start": 1794608199.9082317,
+     "barrier_delete_old_ms": 1.904,
+     "t_old_deleted": 1794608199.9103959,
+     "bbm_gap_s": 0.1,
+     "barrier_switchover_ms": 0.769,
+     "t_switchover_acked": 1794608200.012633,
+     "barriers_ok": true,
+     "t_end": 1794608200.0126362,
+     "duration_ms": 104.404,
+     "ofp_errors": [],
+     "label": "bbm F1 p1->p2"
+    }
+   ],
+   "windows": [
+    {
+     "name": "A_initial",
+     "duration_s": 1.801,
+     "tx_delta": {
+      "s1-eth2": 1802,
+      "s2-eth2": 2,
+      "s1-eth3": 2,
+      "s2-eth3": 2
+     },
+     "expected_s1_to_s2_pkts_per_path": {
+      "1": 1801,
+      "2": 0
+     },
+     "f1_expected_path": 1,
+     "f1_active_cookie": "0xb011",
+     "f1_active_cookie_pkts_delta": 2004
+    },
+    {
+     "name": "B_after_mbb_to_p2",
+     "duration_s": 2.0,
+     "tx_delta": {
+      "s1-eth2": 1000,
+      "s2-eth2": 0,
+      "s1-eth3": 1001,
+      "s2-eth3": 1
+     },
+     "expected_s1_to_s2_pkts_per_path": {
+      "1": 1000,
+      "2": 1000
+     },
+     "f1_expected_path": 2,
+     "f1_active_cookie": "0xb012",
+     "f1_active_cookie_pkts_delta": 2001
+    },
+    {
+     "name": "C_after_mbb_back_to_p1",
+     "duration_s": 1.702,
+     "tx_delta": {
+      "s1-eth2": 1703,
+      "s2-eth2": 0,
+      "s1-eth3": 0,
+      "s2-eth3": 0
+     },
+     "expected_s1_to_s2_pkts_per_path": {
+      "1": 1702,
+      "2": 0
+     },
+     "f1_expected_path": 1,
+     "f1_active_cookie": "0xb011",
+     "f1_active_cookie_pkts_delta": 1753
+    },
+    {
+     "name": "D_after_bbm_to_p2",
+     "duration_s": 1.498,
+     "tx_delta": {
+      "s1-eth2": 753,
+      "s2-eth2": 1,
+      "s1-eth3": 750,
+      "s2-eth3": 1
+     },
+     "expected_s1_to_s2_pkts_per_path": {
+      "1": 749,
+      "2": 749
+     },
+     "f1_expected_path": 2,
+     "f1_active_cookie": "0xb012",
+     "f1_active_cookie_pkts_delta": 1504
+    }
+   ],
+   "streams": {
+    "1": {
+     "sent": 7001,
+     "received": 6949,
+     "unique": 6949,
+     "duplicates": 0,
+     "lost": 52,
+     "reordered_total": 0,
+     "reorder_events": [],
+     "quiet_window": {
+      "window_s": [
+       1794608190.406,
+       1794608192.206
+      ],
+      "lost": 0,
+      "lost_seq_range": null,
+      "reordered": 0,
+      "max_reorder_depth": 0,
+      "max_gap_ms": 4.886,
+      "interruption_ms": 2.886,
+      "max_gap_at": 1794608191.291979
+     },
+     "events": [
+      {
+       "window_s": [
+        1794608192.2092,
+        1794608193.414
+       ],
+       "lost": 0,
+       "lost_seq_range": null,
+       "reordered": 0,
+       "max_reorder_depth": 0,
+       "max_gap_ms": 5.021,
+       "interruption_ms": 3.021,
+       "max_gap_at": 1794608193.315934,
+       "label": "mbb F1 p1->p2"
+      },
+      {
+       "window_s": [
+        1794608196.2082,
+        1794608197.4129
+       ],
+       "lost": 0,
+       "lost_seq_range": null,
+       "reordered": 0,
+       "max_reorder_depth": 0,
+       "max_gap_ms": 5.246,
+       "interruption_ms": 3.246,
+       "max_gap_at": 1794608197.365241,
+       "label": "mbb F1 p2->p1"
+      },
+      {
+       "window_s": [
+        1794608199.7082,
+        1794608200.5126
+       ],
+       "lost": 52,
+       "lost_seq_range": [
+        5234,
+        5285
+       ],
+       "reordered": 0,
+       "max_reorder_depth": 0,
+       "max_gap_ms": 105.645,
+       "interruption_ms": 103.645,
+       "max_gap_at": 1794608200.015122,
+       "label": "bbm F1 p1->p2"
+      }
+     ]
+    },
+    "2": {
+     "sent": 7001,
+     "received": 7001,
+     "unique": 7001,
+     "duplicates": 0,
+     "lost": 0,
+     "reordered_total": 0,
+     "reorder_events": [],
+     "quiet_window": {
+      "window_s": [
+       1794608190.406,
+       1794608192.206
+      ],
+      "lost": 0,
+      "lost_seq_range": null,
+      "reordered": 0,
+      "max_reorder_depth": 0,
+      "max_gap_ms": 4.258,
+      "interruption_ms": 2.258,
+      "max_gap_at": 1794608191.2919476
+     },
+     "events": [
+      {
+       "window_s": [
+        1794608192.2092,
+        1794608193.414
+       ],
+       "lost": 0,
+       "lost_seq_range": null,
+       "reordered": 0,
+       "max_reorder_depth": 0,
+       "max_gap_ms": 4.079,
+       "interruption_ms": 2.079,
+       "max_gap_at": 1794608193.3159754,
+       "label": "mbb F1 p1->p2"
+      },
+      {
+       "window_s": [
+        1794608196.2082,
+        1794608197.4129
+       ],
+       "lost": 0,
+       "lost_seq_range": null,
+       "reordered": 0,
+       "max_reorder_depth": 0,
+       "max_gap_ms": 5.219,
+       "interruption_ms": 3.219,
+       "max_gap_at": 1794608197.365215,
+       "label": "mbb F1 p2->p1"
+      },
+      {
+       "window_s": [
+        1794608199.7082,
+        1794608200.5126
+       ],
+       "lost": 0,
+       "lost_seq_range": null,
+       "reordered": 0,
+       "max_reorder_depth": 0,
+       "max_gap_ms": 4.276,
+       "interruption_ms": 2.276,
+       "max_gap_at": 1794608200.3923984,
+       "label": "bbm F1 p1->p2"
+      }
+     ]
+    }
+   },
+   "all_pass": true
+  },
+  {
+   "name": "path1_slower_10ms",
+   "path1_delay_ms": 10,
+   "checks": [
+    {
+     "check": "ping h1->h2 on path 1",
+     "pass": true,
+     "detail": "3 received"
+    },
+    {
+     "check": "ping h3->h4 on path 1",
+     "pass": true,
+     "detail": "3 received"
+    },
+    {
+     "check": "initial rules: F1 and F2 on path 1 only (4 rules each)",
+     "pass": true,
+     "detail": "F1P1=4 F2P1=4 F1P2=0"
+    },
+    {
+     "check": "A_initial: s1-eth2 carries ~1799 pkts",
+     "pass": true,
+     "detail": "tx delta 1800 (expected 1799)"
+    },
+    {
+     "check": "A_initial: s1-eth3 carries no stream traffic",
+     "pass": true,
+     "detail": "tx delta 0 (expected 0)"
+    },
+    {
+     "check": "A_initial: F1 rules with cookie 0xb011 match the stream",
+     "pass": true,
+     "detail": "+2002 packets"
+    },
+    {
+     "check": "mbb F1 p1->p2: barriers acknowledged, no OpenFlow errors",
+     "pass": true,
+     "detail": "duration 504.3 ms, errors 0"
+    },
+    {
+     "check": "mbb F1 p1->p2: new cookie 0xb012 has 4 rules, old cookie 0xb011 removed",
+     "pass": true,
+     "detail": "new=4 old=0"
+    },
+    {
+     "check": "B_after_mbb_to_p2: s1-eth2 carries ~1000 pkts",
+     "pass": true,
+     "detail": "tx delta 1002 (expected 1000)"
+    },
+    {
+     "check": "B_after_mbb_to_p2: s1-eth3 carries ~1000 pkts",
+     "pass": true,
+     "detail": "tx delta 1001 (expected 1000)"
+    },
+    {
+     "check": "B_after_mbb_to_p2: F1 rules with cookie 0xb012 match the stream",
+     "pass": true,
+     "detail": "+1755 packets"
+    },
+    {
+     "check": "mbb F1 p2->p1: barriers acknowledged, no OpenFlow errors",
+     "pass": true,
+     "detail": "duration 504.3 ms, errors 0"
+    },
+    {
+     "check": "mbb F1 p2->p1: new cookie 0xb011 has 4 rules, old cookie 0xb012 removed",
+     "pass": true,
+     "detail": "new=4 old=0"
+    },
+    {
+     "check": "C_after_mbb_back_to_p1: s1-eth2 carries ~1699 pkts",
+     "pass": true,
+     "detail": "tx delta 1699 (expected 1699)"
+    },
+    {
+     "check": "C_after_mbb_back_to_p1: s1-eth3 carries no stream traffic",
+     "pass": true,
+     "detail": "tx delta 2 (expected 0)"
+    },
+    {
+     "check": "C_after_mbb_back_to_p1: F1 rules with cookie 0xb011 match the stream",
+     "pass": true,
+     "detail": "+1504 packets"
+    },
+    {
+     "check": "bbm F1 p1->p2: barriers acknowledged, no OpenFlow errors",
+     "pass": true,
+     "detail": "duration 104.3 ms, errors 0"
+    },
+    {
+     "check": "bbm F1 p1->p2: new cookie 0xb012 has 4 rules, old cookie 0xb011 removed",
+     "pass": true,
+     "detail": "new=4 old=0"
+    },
+    {
+     "check": "D_after_bbm_to_p2: s1-eth2 carries ~750 pkts",
+     "pass": true,
+     "detail": "tx delta 750 (expected 750)"
+    },
+    {
+     "check": "D_after_bbm_to_p2: s1-eth3 carries ~750 pkts",
+     "pass": true,
+     "detail": "tx delta 750 (expected 750)"
+    },
+    {
+     "check": "D_after_bbm_to_p2: F1 rules with cookie 0xb012 match the stream",
+     "pass": true,
+     "detail": "+1502 packets"
+    },
+    {
+     "check": "F2 rules never reinstalled (4 rules, durations monotonic)",
+     "pass": true,
+     "detail": "4 rules, youngest 12.6s; 4 rules, youngest 13.0s; 4 rules, youngest 15.9s"
+    },
+    {
+     "check": "F1 mbb F1 p1->p2: zero loss",
+     "pass": true,
+     "detail": "0 lost"
+    },
+    {
+     "check": "F1 mbb F1 p2->p1: zero loss",
+     "pass": true,
+     "detail": "0 lost"
+    },
+    {
+     "check": "F1 bbm F1 p1->p2 (control): interruption detected",
+     "pass": true,
+     "detail": "57 lost, interruption 104.5 ms"
+    },
+    {
+     "check": "F2 (unrelated) stream: zero loss, zero reordering over whole run",
+     "pass": false,
+     "detail": "lost 0, reordered 1, sent 7001"
+    },
+    {
+     "check": "F2 during \"mbb F1 p1->p2\": no loss",
+     "pass": true,
+     "detail": "lost 0, max gap 5.46 ms"
+    },
+    {
+     "check": "F2 during \"mbb F1 p2->p1\": no loss",
+     "pass": true,
+     "detail": "lost 0, max gap 4.49 ms"
+    },
+    {
+     "check": "F2 during \"bbm F1 p1->p2\": no loss",
+     "pass": true,
+     "detail": "lost 0, max gap 5.19 ms"
+    }
+   ],
+   "qdisc": {
+    "s1-eth2": "qdisc netem 800b: root refcnt 129 limit 1000 delay 10.0ms",
+    "s2-eth2": "qdisc netem 800c: root refcnt 129 limit 1000 delay 10.0ms",
+    "s1-eth3": "qdisc noqueue 0: root refcnt 2",
+    "s2-eth3": "qdisc noqueue 0: root refcnt 2"
+   },
+   "setup": {
+    "ok": true,
+    "t_start": 1794608206.1871667,
+    "t_end": 1794608206.1897166,
+    "flow_path": {
+     "1": 1,
+     "2": 1
+    }
+   },
+   "dp_flows_right_after_setup": "recirc_id(0),in_port(6),eth(),eth_type(0x86dd),ipv6(frag=no), packets:6, bytes:476, used:5.944s, actions:userspace(pid=2828677876,controller(reason=6,dont_send=0,continuation=0,recirc_id=54,rule_cookie=0xb000,controller_id=0,max_len=65535))\nrecirc_id(0),in_port(8),eth(),eth_type(0x86dd),ipv6(frag=no), packets:16, bytes:2195, used:4.436s, actions:userspace(pid=3698511582,controller(reason=6,dont_send=0,continuation=0,recirc_id=61,rule_cookie=0xb000,controller_id=0,max_len=65535))\nrecirc_id(0),in_port(3),eth(),eth_type(0x86dd),ipv6(frag=no), packets:6, bytes:476, used:5.944s, actions:userspace(pid=3302128250,controller(reason=6,dont_send=0,continuation=0,recirc_id=56,rule_cookie=0xb000,controller_id=0,max_len=65535))\nrecirc_id(0),in_port(7),eth(),eth_type(0x86dd),ipv6(frag=no), packets:19, bytes:2445, used:3.800s, actions:userspace(pid=3053590703,controller(reason=6,dont_send=0,continuation=0,recirc_id=57,rule_cookie=0xb000,controller_id=0,max_len=65535))\nrecirc_id(0),in_port(4),eth(),eth_type(0x86dd),ipv6(frag=no), packets:18, bytes:2355, used:4.216s, actions:userspace(pid=2614510777,controller(reason=6,dont_send=0,continuation=0,recirc_id=58,rule_cookie=0xb000,controller_id=0,max_len=65535))\nrecirc_id(0),in_port(9),eth(),eth_type(0x86dd),ipv6(frag=no), packets:5, bytes:390, used:6.712s, actions:userspace(pid=2421177605,controller(reason=6,dont_send=0,continuation=0,recirc_id=59,rule_cookie=0xb000,controller_id=0,max_len=65535))\nrecirc_id(0),in_port(8),eth(),eth_type(0x0800),ipv4(src=10.0.0.3,dst=10.0.0.4,frag=no), packets:7003, bytes:742302, used:2.748s, actions:6\nrecirc_id(0),in_port(3),eth(),eth_type(0x0800),ipv4(src=10.0.0.3,dst=10.0.0.4,frag=no), packets:7003, bytes:742302, used:2.748s, actions:1\nrecirc_id(0),in_port(7),eth(),eth_type(0x0800),ipv4(src=10.0.0.1,dst=10.0.0.2,frag=no), packets:3715, bytes:393790, used:2.752s, actions:userspace(pid=3053590703,controller(reason=6,dont_send=0,continuation=0,recirc_id=57,rule_cookie=0xb000,controller_id=0,max_len=65535))\nrecirc_id(0),in_port(1),eth(),eth_type(0x86dd),ipv6(frag=no), packets:16, bytes:2195, used:4.440s, actions:userspace(pid=2509460652,controller(reason=6,dont_send=0,continuation=0,recirc_id=60,rule_cookie=0xb000,controller_id=0,max_len=65535))\nrecirc_id(0),in_port(2),eth(),eth_type(0x86dd),ipv6(frag=no), packets:6, bytes:500, used:6.200s, actions:userspace(pid=2889400113,controller(reason=6,dont_send=0,continuation=0,recirc_id=55,rule_cookie=0xb000,controller_id=0,max_len=65535))\nrecirc_id(0),in_port(8),eth(),eth_type(0x0800),ipv4(src=10.0.0.1,dst=10.0.0.2,frag=no), packets:3235, bytes:342894, used:6.288s, actions:9\nrecirc_id(0),in_port(2),eth(),eth_type(0x0800),ipv4(src=10.0.0.1,dst=10.0.0.2,frag=no), packets:7003, bytes:742302, used:2.752s, actions:1",
+   "dp_ports": "system@ovs-system: hit:28059 missed:21\n  s1:\n    s1 65534/5: (internal)\n    s1-eth1 1/2: (system)\n    s1-eth2 2/1: (system)\n    s1-eth3 3/4: (system)\n    s1-eth4 4/3: (system)\n  s2:\n    s2 65534/10: (internal)\n    s2-eth1 1/9: (system)\n    s2-eth2 2/8: (system)\n    s2-eth3 3/7: (system)\n    s2-eth4 4/6: (system)",
+   "dp_flows_after_settle": "recirc_id(0),in_port(6),eth(),eth_type(0x86dd),ipv6(frag=no), packets:6, bytes:476, used:6.965s, actions:userspace(pid=2828677876,controller(reason=6,dont_send=0,continuation=0,recirc_id=54,rule_cookie=0xb000,controller_id=0,max_len=65535))\nrecirc_id(0),in_port(8),eth(),eth_type(0x86dd),ipv6(frag=no), packets:16, bytes:2195, used:5.457s, actions:userspace(pid=3698511582,controller(reason=6,dont_send=0,continuation=0,recirc_id=61,rule_cookie=0xb000,controller_id=0,max_len=65535))\nrecirc_id(0),in_port(3),eth(),eth_type(0x86dd),ipv6(frag=no), packets:6, bytes:476, used:6.965s, actions:userspace(pid=3302128250,controller(reason=6,dont_send=0,continuation=0,recirc_id=56,rule_cookie=0xb000,controller_id=0,max_len=65535))\nrecirc_id(0),in_port(7),eth(),eth_type(0x86dd),ipv6(frag=no), packets:19, bytes:2445, used:4.821s, actions:userspace(pid=3053590703,controller(reason=6,dont_send=0,continuation=0,recirc_id=57,rule_cookie=0xb000,controller_id=0,max_len=65535))\nrecirc_id(0),in_port(4),eth(),eth_type(0x86dd),ipv6(frag=no), packets:18, bytes:2355, used:5.237s, actions:userspace(pid=2614510777,controller(reason=6,dont_send=0,continuation=0,recirc_id=58,rule_cookie=0xb000,controller_id=0,max_len=65535))\nrecirc_id(0),in_port(9),eth(),eth_type(0x86dd),ipv6(frag=no), packets:5, bytes:390, used:7.733s, actions:userspace(pid=2421177605,controller(reason=6,dont_send=0,continuation=0,recirc_id=59,rule_cookie=0xb000,controller_id=0,max_len=65535))\nrecirc_id(0),in_port(8),eth(),eth_type(0x0800),ipv4(src=10.0.0.3,dst=10.0.0.4,frag=no), packets:7003, bytes:742302, used:3.769s, actions:6\nrecirc_id(0),in_port(3),eth(),eth_type(0x0800),ipv4(src=10.0.0.3,dst=10.0.0.4,frag=no), packets:7003, bytes:742302, used:3.769s, actions:1\nrecirc_id(0),in_port(7),eth(),eth_type(0x0800),ipv4(src=10.0.0.1,dst=10.0.0.2,frag=no), packets:3715, bytes:393790, used:3.773s, actions:userspace(pid=3053590703,controller(reason=6,dont_send=0,continuation=0,recirc_id=57,rule_cookie=0xb000,controller_id=0,max_len=65535))\nrecirc_id(0),in_port(1),eth(),eth_type(0x86dd),ipv6(frag=no), packets:16, bytes:2195, used:5.461s, actions:userspace(pid=2509460652,controller(reason=6,dont_send=0,continuation=0,recirc_id=60,rule_cookie=0xb000,controller_id=0,max_len=65535))\nrecirc_id(0),in_port(2),eth(),eth_type(0x86dd),ipv6(frag=no), packets:6, bytes:500, used:7.221s, actions:userspace(pid=2889400113,controller(reason=6,dont_send=0,continuation=0,recirc_id=55,rule_cookie=0xb000,controller_id=0,max_len=65535))\nrecirc_id(0),in_port(8),eth(),eth_type(0x0800),ipv4(src=10.0.0.1,dst=10.0.0.2,frag=no), packets:3235, bytes:342894, used:7.309s, actions:9\nrecirc_id(0),in_port(2),eth(),eth_type(0x0800),ipv4(src=10.0.0.1,dst=10.0.0.2,frag=no), packets:7003, bytes:742302, used:3.773s, actions:1",
+   "ping_output": {
+    "h1->h2": "PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.\r\n64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=21.7 ms\r\n64 bytes from 10.0.0.2: icmp_seq=2 ttl=64 time=21.1 ms\r\n64 bytes from 10.0.0.2: icmp_seq=3 ttl=64 time=22.0 ms\r\n\r\n--- 10.0.0.2 ping statistics ---\r\n3 packets transmitted, 3 received, 0% packet loss, time 403ms\r\nrtt min/avg/max/mdev = 21.116/21.622/22.028/0.378 ms\r\n",
+    "h3->h4": "PING 10.0.0.4 (10.0.0.4) 56(84) bytes of data.\r\n64 bytes from 10.0.0.4: icmp_seq=1 ttl=64 time=21.6 ms\r\n64 bytes from 10.0.0.4: icmp_seq=2 ttl=64 time=21.0 ms\r\n64 bytes from 10.0.0.4: icmp_seq=3 ttl=64 time=21.2 ms\r\n\r\n--- 10.0.0.4 ping statistics ---\r\n3 packets transmitted, 3 received, 0% packet loss, time 402ms\r\nrtt min/avg/max/mdev = 20.989/21.242/21.580/0.248 ms\r\n"
+   },
+   "flows_initial": {
+    "s1": [
+     {
+      "cookie": 45073,
+      "duration": 1.891,
+      "n_packets": 3,
+      "priority": 100,
+      "text": "cookie=0xb011, duration=1.891s, table=0, n_packets=3, n_bytes=294, priority=100,ip,in_port=2,nw_src=10.0.0.2,nw_dst=10.0.0.1 actions=output:1"
+     },
+     {
+      "cookie": 45089,
+      "duration": 1.891,
+      "n_packets": 1,
+      "priority": 100,
+      "text": "cookie=0xb021, duration=1.891s, table=0, n_packets=1, n_bytes=98, priority=100,ip,in_port=2,nw_src=10.0.0.4,nw_dst=10.0.0.3 actions=output:4"
+     },
+     {
+      "cookie": 45073,
+      "duration": 1.89,
+      "n_packets": 3,
+      "priority": 200,
+      "text": "cookie=0xb011, duration=1.890s, table=0, n_packets=3, n_bytes=294, priority=200,ip,in_port=1,nw_src=10.0.0.1,nw_dst=10.0.0.2 actions=output:2"
+     },
+     {
+      "cookie": 45089,
+      "duration": 1.89,
+      "n_packets": 1,
+      "priority": 200,
+      "text": "cookie=0xb021, duration=1.890s, table=0, n_packets=1, n_bytes=98, priority=200,ip,in_port=4,nw_src=10.0.0.3,nw_dst=10.0.0.4 actions=output:2"
+     },
+     {
+      "cookie": 45056,
+      "duration": 22.236,
+      "n_packets": 297,
+      "priority": 0,
+      "text": "cookie=0xb000, duration=22.236s, table=0, n_packets=297, n_bytes=32048, priority=0 actions=CONTROLLER:65535"
+     }
+    ],
+    "s2": [
+     {
+      "cookie": 45073,
+      "duration": 1.898,
+      "n_packets": 3,
+      "priority": 100,
+      "text": "cookie=0xb011, duration=1.898s, table=0, n_packets=3, n_bytes=294, priority=100,ip,in_port=2,nw_src=10.0.0.1,nw_dst=10.0.0.2 actions=output:1"
+     },
+     {
+      "cookie": 45089,
+      "duration": 1.898,
+      "n_packets": 1,
+      "priority": 100,
+      "text": "cookie=0xb021, duration=1.898s, table=0, n_packets=1, n_bytes=98, priority=100,ip,in_port=2,nw_src=10.0.0.3,nw_dst=10.0.0.4 actions=output:4"
+     },
+     {
+      "cookie": 45073,
+      "duration": 1.897,
+      "n_packets": 3,
+      "priority": 200,
+      "text": "cookie=0xb011, duration=1.897s, table=0, n_packets=3, n_bytes=294, priority=200,ip,in_port=1,nw_src=10.0.0.2,nw_dst=10.0.0.1 actions=output:2"
+     },
+     {
+      "cookie": 45089,
+      "duration": 1.897,
+      "n_packets": 1,
+      "priority": 200,
+      "text": "cookie=0xb021, duration=1.897s, table=0, n_packets=1, n_bytes=98, priority=200,ip,in_port=4,nw_src=10.0.0.4,nw_dst=10.0.0.3 actions=output:2"
+     },
+     {
+      "cookie": 45056,
+      "duration": 22.165,
+      "n_packets": 298,
+      "priority": 0,
+      "text": "cookie=0xb000, duration=22.165s, table=0, n_packets=298, n_bytes=32134, priority=0 actions=CONTROLLER:65535"
+     }
+    ]
+   },
+   "events": [
+    {
+     "flow_id": 1,
+     "from": 1,
+     "to": 2,
+     "mode": "mbb",
+     "old_cookie": "0xb011",
+     "new_cookie": "0xb012",
+     "t_start": 1794608211.597845,
+     "barrier_new_egress_ms": 0.633,
+     "t_new_egress_ready": 1794608211.5989754,
+     "barrier_switchover_ms": 0.279,
+     "t_switchover_acked": 1794608211.5995076,
+     "grace_s": 0.5,
+     "barrier_delete_old_ms": 1.882,
+     "t_old_deleted": 1794608212.1021202,
+     "barriers_ok": true,
+     "t_end": 1794608212.1021218,
+     "duration_ms": 504.277,
+     "ofp_errors": [],
+     "label": "mbb F1 p1->p2"
+    },
+    {
+     "flow_id": 1,
+     "from": 2,
+     "to": 1,
+     "mode": "mbb",
+     "old_cookie": "0xb012",
+     "new_cookie": "0xb011",
+     "t_start": 1794608215.5978315,
+     "barrier_new_egress_ms": 0.612,
+     "t_new_egress_ready": 1794608215.5987697,
+     "barrier_switchover_ms": 0.526,
+     "t_switchover_acked": 1794608215.59956,
+     "grace_s": 0.5,
+     "barrier_delete_old_ms": 0.925,
+     "t_old_deleted": 1794608216.102119,
+     "barriers_ok": true,
+     "t_end": 1794608216.10212,
+     "duration_ms": 504.288,
+     "ofp_errors": [],
+     "label": "mbb F1 p2->p1"
+    },
+    {
+     "flow_id": 1,
+     "from": 1,
+     "to": 2,
+     "mode": "bbm",
+     "old_cookie": "0xb011",
+     "new_cookie": "0xb012",
+     "t_start": 1794608219.0988615,
+     "barrier_delete_old_ms": 0.864,
+     "t_old_deleted": 1794608219.0999093,
+     "bbm_gap_s": 0.1,
+     "barrier_switchover_ms": 1.158,
+     "t_switchover_acked": 1794608219.2031145,
+     "barriers_ok": true,
+     "t_end": 1794608219.2031152,
+     "duration_ms": 104.254,
+     "ofp_errors": [],
+     "label": "bbm F1 p1->p2"
+    }
+   ],
+   "windows": [
+    {
+     "name": "A_initial",
+     "duration_s": 1.8,
+     "tx_delta": {
+      "s1-eth2": 1800,
+      "s2-eth2": 0,
+      "s1-eth3": 0,
+      "s2-eth3": 0
+     },
+     "expected_s1_to_s2_pkts_per_path": {
+      "1": 1800,
+      "2": 0
+     },
+     "f1_expected_path": 1,
+     "f1_active_cookie": "0xb011",
+     "f1_active_cookie_pkts_delta": 2002
+    },
+    {
+     "name": "B_after_mbb_to_p2",
+     "duration_s": 2.002,
+     "tx_delta": {
+      "s1-eth2": 1002,
+      "s2-eth2": 0,
+      "s1-eth3": 1001,
+      "s2-eth3": 0
+     },
+     "expected_s1_to_s2_pkts_per_path": {
+      "1": 1001,
+      "2": 1001
+     },
+     "f1_expected_path": 2,
+     "f1_active_cookie": "0xb012",
+     "f1_active_cookie_pkts_delta": 1755
+    },
+    {
+     "name": "C_after_mbb_back_to_p1",
+     "duration_s": 1.699,
+     "tx_delta": {
+      "s1-eth2": 1699,
+      "s2-eth2": 2,
+      "s1-eth3": 2,
+      "s2-eth3": 1
+     },
+     "expected_s1_to_s2_pkts_per_path": {
+      "1": 1699,
+      "2": 0
+     },
+     "f1_expected_path": 1,
+     "f1_active_cookie": "0xb011",
+     "f1_active_cookie_pkts_delta": 1504
+    },
+    {
+     "name": "D_after_bbm_to_p2",
+     "duration_s": 1.501,
+     "tx_delta": {
+      "s1-eth2": 750,
+      "s2-eth2": 0,
+      "s1-eth3": 750,
+      "s2-eth3": 0
+     },
+     "expected_s1_to_s2_pkts_per_path": {
+      "1": 750,
+      "2": 750
+     },
+     "f1_expected_path": 2,
+     "f1_active_cookie": "0xb012",
+     "f1_active_cookie_pkts_delta": 1502
+    }
+   ],
+   "streams": {
+    "1": {
+     "sent": 7001,
+     "received": 6944,
+     "unique": 6944,
+     "duplicates": 0,
+     "lost": 57,
+     "reordered_total": 5,
+     "reorder_events": [
+      {
+       "seq": 1481,
+       "depth": 5,
+       "t_recv_rel_s": 2.973
+      },
+      {
+       "seq": 1482,
+       "depth": 5,
+       "t_recv_rel_s": 2.975
+      },
+      {
+       "seq": 1483,
+       "depth": 5,
+       "t_recv_rel_s": 2.9771
+      },
+      {
+       "seq": 1484,
+       "depth": 4,
+       "t_recv_rel_s": 2.979
+      },
+      {
+       "seq": 1485,
+       "depth": 5,
+       "t_recv_rel_s": 2.9819
+      }
+     ],
+     "quiet_window": {
+      "window_s": [
+       1794608209.5955,
+       1794608211.3955
+      ],
+      "lost": 0,
+      "lost_seq_range": null,
+      "reordered": 0,
+      "max_reorder_depth": 0,
+      "max_gap_ms": 6.02,
+      "interruption_ms": 4.02,
+      "max_gap_at": 1794608210.5195978
+     },
+     "events": [
+      {
+       "window_s": [
+        1794608211.3978,
+        1794608212.6021
+       ],
+       "lost": 0,
+       "lost_seq_range": null,
+       "reordered": 5,
+       "max_reorder_depth": 5,
+       "max_gap_ms": 5.3,
+       "interruption_ms": 3.3,
+       "max_gap_at": 1794608211.5380974,
+       "label": "mbb F1 p1->p2"
+      },
+      {
+       "window_s": [
+        1794608215.3978,
+        1794608216.6021
+       ],
+       "lost": 0,
+       "lost_seq_range": null,
+       "reordered": 0,
+       "max_reorder_depth": 0,
+       "max_gap_ms": 12.134,
+       "interruption_ms": 10.134,
+       "max_gap_at": 1794608215.6162035,
+       "label": "mbb F1 p2->p1"
+      },
+      {
+       "window_s": [
+        1794608218.8989,
+        1794608219.7031
+       ],
+       "lost": 57,
+       "lost_seq_range": [
+        5228,
+        5284
+       ],
+       "reordered": 0,
+       "max_reorder_depth": 0,
+       "max_gap_ms": 106.517,
+       "interruption_ms": 104.517,
+       "max_gap_at": 1794608219.2048573,
+       "label": "bbm F1 p1->p2"
+      }
+     ]
+    },
+    "2": {
+     "sent": 7001,
+     "received": 7001,
+     "unique": 7001,
+     "duplicates": 0,
+     "lost": 0,
+     "reordered_total": 1,
+     "reorder_events": [
+      {
+       "seq": 5767,
+       "depth": 1,
+       "t_recv_rel_s": 11.5469
+      }
+     ],
+     "quiet_window": {
+      "window_s": [
+       1794608209.5955,
+       1794608211.3955
+      ],
+      "lost": 0,
+      "lost_seq_range": null,
+      "reordered": 0,
+      "max_reorder_depth": 0,
+      "max_gap_ms": 6.149,
+      "interruption_ms": 4.149,
+      "max_gap_at": 1794608210.519713
+     },
+     "events": [
+      {
+       "window_s": [
+        1794608211.3978,
+        1794608212.6021
+       ],
+       "lost": 0,
+       "lost_seq_range": null,
+       "reordered": 0,
+       "max_reorder_depth": 0,
+       "max_gap_ms": 5.459,
+       "interruption_ms": 3.459,
+       "max_gap_at": 1794608212.5633914,
+       "label": "mbb F1 p1->p2"
+      },
+      {
+       "window_s": [
+        1794608215.3978,
+        1794608216.6021
+       ],
+       "lost": 0,
+       "lost_seq_range": null,
+       "reordered": 0,
+       "max_reorder_depth": 0,
+       "max_gap_ms": 4.49,
+       "interruption_ms": 2.49,
+       "max_gap_at": 1794608215.5833101,
+       "label": "mbb F1 p2->p1"
+      },
+      {
+       "window_s": [
+        1794608218.8989,
+        1794608219.7031
+       ],
+       "lost": 0,
+       "lost_seq_range": null,
+       "reordered": 0,
+       "max_reorder_depth": 0,
+       "max_gap_ms": 5.189,
+       "interruption_ms": 3.189,
+       "max_gap_at": 1794608219.6475966,
+       "label": "bbm F1 p1->p2"
+      }
+     ]
+    }
+   },
+   "all_pass": false
+  }
+ ],
+ "final": {
+  "cleanup REST": {
+   "ok": true,
+   "deleted_cookies": [
+    "0xb011",
+    "0xb012",
+    "0xb021",
+    "0xb022"
+   ],
+   "barrier_ms": 0.77
+  },
+  "rules left after cleanup": "2 table-miss, 0 other",
+  "table-miss survived (not reinstalled)": true,
+  "table-miss durations s": [
+   39.503,
+   39.432
+  ],
+  "ryu state": {
+   "connected": [
+    1,
+    2
+   ],
+   "flow_path": {},
+   "ingress_gen": {
+    "1": 3,
+    "2": 0
+   },
+   "packet_in_count": 446,
+   "errors": []
+  },
+  "qdisc after": {
+   "s1-eth2": "qdisc noqueue 0: root refcnt 2",
+   "s2-eth2": "qdisc noqueue 0: root refcnt 2"
+  },
+  "bridges after stop": "(none)",
+  "s1/s2 interfaces after stop": "(none)"
+ }
+}

@@ -1,0 +1,131 @@
+[
+ [
+  20.0,
+  "delay",
+  {
+   "underlay": "L",
+   "dir": "AB",
+   "extra_ms": 80.0
+  }
+ ],
+ [
+  20.0,
+  "delay",
+  {
+   "underlay": "L",
+   "dir": "BA",
+   "extra_ms": 80.0
+  }
+ ],
+ [
+  20.0,
+  "loss",
+  {
+   "underlay": "L",
+   "dir": "AB",
+   "loss": 0.003
+  }
+ ],
+ [
+  20.0,
+  "loss",
+  {
+   "underlay": "L",
+   "dir": "BA",
+   "loss": 0.003
+  }
+ ],
+ [
+  35.0,
+  "nominal",
+  {
+   "underlay": "L"
+  }
+ ],
+ [
+  45.0,
+  "rate",
+  {
+   "underlay": "L",
+   "dir": "AB",
+   "rate_mbit": 3.0
+  }
+ ],
+ [
+  45.0,
+  "rate",
+  {
+   "underlay": "L",
+   "dir": "BA",
+   "rate_mbit": 1.5
+  }
+ ],
+ [
+  45.0,
+  "delay",
+  {
+   "underlay": "L",
+   "dir": "AB",
+   "extra_ms": 20.0
+  }
+ ],
+ [
+  45.0,
+  "delay",
+  {
+   "underlay": "L",
+   "dir": "BA",
+   "extra_ms": 20.0
+  }
+ ],
+ [
+  60.0,
+  "nominal",
+  {
+   "underlay": "L"
+  }
+ ],
+ [
+  70.0,
+  "delay",
+  {
+   "underlay": "L",
+   "dir": "AB",
+   "extra_ms": 20.0
+  }
+ ],
+ [
+  70.0,
+  "delay",
+  {
+   "underlay": "L",
+   "dir": "BA",
+   "extra_ms": 20.0
+  }
+ ],
+ [
+  70.0,
+  "loss",
+  {
+   "underlay": "L",
+   "dir": "AB",
+   "loss": 0.003
+  }
+ ],
+ [
+  70.0,
+  "loss",
+  {
+   "underlay": "L",
+   "dir": "BA",
+   "loss": 0.003
+  }
+ ],
+ [
+  85.0,
+  "nominal",
+  {
+   "underlay": "L"
+  }
+ ]
+]

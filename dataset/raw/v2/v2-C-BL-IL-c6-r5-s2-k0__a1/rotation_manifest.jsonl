@@ -1,0 +1,9 @@
+{"event": "rotated", "file": "telemetry.jsonl", "segment": "telemetry.000001.jsonl", "records": 3302, "bytes": 2638613, "t": 1794843283.696184}
+{"event": "rotated", "file": "ryu_stats.jsonl", "segment": "ryu_stats.000001.jsonl", "records": 1043, "bytes": 1321148, "t": 1794843283.703161}
+{"event": "rotated", "file": "ground_truth.jsonl", "segment": "ground_truth.000001.jsonl", "records": 4351, "bytes": 3286376, "t": 1794843283.7104647}
+{"event": "compressed", "segment": "telemetry.000001.jsonl", "records": 3302, "bytes": 2638613, "gz_bytes": 191828, "sha256": "5b2867ff1babd3506aa68cedbb6ab8833454c6a1489a944e4506cc6f7d0ad234", "verified": true, "ratio": 13.76, "cpu_s": 0.08, "wall_s": 0.067, "t": 1794843283.763774}
+{"event": "plain_removed_after_verification", "segment": "telemetry.000001.jsonl", "sha256": "5b2867ff1babd3506aa68cedbb6ab8833454c6a1489a944e4506cc6f7d0ad234", "t": 1794843283.7659295}
+{"event": "compressed", "segment": "ryu_stats.000001.jsonl", "records": 1043, "bytes": 1321148, "gz_bytes": 77407, "sha256": "d7747bd2ef51b0f83f52c15352f4bf5a041d706fce2fca6831661a2652ec27da", "verified": true, "ratio": 17.07, "cpu_s": 0.021, "wall_s": 0.023, "t": 1794843283.7896473}
+{"event": "plain_removed_after_verification", "segment": "ryu_stats.000001.jsonl", "sha256": "d7747bd2ef51b0f83f52c15352f4bf5a041d706fce2fca6831661a2652ec27da", "t": 1794843283.7917464}
+{"event": "compressed", "segment": "ground_truth.000001.jsonl", "records": 4351, "bytes": 3286376, "gz_bytes": 173057, "sha256": "4c7e24b209239b48ea7413df645b9b6e7b1d800073aa7b6826a66b1c0f1d0707", "verified": true, "ratio": 18.99, "cpu_s": 0.049, "wall_s": 0.051, "t": 1794843283.8434925}
+{"event": "plain_removed_after_verification", "segment": "ground_truth.000001.jsonl", "sha256": "4c7e24b209239b48ea7413df645b9b6e7b1d800073aa7b6826a66b1c0f1d0707", "t": 1794843283.8458982}
